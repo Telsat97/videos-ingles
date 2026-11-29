@@ -656,6 +656,15 @@
       "ensina": [
         "The dog wagged\nits tail."
       ]
+    },
+    {
+      "slug": "d034-everyone-is",
+      "episodio": 234,
+      "titulo": "Everyone is",
+      "temas": [],
+      "ensina": [
+        "Everyone is\nhere."
+      ]
     }
   ]
 }
