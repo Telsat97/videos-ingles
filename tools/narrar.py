@@ -187,13 +187,17 @@ def validar(roteiro: dict) -> list[str]:
 async def sintetizar(texto: str, voz: str, rate: str, destino: Path, pitch: str = "+0Hz") -> list[dict]:
     # O serviço de voz às vezes falha (sem áudio, ou recusa a conexão com 503): tenta de novo antes de desistir.
     import aiohttp
-    for tentativa in range(6):
+    # Quedas do serviço costumam durar alguns minutos: espera crescente (5, 10, 20, 40 s, depois 60 s), ~6 min no total.
+    tentativas = 9
+    for tentativa in range(tentativas):
         try:
             return await _sintetizar(texto, voz, rate, destino, pitch)
-        except (edge_tts.exceptions.NoAudioReceived, aiohttp.ClientError):
-            if tentativa == 5:
+        except (edge_tts.exceptions.NoAudioReceived, aiohttp.ClientError, asyncio.TimeoutError) as erro:
+            if tentativa == tentativas - 1:
                 raise
-            await asyncio.sleep(3 * (tentativa + 1))
+            espera = min(60, 5 * 2 ** tentativa)
+            print(f"  voz falhou ({type(erro).__name__}); nova tentativa em {espera} s", flush=True)
+            await asyncio.sleep(espera)
     raise AssertionError("inalcançável")
 
 

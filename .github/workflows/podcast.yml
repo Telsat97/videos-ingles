@@ -41,7 +41,7 @@ jobs:
       - name: Dependências
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          python -m pip install -q edge-tts numpy
+          python -m pip install -q edge-tts==7.4.1 numpy
       - name: Narração (sem render)
         run: python tools/produzir.py "${{ inputs.roteiro }}" --sem-render
       - name: Dados do episódio

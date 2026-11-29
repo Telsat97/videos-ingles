@@ -62,7 +62,7 @@ jobs:
         if: steps.hora.outputs.vai == 'true'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          python -m pip install -q edge-tts numpy
+          python -m pip install -q edge-tts==7.4.1 numpy
           python tools/produzir.py "${{ steps.hora.outputs.roteiro }}" --sem-render
       - name: Dados do episódio
         id: info
