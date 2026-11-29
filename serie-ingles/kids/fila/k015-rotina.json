@@ -1,0 +1,274 @@
+{
+  "slug": "k015-rotina",
+  "episodio": 415,
+  "formato": "kids",
+  "titulo": "Rotina do dia em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Iris",
+      "tipo": "menina",
+      "pele": "#D9A066",
+      "cabelo": {
+        "cor": "#5B3A29",
+        "estilo": "cacheado"
+      },
+      "roupa": "#E76F51",
+      "roupa2": "#264653",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "cachorro",
+      "nome": "Pipa",
+      "cor": "#D2B48C",
+      "cor2": "#FFFFFF"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-ThalitaMultilingualNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%"
+    }
+  },
+  "post": {
+    "titulo": "Acordar, comer, dormir: ROTINA em INGLÊS com a Iris e a Pipa ⏰",
+    "descricao": "Aprenda a rotina do dia em inglês: wake up, brush, eat, bath e sleep! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#rotina"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Pipa! E essa é a minha amiga Iris!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Iris!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai passar o dia da Iris e aprender a rotina em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "⏰",
+      "quantidade": 1,
+      "en": "wake up",
+      "pt": "acordar",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Bom dia! O sol nasceu, hora de acordar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Wake up!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: wake up!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🪥",
+      "quantidade": 1,
+      "en": "brush",
+      "pt": "escovar os dentes",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Esfrega, esfrega, esfrega os dentinhos!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Brush!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: brush!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🥣",
+      "quantidade": 1,
+      "en": "eat",
+      "pt": "comer",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Hmm, que fome! Hora de comer!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Eat!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: eat!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🛁",
+      "quantidade": 1,
+      "en": "bath",
+      "pt": "tomar banho",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Splash, splash! Hora do banho com espuma!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bath!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bath!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "😴",
+      "quantidade": 1,
+      "en": "sleep",
+      "pt": "dormir",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Shhh! A lua chegou, hora de dormir!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Sleep!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: sleep!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Acordar, escovar os dentes, comer, tomar banho, dormir!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "desafio": true,
+      "imagem": "😴",
+      "en": "sleep",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz dormir em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Sleep!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Dormir é sleep! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual é a parte favorita da rotina do seu filho. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "slug": "k016-borboletas-e-flores",
+  "episodio": 416,
+  "formato": "kids",
+  "titulo": "Borboleta, abelha e flor em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Ravi",
+      "tipo": "menino",
+      "pele": "#B07A4F",
+      "cabelo": {
+        "cor": "#1A1A1A",
+        "estilo": "curto"
+      },
+      "roupa": "#118AB2",
+      "roupa2": "#FFD166",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "papagaio",
+      "nome": "Bidu",
+      "cor": "#E63946",
+      "cor2": "#FFB703"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "Borboleta, abelha e flor em INGLÊS com o Ravi e o Bidu 🦋",
+    "descricao": "Aprenda o jardim em inglês: butterfly, bee, flower, tree e bird! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#jardim"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Bidu! E esse é o meu amigo Ravi!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Ravi!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai passear pelo jardim e descobrir os bichinhos e as plantas em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦋",
+      "quantidade": 1,
+      "en": "butterfly",
+      "pt": "borboleta",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Olha só! Ela bate as asinhas coloridas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Butterfly!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: butterfly!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐝",
+      "quantidade": 1,
+      "en": "bee",
+      "pt": "abelha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Bzzzz, bzzzz! Ela faz mel docinho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bee!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bee!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🌸",
+      "quantidade": 1,
+      "en": "flower",
+      "pt": "flor",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Que cheirinho bom! Ela é bem bonita!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Flower!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: flower!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🌳",
+      "quantidade": 1,
+      "en": "tree",
+      "pt": "árvore",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Bem alta, com folhas verdinhas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Tree!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: tree!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐦",
+      "quantidade": 1,
+      "en": "bird",
+      "pt": "passarinho",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Piu, piu! Ele canta lá no alto!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bird!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bird!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Borboleta, abelha, flor, árvore, passarinho!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🐝",
+      "en": "bee",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz abelha em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bee!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Abelha é bee! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual bichinho do jardim o seu filho mais gosta. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

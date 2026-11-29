@@ -1,0 +1,130 @@
+{
+  "slug": "d051-already-yet",
+  "episodio": 251,
+  "formato": "dica",
+  "titulo": "Already vs Yet",
+  "tema": "Haven't eaten already?",
+  "post": {
+    "titulo": "Already vs yet: say “I haven’t eaten yet”",
+    "descricao": "Already vs yet: in a negative sentence, use yet. ❌ I haven't eaten already. ✅ I haven't eaten yet.\nUse already for something that is done.",
+    "hashtags": [
+      "#englishgrammar",
+      "#learnenglish",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "I haven't eaten\nalready.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "I haven't eaten already. Do you say it like this? Check it.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "not done = yet\ndone = already",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Use yet in negative sentences, and in questions.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Use already for something that is done.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "haven't + yet"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I haven't\neaten yet.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "The sentence is negative, so say:"
+        },
+        {
+          "voz": "en",
+          "texto": "I haven't eaten yet.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "haven't + yet"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "I haven't eaten yet.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "I've already eaten.\nHave you eaten yet?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: done things get already. Questions get yet.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "I've already eaten. Have you eaten yet?",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "already = done · yet = not done"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I haven't called\nher ___.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Is the sentence negative? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ],
+      "opcoes": [
+        "already",
+        "yet"
+      ]
+    }
+  ]
+}

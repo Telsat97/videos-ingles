@@ -1,0 +1,130 @@
+{
+  "slug": "d050-win-beat",
+  "episodio": 250,
+  "formato": "dica",
+  "titulo": "Win vs Beat",
+  "tema": "Win or beat him?",
+  "post": {
+    "titulo": "Win vs beat: say “I beat him at chess”",
+    "descricao": "Win vs beat: use beat for a person or a team. ❌ I won him at chess. ✅ I beat him at chess.\nYou win a game or a prize; you beat the other player.",
+    "hashtags": [
+      "#englishgrammar",
+      "#learnenglish",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "I won him\nat chess.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "I won him at chess. Does it sound right? Check it.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "win = game, prize\nbeat = person",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "You win a game or a prize.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "You beat a person or a team.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "beat + person"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I beat him\nat chess.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "The other player is a person, so say:"
+        },
+        {
+          "voz": "en",
+          "texto": "I beat him at chess.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "beat him"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "I beat him at chess.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "I won the game.\nI beat him.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: the game is won. The player is beaten.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "I won the game. I beat him.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "win + game · beat + person"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Our team ___\nthe other team.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Is the other team a person or a game? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ],
+      "opcoes": [
+        "won",
+        "beat"
+      ]
+    }
+  ]
+}

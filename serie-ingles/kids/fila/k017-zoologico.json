@@ -1,0 +1,274 @@
+{
+  "slug": "k017-zoologico",
+  "episodio": 417,
+  "formato": "kids",
+  "titulo": "Animais do zoológico em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Bia",
+      "tipo": "menina",
+      "pele": "#F6D5B5",
+      "cabelo": {
+        "cor": "#A0522D",
+        "estilo": "marias"
+      },
+      "roupa": "#EF476F",
+      "roupa2": "#FFD166",
+      "olhos": "#3A6EA5"
+    },
+    "animal": {
+      "tipo": "gato",
+      "nome": "Tigre",
+      "cor": "#6C757D",
+      "cor2": "#E9ECEF"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%"
+    }
+  },
+  "post": {
+    "titulo": "Leão, elefante e girafa: ZOOLÓGICO em INGLÊS com a Bia e o Tigre 🦁",
+    "descricao": "Aprenda os animais do zoológico em inglês: lion, elephant, giraffe, monkey e zebra! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#zoologico"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Tigre! E essa é a minha amiga Bia!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Bia!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai visitar o zoológico e conhecer os bichos grandões em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦁",
+      "quantidade": 1,
+      "en": "lion",
+      "pt": "leão",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Grrr! Ele é o rei da selva!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Lion!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: lion!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐘",
+      "quantidade": 1,
+      "en": "elephant",
+      "pt": "elefante",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Que grandão! Ele tem uma tromba comprida!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Elephant!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: elephant!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦒",
+      "quantidade": 1,
+      "en": "giraffe",
+      "pt": "girafa",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Que pescoção! Ela come folhas lá no alto!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Giraffe!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: giraffe!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐵",
+      "quantidade": 1,
+      "en": "monkey",
+      "pt": "macaco",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Uh-uh-ah-ah! Ele pula de galho em galho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Monkey!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: monkey!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦓",
+      "quantidade": 1,
+      "en": "zebra",
+      "pt": "zebra",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela tem listras pretas e brancas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Zebra!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: zebra!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Leão, elefante, girafa, macaco, zebra!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🐘",
+      "en": "elephant",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz elefante em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Elephant!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Elefante é elephant! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual é o bicho favorito do seu filho no zoológico. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}
