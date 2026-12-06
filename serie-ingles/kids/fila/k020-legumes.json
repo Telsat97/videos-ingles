@@ -1,0 +1,275 @@
+{
+  "slug": "k020-legumes",
+  "episodio": 420,
+  "formato": "kids",
+  "titulo": "Legumes e verduras em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Leo",
+      "tipo": "menino",
+      "pele": "#F1C27D",
+      "cabelo": {
+        "cor": "#5A3A1E",
+        "estilo": "curto"
+      },
+      "roupa": "#E76F51",
+      "roupa2": "#F4F1DE",
+      "olhos": "#2F5D3A"
+    },
+    "animal": {
+      "tipo": "cachorro",
+      "nome": "Tutti",
+      "cor": "#D9A066",
+      "cor2": "#7A4B24"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "Cenoura, milho e tomate: LEGUMES em INGLÊS com o Leo e o Tutti 🥕",
+    "descricao": "Aprenda os legumes em inglês: carrot, corn, potato, tomato e broccoli! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#legumes"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Tutti! E esse é o meu amigo Leo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Leo!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai para a cozinha conhecer os legumes e as verduras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🥕",
+      "quantidade": 1,
+      "en": "carrot",
+      "pt": "cenoura",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Crec, crec! Ela é crocante e laranjinha!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Carrot!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: carrot!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🌽",
+      "quantidade": 1,
+      "en": "corn",
+      "pt": "milho",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Olha só! Ele tem muitos grãozinhos amarelos!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Corn!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: corn!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🥔",
+      "quantidade": 1,
+      "en": "potato",
+      "pt": "batata",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Hum! Ela fica uma delícia frita!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Potato!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: potato!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🍅",
+      "quantidade": 1,
+      "en": "tomato",
+      "pt": "tomate",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Redondinho e vermelho! Ele vai bem na salada!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Tomato!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: tomato!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🥦",
+      "quantidade": 1,
+      "en": "broccoli",
+      "pt": "brócolis",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Parece uma arvorezinha! Faz bem pra gente!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Broccoli!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: broccoli!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cenoura, milho, batata, tomate, brócolis!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "desafio": true,
+      "imagem": "🥕",
+      "en": "carrot",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz cenoura em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Carrot!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Cenoura é carrot! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual legume seu filho mais gosta de comer. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

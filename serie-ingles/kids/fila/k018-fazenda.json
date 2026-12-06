@@ -1,0 +1,275 @@
+{
+  "slug": "k018-fazenda",
+  "episodio": 418,
+  "formato": "kids",
+  "titulo": "Animais da fazenda em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Tomás",
+      "tipo": "menino",
+      "pele": "#C68642",
+      "cabelo": {
+        "cor": "#3B2314",
+        "estilo": "cacheado"
+      },
+      "roupa": "#2A9D8F",
+      "roupa2": "#F4A261",
+      "olhos": "#4A2C17"
+    },
+    "animal": {
+      "tipo": "sapo",
+      "nome": "Pulo",
+      "cor": "#4C9F38",
+      "cor2": "#C9E265"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "Vaca, porco e cavalo: FAZENDA em INGLÊS com o Tomás e o Pulo 🐄",
+    "descricao": "Aprenda os animais da fazenda em inglês: cow, pig, horse, sheep e duck! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#fazenda"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Pulo! E esse é o meu amigo Tomás!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Tomás!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai visitar a fazenda e conhecer os bichos em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐄",
+      "quantidade": 1,
+      "en": "cow",
+      "pt": "vaca",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Muuu! Ela dá leite fresquinho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cow!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: cow!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐖",
+      "quantidade": 1,
+      "en": "pig",
+      "pt": "porco",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Óinc, óinc! Ele adora brincar na lama!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Pig!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: pig!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐴",
+      "quantidade": 1,
+      "en": "horse",
+      "pt": "cavalo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Que rápido! Ele corre pelo campo todo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Horse!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: horse!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐑",
+      "quantidade": 1,
+      "en": "sheep",
+      "pt": "ovelha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Béé! Ela tem lã fofinha!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Sheep!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: sheep!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦆",
+      "quantidade": 1,
+      "en": "duck",
+      "pt": "pato",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Quá, quá! Ele nada na lagoa!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Duck!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: duck!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Vaca, porco, cavalo, ovelha, pato!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🐄",
+      "en": "cow",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz vaca em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cow!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Vaca é cow! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual bicho da fazenda seu filho mais gosta. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

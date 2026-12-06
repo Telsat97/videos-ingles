@@ -1,0 +1,274 @@
+{
+  "slug": "k019-fundo-do-mar",
+  "episodio": 419,
+  "formato": "kids",
+  "titulo": "Bichos do mar em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Mila",
+      "tipo": "menina",
+      "pele": "#E8B98A",
+      "cabelo": {
+        "cor": "#6B3E26",
+        "estilo": "rabo"
+      },
+      "roupa": "#06AED5",
+      "roupa2": "#FFD166",
+      "olhos": "#5B3A29"
+    },
+    "animal": {
+      "tipo": "coelho",
+      "nome": "Lilica",
+      "cor": "#E9D8C4",
+      "cor2": "#F4A6C0"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-FranciscaNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%"
+    }
+  },
+  "post": {
+    "titulo": "Peixe, baleia e polvo: FUNDO DO MAR em INGLÊS com a Mila e a Lilica 🐳",
+    "descricao": "Aprenda os bichos do mar em inglês: fish, whale, crab, turtle e octopus! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#fundodomar"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Lilica! E essa é a minha amiga Mila!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Mila!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai mergulhar no fundo do mar e conhecer os bichinhos em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐟",
+      "quantidade": 1,
+      "en": "fish",
+      "pt": "peixe",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Glub, glub! Ele nada rapidinho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Fish!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: fish!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐳",
+      "quantidade": 1,
+      "en": "whale",
+      "pt": "baleia",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Que enorme! Ela é o maior bicho do mar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Whale!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: whale!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦀",
+      "quantidade": 1,
+      "en": "crab",
+      "pt": "caranguejo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele anda de lado, clique, clique!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Crab!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: crab!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐢",
+      "quantidade": 1,
+      "en": "turtle",
+      "pt": "tartaruga",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Devagarzinho! Ela carrega a casa nas costas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Turtle!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: turtle!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐙",
+      "quantidade": 1,
+      "en": "octopus",
+      "pt": "polvo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem oito bracinhos!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Octopus!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: octopus!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Peixe, baleia, caranguejo, tartaruga, polvo!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🐢",
+      "en": "turtle",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz tartaruga em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Turtle!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Tartaruga é turtle! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual bicho do mar seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

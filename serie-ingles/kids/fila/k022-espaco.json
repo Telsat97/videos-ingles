@@ -1,0 +1,275 @@
+{
+  "slug": "k022-espaco",
+  "episodio": 422,
+  "formato": "kids",
+  "titulo": "Viagem ao espaço em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Kai",
+      "tipo": "menino",
+      "pele": "#9C6B4E",
+      "cabelo": {
+        "cor": "#111111",
+        "estilo": "black"
+      },
+      "roupa": "#3A86FF",
+      "roupa2": "#FFBE0B",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "gato",
+      "nome": "Cometa",
+      "cor": "#34495E",
+      "cor2": "#BDC3C7"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "Lua, foguete e planeta: ESPAÇO em INGLÊS com o Kai e o Cometa 🚀",
+    "descricao": "Aprenda as palavras do espaço em inglês: moon, rocket, planet, alien e astronaut! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#espaco"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Cometa! E esse é o meu amigo Kai!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Kai!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai viajar pelo espaço e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🌙",
+      "quantidade": 1,
+      "en": "moon",
+      "pt": "lua",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela brilha de noite no céu!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Moon!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: moon!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🚀",
+      "quantidade": 1,
+      "en": "rocket",
+      "pt": "foguete",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Três, dois, um! Ele sobe bem rápido!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Rocket!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: rocket!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🪐",
+      "quantidade": 1,
+      "en": "planet",
+      "pt": "planeta",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Olha o anel! Ele gira lá no espaço!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Planet!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: planet!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "👽",
+      "quantidade": 1,
+      "en": "alien",
+      "pt": "alienígena",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é verdinho e vem de longe!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Alien!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: alien!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🧑‍🚀",
+      "quantidade": 1,
+      "en": "astronaut",
+      "pt": "astronauta",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele usa um capacete e flutua no espaço!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Astronaut!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: astronaut!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Lua, foguete, planeta, alienígena, astronauta!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "desafio": true,
+      "imagem": "🚀",
+      "en": "rocket",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz foguete em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Rocket!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Foguete é rocket! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários o que seu filho quer ver no espaço. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

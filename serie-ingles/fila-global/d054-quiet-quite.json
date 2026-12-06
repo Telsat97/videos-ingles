@@ -1,0 +1,130 @@
+{
+  "slug": "d054-quiet-quite",
+  "episodio": 254,
+  "formato": "dica",
+  "titulo": "Quiet vs Quite",
+  "tema": "Quiet or quite?",
+  "post": {
+    "titulo": "Quiet vs quite: the spelling trap",
+    "descricao": "Quiet vs quite: quiet means with little noise, and quite means fairly.\n❌ Please be quite. ✅ Please be quiet.",
+    "hashtags": [
+      "#englishgrammar",
+      "#learnenglish",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Please be quite.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Please be quite. Is this right? Look closely.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "quiet = no noise\nquite = fairly",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quiet means with little or no noise. It has two syllables.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Quite means fairly. It has only one syllable.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "KWY-et · KWITE"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Please be quiet.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "We want no noise, so say:"
+        },
+        {
+          "voz": "en",
+          "texto": "Please be quiet.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "quiet = no noise"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "Please be quiet.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "It's quite cold.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: quite goes before an adjective, and it means fairly.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "It's quite cold today.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "quite = fairly"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "The library is\nvery ___.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word makes sense? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ],
+      "opcoes": [
+        "quiet",
+        "quite"
+      ]
+    }
+  ]
+}

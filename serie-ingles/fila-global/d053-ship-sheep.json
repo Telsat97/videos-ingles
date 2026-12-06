@@ -1,0 +1,139 @@
+{
+  "slug": "d053-ship-sheep",
+  "episodio": 253,
+  "formato": "dica",
+  "titulo": "Ship vs Sheep",
+  "tema": "Ship or sheep?",
+  "post": {
+    "titulo": "Ship vs sheep pronunciation: short or long?",
+    "descricao": "Ship vs sheep pronunciation: ship has a short, relaxed i sound, and sheep has a long ee sound.\n✅ The sheep is near the ship.",
+    "hashtags": [
+      "#englishpronunciation",
+      "#learnenglish",
+      "#spokenenglish",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "ship or sheep?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Do ship and sheep sound the same? They should not.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "two sounds"
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "ship = short i\nsheep = long ee",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Ship has a short, relaxed sound.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Sheep has a long ee sound, like a big smile.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "short · long"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "The sheep is\nnear the ship.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Listen to both:"
+        },
+        {
+          "voz": "en",
+          "texto": "Ship."
+        },
+        {
+          "voz": "en",
+          "texto": "Sheep."
+        },
+        {
+          "voz": "en",
+          "texto": "The sheep is near the ship.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "short · long"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "The sheep is near the ship.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "sit · seat\nfit · feet",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: the same trick works with more pairs.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "Sit. Seat. Fit. Feet.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "short · long"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Which word has\nthe long sound?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Ship or sheep? Which one is long? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ],
+      "opcoes": [
+        "ship",
+        "sheep"
+      ]
+    }
+  ]
+}

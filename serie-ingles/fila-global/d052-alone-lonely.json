@@ -1,0 +1,131 @@
+{
+  "slug": "d052-alone-lonely",
+  "episodio": 252,
+  "formato": "dica",
+  "titulo": "Alone vs Lonely",
+  "tema": "Alone or lonely?",
+  "post": {
+    "titulo": "Alone vs lonely: they are not the same",
+    "descricao": "Alone vs lonely: alone means no one is with you, and lonely is a sad feeling.\n✅ I live alone, but I'm not lonely.",
+    "hashtags": [
+      "#englishvocabulary",
+      "#learnenglish",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "alone or lonely?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "I live alone. Am I lonely? These two words are not the same.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "not the same"
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "alone = by yourself\nlonely = sad feeling",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Alone means no one is with you.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Lonely is a sad feeling.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "fact vs feeling"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I live alone,\nbut I'm not lonely.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "You can be alone and feel happy. Say:"
+        },
+        {
+          "voz": "en",
+          "texto": "I live alone, but I'm not lonely.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "alone = fact"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "I live alone, but I'm not lonely.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "lonely at a party",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: you can feel lonely, even with many people.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "I felt lonely at the big party.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "lonely = feeling"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "She lives ___,\nbut she isn't sad.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "She is not sad. Which word fits? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ],
+      "opcoes": [
+        "alone",
+        "lonely"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "slug": "k023-instrumentos",
+  "episodio": 423,
+  "formato": "kids",
+  "titulo": "Instrumentos musicais em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Alice",
+      "tipo": "menina",
+      "pele": "#FFDBB4",
+      "cabelo": {
+        "cor": "#8B4513",
+        "estilo": "cacheado"
+      },
+      "roupa": "#FB5607",
+      "roupa2": "#FFBE0B",
+      "olhos": "#4A7C59"
+    },
+    "animal": {
+      "tipo": "urso",
+      "nome": "Chico",
+      "cor": "#8B5A2B",
+      "cor2": "#D2B48C"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%"
+    }
+  },
+  "post": {
+    "titulo": "Tambor, piano e violão: INSTRUMENTOS em INGLÊS com a Alice e o Chico 🥁",
+    "descricao": "Aprenda os instrumentos em inglês: drum, guitar, piano, trumpet e violin! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#instrumentos"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Chico! E essa é a minha amiga Alice!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Alice!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai fazer uma banda e aprender os instrumentos em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "imagem": "🥁",
+      "quantidade": 1,
+      "en": "drum",
+      "pt": "tambor",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Bum, bum, bum! Ele faz bastante barulho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Drum!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: drum!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "imagem": "🎸",
+      "quantidade": 1,
+      "en": "guitar",
+      "pt": "violão",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Plim, plim! Ele tem cordas pra tocar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Guitar!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: guitar!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "imagem": "🎹",
+      "quantidade": 1,
+      "en": "piano",
+      "pt": "piano",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Do, ré, mi! Ele tem teclas pretas e brancas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Piano!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: piano!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "imagem": "🎺",
+      "quantidade": 1,
+      "en": "trumpet",
+      "pt": "trombeta",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tu-tu-tu! A gente sopra pra tocar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Trumpet!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: trumpet!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "imagem": "🎻",
+      "quantidade": 1,
+      "en": "violin",
+      "pt": "violino",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele toca músicas bem suaves!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Violin!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: violin!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Tambor, violão, piano, trombeta, violino!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "desafio": true,
+      "imagem": "🥁",
+      "en": "drum",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz tambor em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Drum!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Tambor é drum! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "escola",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual instrumento seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "d055-maybe-may-be",
+  "episodio": 255,
+  "formato": "dica",
+  "titulo": "Maybe vs May be",
+  "tema": "Maybe or may be?",
+  "post": {
+    "titulo": "Maybe vs may be: the easy test",
+    "descricao": "Maybe vs may be: maybe is one word that means perhaps, and may be is two words.\n❌ It maybe true. ✅ It may be true.",
+    "hashtags": [
+      "#englishgrammar",
+      "#learnenglish",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "It maybe true.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It maybe true. Does this look right? Check it.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "maybe = perhaps\nmay be = may + be",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Maybe is one word. It means perhaps.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "May be is two words. It follows the subject.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "it may be = it might be"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "It may be true.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "The subject is it, so say:"
+        },
+        {
+          "voz": "en",
+          "texto": "It may be true.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "subject + may be"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "It may be true.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Maybe it's true.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: maybe often starts a sentence.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "Maybe it's true.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "maybe = perhaps"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Our bus ___\nlate today.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Our bus is not here yet. Which one fits the sentence? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ],
+      "opcoes": [
+        "maybe",
+        "may be"
+      ]
+    }
+  ]
+}

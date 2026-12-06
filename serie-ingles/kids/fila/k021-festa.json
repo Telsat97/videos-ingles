@@ -1,0 +1,274 @@
+{
+  "slug": "k021-festa",
+  "episodio": 421,
+  "formato": "kids",
+  "titulo": "Festa de aniversário em inglês",
+  "personagens": {
+    "crianca": {
+      "nome": "Eva",
+      "tipo": "menina",
+      "pele": "#8D5524",
+      "cabelo": {
+        "cor": "#1B1B1B",
+        "estilo": "marias"
+      },
+      "roupa": "#9B5DE5",
+      "roupa2": "#F15BB5",
+      "olhos": "#3B2314"
+    },
+    "animal": {
+      "tipo": "papagaio",
+      "nome": "Mimosa",
+      "cor": "#2EC4B6",
+      "cor2": "#FFD166"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-ThalitaMultilingualNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%"
+    }
+  },
+  "post": {
+    "titulo": "Balão, presente e sorvete: FESTA em INGLÊS com a Eva e a Mimosa 🎈",
+    "descricao": "Aprenda as palavras da festa em inglês: balloon, gift, candle, ice cream e music! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#festa"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Mimosa! E essa é a minha amiga Eva!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Eva!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje tem festa! Vamos aprender as coisas de aniversário em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🎈",
+      "quantidade": 1,
+      "en": "balloon",
+      "pt": "balão",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Que colorido! Ele voa bem alto se a gente soltar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Balloon!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: balloon!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🎁",
+      "quantidade": 1,
+      "en": "gift",
+      "pt": "presente",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Surpresa! Tem um laço bem bonito!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Gift!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: gift!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🕯️",
+      "quantidade": 1,
+      "en": "candle",
+      "pt": "vela",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Faz um pedido e sopra a vela!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Candle!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: candle!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🍦",
+      "quantidade": 1,
+      "en": "ice cream",
+      "pt": "sorvete",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Hum, geladinho! Cuidado pra não derreter!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Ice cream!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: ice cream!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🎵",
+      "quantidade": 1,
+      "en": "music",
+      "pt": "música",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Lá, lá, lá! Vamos dançar na festa!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Music!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: music!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Balão, presente, vela, sorvete, música!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "desafio": true,
+      "imagem": "🎁",
+      "en": "gift",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz presente em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Gift!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Presente é gift! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual é a parte favorita da festa do seu filho. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}
