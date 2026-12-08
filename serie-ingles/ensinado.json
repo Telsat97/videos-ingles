@@ -710,6 +710,15 @@
       "ensina": [
         "Can you teach\nme English?"
       ]
+    },
+    {
+      "slug": "d040-she-doesnt",
+      "episodio": 240,
+      "titulo": "She doesn't",
+      "temas": [],
+      "ensina": [
+        "She doesn't\nlike tea."
+      ]
     }
   ]
 }
