@@ -1,16 +1,16 @@
 {
- "gerado": "2026-11-30",
+ "gerado": "2026-12-08",
  "videos": [
   {
    "video": "L2w1BIbwklI",
-   "views": 18180,
-   "estimatedMinutesWatched": 5775,
+   "views": 20159,
+   "estimatedMinutesWatched": 6363,
    "averageViewDuration": 43,
-   "averageViewPercentage": 71.31,
+   "averageViewPercentage": 71.14,
    "subscribersGained": 6,
-   "likes": 57,
+   "likes": 62,
    "comments": 1,
-   "shares": 22,
+   "shares": 23,
    "titulo": "Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar",
    "roteiro": ""
   },
@@ -29,16 +29,29 @@
   },
   {
    "video": "TCKxBjabcxw",
-   "views": 1113,
+   "views": 1114,
    "estimatedMinutesWatched": 93,
    "averageViewDuration": 16,
-   "averageViewPercentage": 48.83,
+   "averageViewPercentage": 48.97,
    "subscribersGained": 1,
    "likes": 10,
    "comments": 0,
    "shares": 2,
    "titulo": "Past tense ED pronunciation in 30 seconds",
    "roteiro": "d007-ed-pronunciation"
+  },
+  {
+   "video": "slrv15GiB_I",
+   "views": 1044,
+   "estimatedMinutesWatched": 121,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 38.64,
+   "subscribersGained": 0,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Then vs Than: the spelling trap",
+   "roteiro": "d029-then-than"
   },
   {
    "video": "Ui1OitzWf9A",
@@ -54,24 +67,11 @@
    "roteiro": "d015-lend-borrow"
   },
   {
-   "video": "slrv15GiB_I",
-   "views": 1042,
-   "estimatedMinutesWatched": 120,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 38.69,
-   "subscribersGained": 0,
-   "likes": 4,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Then vs Than: the spelling trap",
-   "roteiro": "d029-then-than"
-  },
-  {
    "video": "UWwXOFrePeQ",
-   "views": 1020,
+   "views": 1021,
    "estimatedMinutesWatched": 93,
    "averageViewDuration": 15,
-   "averageViewPercentage": 47.89,
+   "averageViewPercentage": 47.81,
    "subscribersGained": 1,
    "likes": 9,
    "comments": 1,
@@ -94,7 +94,7 @@
   },
   {
    "video": "1xQAFMCEfV0",
-   "views": 901,
+   "views": 902,
    "estimatedMinutesWatched": 116,
    "averageViewDuration": 18,
    "averageViewPercentage": 46.69,
@@ -158,6 +158,19 @@
    "roteiro": "d016-people-are"
   },
   {
+   "video": "4AySbzVcUl0",
+   "views": 531,
+   "estimatedMinutesWatched": 85,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 50.36000000000001,
+   "subscribersGained": 1,
+   "likes": 5,
+   "comments": 2,
+   "shares": 0,
+   "titulo": "Its or it's? The easy test to use",
+   "roteiro": "d033-its-its"
+  },
+  {
    "video": "2JFxjz0L3pE",
    "views": 517,
    "estimatedMinutesWatched": 47,
@@ -171,21 +184,8 @@
    "roteiro": "d028-speak-talk"
   },
   {
-   "video": "4AySbzVcUl0",
-   "views": 479,
-   "estimatedMinutesWatched": 76,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 47.52,
-   "subscribersGained": 1,
-   "likes": 4,
-   "comments": 2,
-   "shares": 0,
-   "titulo": "Its or it's? The easy test to use",
-   "roteiro": "d033-its-its"
-  },
-  {
    "video": "2CaX1HXNXIY",
-   "views": 471,
+   "views": 472,
    "estimatedMinutesWatched": 51,
    "averageViewDuration": 19,
    "averageViewPercentage": 53.33,
@@ -224,7 +224,7 @@
   },
   {
    "video": "fNaf7WAxqIw",
-   "views": 353,
+   "views": 354,
    "estimatedMinutesWatched": 37,
    "averageViewDuration": 20,
    "averageViewPercentage": 55.010000000000005,
@@ -249,17 +249,43 @@
    "roteiro": "d025-i-agree"
   },
   {
+   "video": "c8Wf7RVpl3g",
+   "views": 311,
+   "estimatedMinutesWatched": 36,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 38.86,
+   "subscribersGained": 0,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "How to pronounce Wednesday: say it like this",
+   "roteiro": "d035-wednesday"
+  },
+  {
    "video": "_UujQn4MVe0",
-   "views": 252,
-   "estimatedMinutesWatched": 30,
+   "views": 258,
+   "estimatedMinutesWatched": 31,
    "averageViewDuration": 16,
-   "averageViewPercentage": 43.7,
+   "averageViewPercentage": 44.14,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "titulo": "Lose vs Loose: the spelling trap in English",
    "roteiro": "d032-lose-loose"
+  },
+  {
+   "video": "lrOBz3XxK7g",
+   "views": 222,
+   "estimatedMinutesWatched": 24,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 69.94,
+   "subscribersGained": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "I have a doubt or a question? Say it right",
+   "roteiro": "d036-doubt-question"
   },
   {
    "video": "1cnv5abG4dM",
@@ -392,6 +418,19 @@
    "roteiro": "d008-used-to"
   },
   {
+   "video": "FYnWumaFgH0",
+   "views": 136,
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 114.03000000000002,
+   "subscribersGained": 1,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Everyone is or are? Quick answer",
+   "roteiro": "d034-everyone-is"
+  },
+  {
    "video": "u3lMHoKrlp8",
    "views": 129,
    "estimatedMinutesWatched": 76,
@@ -458,16 +497,29 @@
   },
   {
    "video": "uj7VAnCfO-w",
-   "views": 51,
-   "estimatedMinutesWatched": 18,
-   "averageViewDuration": 68,
-   "averageViewPercentage": 70.36,
+   "views": 56,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 65,
+   "averageViewPercentage": 67.98,
    "subscribersGained": 1,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "titulo": "Açaí congelado nunca mais! Venda com qualidade. #acaì #loja #trafego #cremoso",
    "roteiro": ""
+  },
+  {
+   "video": "WTk5wcEdmEs",
+   "views": 48,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 27.16,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Do the needful? A clearer email phrase",
+   "roteiro": "d037-do-the-needful"
   },
   {
    "video": "oGDM9IhIJCw",
@@ -510,7 +562,7 @@
   },
   {
    "video": "-OvNXJYXVGw",
-   "views": 31,
+   "views": 35,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 20,
    "averageViewPercentage": 39.01,
@@ -519,6 +571,19 @@
    "comments": 0,
    "shares": 0,
    "titulo": "Receita Federal e agora ? Rifas! #rifa #sorteios #receitafederal",
+   "roteiro": ""
+  },
+  {
+   "video": "nXP3BQhSBhA",
+   "views": 34,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 92.03,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "O NOVO Milkshake do Bobs, e aí já Experimentou?",
    "roteiro": ""
   },
   {
@@ -535,19 +600,6 @@
    "roteiro": "ep003-frases-aeroporto"
   },
   {
-   "video": "nXP3BQhSBhA",
-   "views": 29,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 6,
-   "averageViewPercentage": 89.29,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "O NOVO Milkshake do Bobs, e aí já Experimentou?",
-   "roteiro": ""
-  },
-  {
    "video": "McWXlfvmbwo",
    "views": 28,
    "estimatedMinutesWatched": 5,
@@ -562,7 +614,7 @@
   },
   {
    "video": "p68u-1ZW0GU",
-   "views": 25,
+   "views": 26,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 26,
    "averageViewPercentage": 3.11,
@@ -575,12 +627,12 @@
   },
   {
    "video": "sUjc3lMr8RI",
-   "views": 24,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 30.099999999999998,
+   "views": 25,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 29.67,
    "subscribersGained": 0,
-   "likes": -1,
+   "likes": 0,
    "comments": 0,
    "shares": 0,
    "titulo": "🚀 Luminária OVNI 3D – Quando a Criatividade Pousa na Sua Mesa!",
@@ -597,58 +649,6 @@
    "comments": 0,
    "shares": 1,
    "titulo": "Como Praticar Inglês - você ERROU muito",
-   "roteiro": ""
-  },
-  {
-   "video": "JHyp-6Kkyx0",
-   "views": 15,
-   "estimatedMinutesWatched": 32,
-   "averageViewDuration": 193,
-   "averageViewPercentage": 12.33,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 2,
-   "titulo": "20 Common English Mistakes (and How to Fix Them) | English Lesson A2-B1 | Ep. 2",
-   "roteiro": ""
-  },
-  {
-   "video": "AD7NFMhukC8",
-   "views": 14,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 23.05,
-   "subscribersGained": 0,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "😭🤬Pior Combo do McDonald’s na Edição Minecraft #mcdonalds #mincraft",
-   "roteiro": ""
-  },
-  {
-   "video": "0ZSJVIYLJ9g",
-   "views": 10,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 36.96,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Farmácia! Acertando estoque na prática 🫡",
-   "roteiro": ""
-  },
-  {
-   "video": "ftBHzQuOlBY",
-   "views": 9,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 2.54,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Inglês dos FAMOSOS - Este vídeo é para os PREGUIÇOSOS",
    "roteiro": ""
   }
  ],
@@ -793,9 +793,9 @@
   },
   {
    "day": "2026-10-24",
-   "views": 1912,
+   "views": 1897,
    "subscribersGained": 0,
-   "estimatedMinutesWatched": 286
+   "estimatedMinutesWatched": 284
   },
   {
    "day": "2026-10-25",
@@ -1003,9 +1003,51 @@
   },
   {
    "day": "2026-11-28",
-   "views": 841,
+   "views": 838,
    "subscribersGained": 2,
-   "estimatedMinutesWatched": 175
+   "estimatedMinutesWatched": 174
+  },
+  {
+   "day": "2026-11-29",
+   "views": 491,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 125
+  },
+  {
+   "day": "2026-11-30",
+   "views": 434,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 94
+  },
+  {
+   "day": "2026-12-01",
+   "views": 252,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 71
+  },
+  {
+   "day": "2026-12-02",
+   "views": 363,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 85
+  },
+  {
+   "day": "2026-12-03",
+   "views": 273,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 76
+  },
+  {
+   "day": "2026-12-04",
+   "views": 543,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 123
+  },
+  {
+   "day": "2026-12-05",
+   "views": 445,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 117
   }
  ]
 }
