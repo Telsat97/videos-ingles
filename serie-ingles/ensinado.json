@@ -719,6 +719,15 @@
       "ensina": [
         "She doesn't\nlike tea."
       ]
+    },
+    {
+      "slug": "d041-turn-on-light",
+      "episodio": 241,
+      "titulo": "Turn on the light",
+      "temas": [],
+      "ensina": [
+        "Turn on the\nlight, please."
+      ]
     }
   ]
 }
