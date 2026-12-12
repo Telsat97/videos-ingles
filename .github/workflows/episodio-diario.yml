@@ -7,7 +7,7 @@ name: Episódio diário
 
 on:
   schedule:
-    - cron: '17 */2 * * *'  # quase sempre só confere a agenda e termina em segundos
+    - cron: '17 * * * *'  # de hora em hora (o GitHub pula muitas); quase sempre só confere a agenda e termina em segundos
   workflow_dispatch:
     inputs:
       rodada:
