@@ -90,11 +90,11 @@
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!",
+      "grande": "Your turn!\nShe studies... (hard)",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Say it like Leo:",
+          "texto": "Your turn. Talk about your friend.",
           "mostra": "grande"
         },
         {
@@ -102,10 +102,12 @@
           "mostra": "suavez"
         },
         {
-          "voz": "leo",
-          "texto": "I work hard every day."
+          "voz": "boss",
+          "texto": "She studies hard every night.",
+          "mostra": "pequeno"
         }
-      ]
+      ],
+      "pequeno": "She studies hard every night."
     },
     {
       "tipo": "tela",
