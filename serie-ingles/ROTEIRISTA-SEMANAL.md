@@ -42,6 +42,19 @@ dia), sem repetir conteúdo. Escreva em 2 linhas o que você concluiu; isso entr
   palavra-chave + a resposta; depois linha ❌/✅. 3–5 hashtags, sem #shorts.
 - Se o "erro" não for de fato errado (ex.: "very tired"), não o apresente como errado: use visual "regra" na 1ª
   tela e enquadre como "mais forte/mais natural". Inglês internacional válido (ex.: indiano) nunca é "errado".
+- **Como ensinar (ver `serie-ingles/analise/PEDAGOGIA-SHORTS.md`):** a pessoa tenta antes de ver a resposta; o
+  "Your turn" usa uma frase NOVA (nunca a 3ª repetição da mesma); uma ideia só, regra em até 12 palavras, menos
+  de 25 s de fala; o quiz final se responde com o que apareceu no vídeo ("Not sure? Watch the start again.").
+- **Formatos em teste (dez/2026, A/B):** além da "dica" normal, "quiz primeiro" (o teste abre o vídeo; marque
+  `"formato_teste": "quiz-primeiro"`) e "mini-história" (dois personagens, o erro gera um mal-entendido; marque
+  `"formato_teste": "mini-historia"`). Modelos: os d045–d052 marcados com `formato_teste` em fila-global/ ou
+  publicados-global/. Nunca o mesmo formato em dois Shorts seguidos. Quando o Raio-X decidir o vencedor, o dono
+  atualiza esta regra.
+- **Escolha do tema:** erro que MUDA o sentido (de preferência engraçado: hardly, boring, lost the bus); palavras
+  A1–A2 do dia a dia; título = a dúvida exata que alguém digitaria ("X or Y?"); erro que alunos de muitas línguas
+  cometem; pronúncia só em par que se ouve (ship/sheep, hungry/angry).
+- **Evite:** coisa regional ou de estilo (do the needful); regra que pede lista ou tabela de tempos; falso amigo de
+  um só grupo de línguas; abrir com aviso, contexto ou número sem fonte.
 
 ## 4. Fila infantil (formato "kids", desenho 3D, só Drive → TikTok/Facebook)
 Copie a estrutura de serie-ingles/kids/fila/k002-partes-do-corpo.json (ou de kids/publicados/): formato "kids";

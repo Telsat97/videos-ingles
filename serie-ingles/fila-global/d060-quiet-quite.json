@@ -1,12 +1,12 @@
 {
-  "slug": "d048-good-well",
-  "episodio": 248,
+  "slug": "d060-quiet-quite",
+  "episodio": 260,
   "formato": "dica",
-  "titulo": "Good vs Well",
-  "tema": "Speak good?",
+  "titulo": "Quiet vs Quite",
+  "tema": "Quiet or quite?",
   "post": {
-    "titulo": "Good vs well: say “speak English well”",
-    "descricao": "Good vs well: use well after a verb. ❌ I speak English good. ✅ I speak English well.\nGood describes a noun; well describes an action.",
+    "titulo": "Quiet vs quite: the spelling trap",
+    "descricao": "Quiet vs quite: quiet means with little noise, and quite means fairly.\n❌ Please be quite. ✅ Please be quiet.",
     "hashtags": [
       "#englishgrammar",
       "#learnenglish",
@@ -28,11 +28,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "I speak\nEnglish good.",
+      "grande": "Please be quite.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "I speak English good. Do you say it like this? Check it.",
+          "texto": "Please be quite. Is this right? Look closely.",
           "mostra": "grande"
         }
       ]
@@ -40,37 +40,37 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "good = noun\nwell = verb",
+      "grande": "quiet = no noise\nquite = fairly",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Good describes a noun, like a good singer.",
+          "texto": "Quiet means with little or no noise. It has two syllables.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Well describes a verb, like sings well.",
+          "texto": "Quite means fairly. It has only one syllable.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "well + action"
+      "pequeno": "KWY-et · KWITE"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I speak\nEnglish well.",
+      "grande": "Please be quiet.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "The action is speak, so say:"
+          "texto": "We want no noise, so say:"
         },
         {
           "voz": "en",
-          "texto": "I speak English well.",
+          "texto": "Please be quiet.",
           "mostra": "grande"
         }
       ],
-      "pequeno": "speak well"
+      "pequeno": "quiet = no noise"
     },
     {
       "tipo": "tela",
@@ -79,7 +79,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "I speak English well.",
+          "texto": "Please be quiet.",
           "mostra": "grande"
         },
         {
@@ -91,29 +91,29 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "a good singer\nsings well",
+      "grande": "It's quite cold.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: the noun gets good. The action gets well.",
+          "texto": "Bonus: quite goes before an adjective, and it means fairly.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "She is a good singer. She sings well.",
+          "texto": "It's quite cold today.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "good + noun · well + verb"
+      "pequeno": "quite = fairly"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "He plays\nthe piano ___.",
+      "grande": "The library is\nvery ___.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Is the word about an action? Comment A or B!",
+          "texto": "Which word makes sense? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -122,8 +122,8 @@
         }
       ],
       "opcoes": [
-        "good",
-        "well"
+        "quiet",
+        "quite"
       ]
     }
   ]

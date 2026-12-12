@@ -1,0 +1,134 @@
+{
+  "slug": "d052-hungry-angry",
+  "episodio": 252,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Hungry or angry?",
+  "tema": "I'm angry? (hungry)",
+  "post": {
+    "titulo": "HUNGRY or ANGRY? Don't drop the H",
+    "descricao": "Hungry /ˈhʌŋɡri/ starts with an H sound: HUN-gry. Angry /ˈæŋɡri/ has no H and a different vowel: AN-gry.\nHungry = you want food. Angry = you are mad.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishpronunciation",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: Mia, I'm angry!\n(he wants pizza 🍕)",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Mia, I'm angry!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: Angry?!\nWhat did I do? 😟",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Angry? Why? What did I do?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "HUNGRY = want food\nANGRY = mad",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo wanted hungry. Hear the H: hungry. Angry.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I'm hungry.\nLet's get pizza!",
+      "pequeno": "Mia: Oh! Me too! 🍕",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "I'm hungry. Let's get pizza!",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Oh! Me too!",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nSay both:",
+      "pequeno": "I'm hungry. I'm not angry.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say both words.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I'm hungry. I'm not angry.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Let's eat now!\nI'm so ___!",
+      "opcoes": [
+        "angry",
+        "hungry"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Leo gave you the clue.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

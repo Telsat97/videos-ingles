@@ -1,12 +1,12 @@
 {
-  "slug": "d046-look-forward-to",
-  "episodio": 246,
+  "slug": "d047-should-have",
+  "episodio": 247,
   "formato": "dica",
-  "titulo": "Look forward to",
-  "tema": "Forward to meet?",
+  "titulo": "Should have",
+  "tema": "Should of?",
   "post": {
-    "titulo": "Look forward to meeting you: not “to meet”",
-    "descricao": "Look forward to meeting you, not “to meet”: here “to” is a preposition, so use the -ing form.\n❌ I look forward to meet you. ✅ I look forward to meeting you.",
+    "titulo": "Should have or should of? Write it right",
+    "descricao": "Should have, not should of: after should, could and would, use have. I should have called you.\n❌ I should of called you. ✅ I should have called you.",
     "hashtags": [
       "#englishgrammar",
       "#learnenglish",
@@ -28,11 +28,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "I look forward\nto meet you.",
+      "grande": "I should of\ncalled you.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "I look forward to meet you. Many learners say this. Is it right?",
+          "texto": "I should of called you. Many people write this. Is it right?",
           "mostra": "grande"
         }
       ]
@@ -40,37 +40,37 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "look forward to\n+ -ing",
+      "grande": "should have\ncould have",
       "falas": [
         {
           "voz": "narr",
-          "texto": "In this phrase, to is a preposition, not part of a verb.",
+          "texto": "Should've sounds like should of, but we write have.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "After a preposition, use the -ing form.",
+          "texto": "Use have after should, could and would.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "to + verb-ing"
+      "pequeno": "should + have"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I look forward\nto meeting you.",
+      "grande": "I should have\ncalled you.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "So say:"
+          "texto": "So write:"
         },
         {
           "voz": "en",
-          "texto": "I look forward to meeting you.",
+          "texto": "I should have called you.",
           "mostra": "grande"
         }
       ],
-      "pequeno": "to meeting"
+      "pequeno": "should've = should have"
     },
     {
       "tipo": "tela",
@@ -79,7 +79,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "I look forward to meeting you.",
+          "texto": "I should have called you.",
           "mostra": "grande"
         },
         {
@@ -91,29 +91,29 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "looking forward\nto hearing",
+      "grande": "could have\nwould have",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: it works in emails too.",
+          "texto": "Bonus: it works the same with could and would.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "I look forward to hearing from you.",
+          "texto": "I could have helped you.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "to hearing"
+      "pequeno": "could + have"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "We look forward\nto ___ you.",
+      "grande": "We could ___\nwon.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which form comes after to here? Comment A or B!",
+          "texto": "After could, which word do we write? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -122,8 +122,8 @@
         }
       ],
       "opcoes": [
-        "see",
-        "seeing"
+        "of",
+        "have"
       ]
     }
   ]

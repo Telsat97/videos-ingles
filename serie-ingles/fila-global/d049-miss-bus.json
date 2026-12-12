@@ -1,0 +1,134 @@
+{
+  "slug": "d049-miss-bus",
+  "episodio": 249,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Miss the bus",
+  "tema": "I lost the bus?",
+  "post": {
+    "titulo": "I LOST the bus? Your friend hears something else",
+    "descricao": "Miss vs lose: you miss a bus, a train or a flight.\n❌ I lost the bus. ✅ I missed the bus.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishvocabulary",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: Sorry I'm late.\nI lost the bus!",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Sorry I'm late. I lost the bus!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: You lost a whole bus?!\nWhere did you put it? 😳",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "You lost a whole bus? Where did you put it?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "MISS = too late\nLOSE = can't find it",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "You miss a bus when you are too late. Leo wanted missed.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Sorry I'm late.\nI missed the bus.",
+      "pequeno": "Mia: Oh, no problem! 👍",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "Sorry I'm late. I missed the bus.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Oh, no problem!",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\n(the train)",
+      "pequeno": "I missed the train.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. You were late for the train.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I missed the train.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I can't find my keys.\nI ___ them.",
+      "opcoes": [
+        "missed",
+        "lost"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Mia gave you the clue.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

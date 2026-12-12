@@ -1,0 +1,127 @@
+{
+  "slug": "d048-what-call",
+  "episodio": 248,
+  "formato": "dica",
+  "formato_teste": "quiz-primeiro",
+  "titulo": "What do you call it?",
+  "tema": "How do you call this?",
+  "post": {
+    "titulo": "HOW do you call this? or WHAT? Quick test",
+    "descricao": "Use what with call: What do you call this in English?\n❌ How do you call this? ✅ What do you call this?\nWith say, use how: How do you say this in English?",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "___ do you call\nthis in English?",
+      "opcoes": [
+        "What",
+        "How"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quick test. A or B? Three seconds.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "What do you call\nthis in English?",
+      "pequeno": "what + call",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A!"
+        },
+        {
+          "voz": "en",
+          "texto": "What do you call this in English?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "WHAT + call\nHOW + say",
+      "pequeno": "How do you say this in English?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "What goes with call. How goes with say.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "How do you say this in English?",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "___ do you say\n'thank you'\nin your language?",
+      "pequeno": "How do you say...",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say the full question.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "How do you say thank you in your language?",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "___ do you call\na baby cat?",
+      "opcoes": [
+        "How",
+        "What"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Harder one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

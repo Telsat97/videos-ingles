@@ -1,0 +1,127 @@
+{
+  "slug": "d045-ago",
+  "episodio": 245,
+  "formato": "dica",
+  "titulo": "Ago or before?",
+  "tema": "Ago or before?",
+  "post": {
+    "titulo": "Two years AGO or BEFORE two years? Quick test",
+    "descricao": "Ago comes after the time: two years ago.\n❌ I came here before two years. ✅ I came here two years ago.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I came here…",
+      "opcoes": [
+        "two years ago.",
+        "before two years."
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quick test. A or B? Three seconds.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I came here\ntwo years ago.",
+      "pequeno": "time + ago",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A!"
+        },
+        {
+          "voz": "en",
+          "texto": "I came here two years ago.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "TIME + AGO",
+      "pequeno": "five minutes ago · a week ago",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Ago comes after the time.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "Five minutes ago. A week ago.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "I called you…\n(3 days)",
+      "pequeno": "three days ago",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say the full sentence.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "I called you three days ago.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "She left…",
+      "opcoes": [
+        "an hour ago.",
+        "ago an hour."
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Harder one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ],
+  "formato_teste": "quiz-primeiro"
+}

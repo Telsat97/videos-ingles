@@ -1,16 +1,16 @@
 {
-  "slug": "d051-already-yet",
-  "episodio": 251,
+  "slug": "d059-ship-sheep",
+  "episodio": 259,
   "formato": "dica",
-  "titulo": "Already vs Yet",
-  "tema": "Haven't eaten already?",
+  "titulo": "Ship vs Sheep",
+  "tema": "Ship or sheep?",
   "post": {
-    "titulo": "Already vs yet: say “I haven’t eaten yet”",
-    "descricao": "Already vs yet: in a negative sentence, use yet. ❌ I haven't eaten already. ✅ I haven't eaten yet.\nUse already for something that is done.",
+    "titulo": "Ship vs sheep pronunciation: short or long?",
+    "descricao": "Ship vs sheep pronunciation: ship has a short, relaxed i sound, and sheep has a long ee sound.\n✅ The sheep is near the ship.",
     "hashtags": [
-      "#englishgrammar",
+      "#englishpronunciation",
       "#learnenglish",
-      "#commonmistakes",
+      "#spokenenglish",
       "#esl"
     ]
   },
@@ -27,50 +27,59 @@
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "erro",
-      "grande": "I haven't eaten\nalready.",
+      "visual": "regra",
+      "grande": "ship or sheep?",
       "falas": [
         {
           "voz": "narr",
-          "texto": "I haven't eaten already. Do you say it like this? Check it.",
+          "texto": "Do ship and sheep sound the same? They should not.",
           "mostra": "grande"
         }
-      ]
+      ],
+      "pequeno": "two sounds"
     },
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "not done = yet\ndone = already",
+      "grande": "ship = short i\nsheep = long ee",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Use yet in negative sentences, and in questions.",
+          "texto": "Ship has a short, relaxed sound.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Use already for something that is done.",
+          "texto": "Sheep has a long ee sound, like a big smile.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "haven't + yet"
+      "pequeno": "short · long"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I haven't\neaten yet.",
+      "grande": "The sheep is\nnear the ship.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "The sentence is negative, so say:"
+          "texto": "Listen to both:"
         },
         {
           "voz": "en",
-          "texto": "I haven't eaten yet.",
+          "texto": "Ship."
+        },
+        {
+          "voz": "en",
+          "texto": "Sheep."
+        },
+        {
+          "voz": "en",
+          "texto": "The sheep is near the ship.",
           "mostra": "grande"
         }
       ],
-      "pequeno": "haven't + yet"
+      "pequeno": "short · long"
     },
     {
       "tipo": "tela",
@@ -79,7 +88,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "I haven't eaten yet.",
+          "texto": "The sheep is near the ship.",
           "mostra": "grande"
         },
         {
@@ -91,29 +100,29 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "I've already eaten.\nHave you eaten yet?",
+      "grande": "sit · seat\nfit · feet",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: done things get already. Questions get yet.",
+          "texto": "Bonus: the same trick works with more pairs.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "I've already eaten. Have you eaten yet?",
+          "texto": "Sit. Seat. Fit. Feet.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "already = done · yet = not done"
+      "pequeno": "short · long"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I haven't called\nher ___.",
+      "grande": "Which word has\nthe long sound?",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Is the sentence negative? Comment A or B!",
+          "texto": "Ship or sheep? Which one is long? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -122,8 +131,8 @@
         }
       ],
       "opcoes": [
-        "already",
-        "yet"
+        "ship",
+        "sheep"
       ]
     }
   ]

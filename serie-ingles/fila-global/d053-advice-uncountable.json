@@ -1,16 +1,16 @@
 {
-  "slug": "d053-ship-sheep",
+  "slug": "d053-advice-uncountable",
   "episodio": 253,
   "formato": "dica",
-  "titulo": "Ship vs Sheep",
-  "tema": "Ship or sheep?",
+  "titulo": "Advice, not advices",
+  "tema": "An advice?",
   "post": {
-    "titulo": "Ship vs sheep pronunciation: short or long?",
-    "descricao": "Ship vs sheep pronunciation: ship has a short, relaxed i sound, and sheep has a long ee sound.\n✅ The sheep is near the ship.",
+    "titulo": "Advice or advices? Say it the right way",
+    "descricao": "Advice is uncountable: say some advice or a piece of advice, never an advice.\n❌ Can you give me an advice? ✅ Can you give me some advice?",
     "hashtags": [
-      "#englishpronunciation",
+      "#englishgrammar",
       "#learnenglish",
-      "#spokenenglish",
+      "#commonmistakes",
       "#esl"
     ]
   },
@@ -27,59 +27,50 @@
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "regra",
-      "grande": "ship or sheep?",
+      "visual": "erro",
+      "grande": "Can you give me\nan advice?",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Do ship and sheep sound the same? They should not.",
+          "texto": "Can you give me an advice? Wait. Does this sound right?",
           "mostra": "grande"
         }
-      ],
-      "pequeno": "two sounds"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "ship = short i\nsheep = long ee",
+      "grande": "advice =\nno a, no s",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Ship has a short, relaxed sound.",
+          "texto": "Advice is uncountable. We do not say an advice, or advices.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Sheep has a long ee sound, like a big smile.",
+          "texto": "Say some advice, or a piece of advice.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "short · long"
+      "pequeno": "some advice · a piece of advice"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "The sheep is\nnear the ship.",
+      "grande": "Can you give me\nsome advice?",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Listen to both:"
+          "texto": "So ask:"
         },
         {
           "voz": "en",
-          "texto": "Ship."
-        },
-        {
-          "voz": "en",
-          "texto": "Sheep."
-        },
-        {
-          "voz": "en",
-          "texto": "The sheep is near the ship.",
+          "texto": "Can you give me some advice?",
           "mostra": "grande"
         }
       ],
-      "pequeno": "short · long"
+      "pequeno": "some advice"
     },
     {
       "tipo": "tela",
@@ -88,7 +79,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "The sheep is near the ship.",
+          "texto": "Can you give me some advice?",
           "mostra": "grande"
         },
         {
@@ -100,29 +91,29 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "sit · seat\nfit · feet",
+      "grande": "a piece\nof advice",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: the same trick works with more pairs.",
+          "texto": "Bonus: you can also count it with a piece of.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "Sit. Seat. Fit. Feet.",
+          "texto": "Here is a piece of advice.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "short · long"
+      "pequeno": "a piece of advice"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Which word has\nthe long sound?",
+      "grande": "I need some ___.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Ship or sheep? Which one is long? Comment A or B!",
+          "texto": "Which word is correct after some? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -131,8 +122,8 @@
         }
       ],
       "opcoes": [
-        "ship",
-        "sheep"
+        "advice",
+        "advices"
       ]
     }
   ]

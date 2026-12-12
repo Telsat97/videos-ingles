@@ -1,12 +1,12 @@
 {
-  "slug": "d050-win-beat",
+  "slug": "d050-look-forward-to",
   "episodio": 250,
   "formato": "dica",
-  "titulo": "Win vs Beat",
-  "tema": "Win or beat him?",
+  "titulo": "Look forward to",
+  "tema": "Forward to meet?",
   "post": {
-    "titulo": "Win vs beat: say “I beat him at chess”",
-    "descricao": "Win vs beat: use beat for a person or a team. ❌ I won him at chess. ✅ I beat him at chess.\nYou win a game or a prize; you beat the other player.",
+    "titulo": "Look forward to meeting you: not “to meet”",
+    "descricao": "Look forward to meeting you, not “to meet”: here “to” is a preposition, so use the -ing form.\n❌ I look forward to meet you. ✅ I look forward to meeting you.",
     "hashtags": [
       "#englishgrammar",
       "#learnenglish",
@@ -28,11 +28,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "I won him\nat chess.",
+      "grande": "I look forward\nto meet you.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "I won him at chess. Does it sound right? Check it.",
+          "texto": "I look forward to meet you. Many learners say this. Is it right?",
           "mostra": "grande"
         }
       ]
@@ -40,37 +40,37 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "win = game, prize\nbeat = person",
+      "grande": "look forward to\n+ -ing",
       "falas": [
         {
           "voz": "narr",
-          "texto": "You win a game or a prize.",
+          "texto": "In this phrase, to is a preposition, not part of a verb.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "You beat a person or a team.",
+          "texto": "After a preposition, use the -ing form.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "beat + person"
+      "pequeno": "to + verb-ing"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I beat him\nat chess.",
+      "grande": "I look forward\nto meeting you.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "The other player is a person, so say:"
+          "texto": "So say:"
         },
         {
           "voz": "en",
-          "texto": "I beat him at chess.",
+          "texto": "I look forward to meeting you.",
           "mostra": "grande"
         }
       ],
-      "pequeno": "beat him"
+      "pequeno": "to meeting"
     },
     {
       "tipo": "tela",
@@ -79,7 +79,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "I beat him at chess.",
+          "texto": "I look forward to meeting you.",
           "mostra": "grande"
         },
         {
@@ -91,29 +91,29 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "I won the game.\nI beat him.",
+      "grande": "looking forward\nto hearing",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: the game is won. The player is beaten.",
+          "texto": "Bonus: it works in emails too.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "I won the game. I beat him.",
+          "texto": "I look forward to hearing from you.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "win + game · beat + person"
+      "pequeno": "to hearing"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Our team ___\nthe other team.",
+      "grande": "We look forward\nto ___ you.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Is the other team a person or a game? Comment A or B!",
+          "texto": "Which form comes after to here? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -122,8 +122,8 @@
         }
       ],
       "opcoes": [
-        "won",
-        "beat"
+        "see",
+        "seeing"
       ]
     }
   ]
