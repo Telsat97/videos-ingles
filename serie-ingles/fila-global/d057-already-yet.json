@@ -1,12 +1,12 @@
 {
-  "slug": "d047-advice-uncountable",
-  "episodio": 247,
+  "slug": "d057-already-yet",
+  "episodio": 257,
   "formato": "dica",
-  "titulo": "Advice, not advices",
-  "tema": "An advice?",
+  "titulo": "Already vs Yet",
+  "tema": "Haven't eaten already?",
   "post": {
-    "titulo": "Advice or advices? Say it the right way",
-    "descricao": "Advice is uncountable: say some advice or a piece of advice, never an advice.\n❌ Can you give me an advice? ✅ Can you give me some advice?",
+    "titulo": "Already vs yet: say “I haven’t eaten yet”",
+    "descricao": "Already vs yet: in a negative sentence, use yet. ❌ I haven't eaten already. ✅ I haven't eaten yet.\nUse already for something that is done.",
     "hashtags": [
       "#englishgrammar",
       "#learnenglish",
@@ -28,11 +28,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "Can you give me\nan advice?",
+      "grande": "I haven't eaten\nalready.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Can you give me an advice? Wait. Does this sound right?",
+          "texto": "I haven't eaten already. Do you say it like this? Check it.",
           "mostra": "grande"
         }
       ]
@@ -40,37 +40,37 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "advice =\nno a, no s",
+      "grande": "not done = yet\ndone = already",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Advice is uncountable. We do not say an advice, or advices.",
+          "texto": "Use yet in negative sentences, and in questions.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Say some advice, or a piece of advice.",
+          "texto": "Use already for something that is done.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "some advice · a piece of advice"
+      "pequeno": "haven't + yet"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "Can you give me\nsome advice?",
+      "grande": "I haven't\neaten yet.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "So ask:"
+          "texto": "The sentence is negative, so say:"
         },
         {
           "voz": "en",
-          "texto": "Can you give me some advice?",
+          "texto": "I haven't eaten yet.",
           "mostra": "grande"
         }
       ],
-      "pequeno": "some advice"
+      "pequeno": "haven't + yet"
     },
     {
       "tipo": "tela",
@@ -79,7 +79,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "Can you give me some advice?",
+          "texto": "I haven't eaten yet.",
           "mostra": "grande"
         },
         {
@@ -91,29 +91,29 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "a piece\nof advice",
+      "grande": "I've already eaten.\nHave you eaten yet?",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: you can also count it with a piece of.",
+          "texto": "Bonus: done things get already. Questions get yet.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "Here is a piece of advice.",
+          "texto": "I've already eaten. Have you eaten yet?",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "a piece of advice"
+      "pequeno": "already = done · yet = not done"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I need some ___.",
+      "grande": "I haven't called\nher ___.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word is correct after some? Comment A or B!",
+          "texto": "Is the sentence negative? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -122,8 +122,8 @@
         }
       ],
       "opcoes": [
-        "advice",
-        "advices"
+        "already",
+        "yet"
       ]
     }
   ]

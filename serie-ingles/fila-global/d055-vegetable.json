@@ -1,16 +1,16 @@
 {
-  "slug": "d052-alone-lonely",
-  "episodio": 252,
+  "slug": "d055-vegetable",
+  "episodio": 255,
   "formato": "dica",
-  "titulo": "Alone vs Lonely",
-  "tema": "Alone or lonely?",
+  "titulo": "Vegetable",
+  "tema": "Say vegetable in 3?",
   "post": {
-    "titulo": "Alone vs lonely: they are not the same",
-    "descricao": "Alone vs lonely: alone means no one is with you, and lonely is a sad feeling.\n✅ I live alone, but I'm not lonely.",
+    "titulo": "Vegetable pronunciation: say it in 3 parts",
+    "descricao": "Vegetable pronunciation: say it in three parts, VEJ-tuh-bul, and stress the first one.\nThe middle “e” and “a” sounds almost disappear.",
     "hashtags": [
-      "#englishvocabulary",
+      "#englishpronunciation",
       "#learnenglish",
-      "#commonmistakes",
+      "#spokenenglish",
       "#esl"
     ]
   },
@@ -28,50 +28,59 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "alone or lonely?",
+      "grande": "ve-ge-ta-ble?",
       "falas": [
         {
           "voz": "narr",
-          "texto": "I live alone. Am I lonely? These two words are not the same.",
+          "texto": "How do you say vegetable? Many learners say four parts.",
           "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "In everyday English, three parts sound more natural.",
+          "mostra": "pequeno"
         }
       ],
-      "pequeno": "not the same"
+      "pequeno": "3 parts, not 4"
     },
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "alone = by yourself\nlonely = sad feeling",
+      "grande": "VEJ · tuh · bul",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Alone means no one is with you.",
+          "texto": "Say it in three parts, and stress the first one.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Lonely is a sad feeling.",
+          "texto": "The middle sound almost disappears.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "fact vs feeling"
+      "pequeno": "VEJ-tuh-bul"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I live alone,\nbut I'm not lonely.",
+      "grande": "I eat a\nvegetable every day.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "You can be alone and feel happy. Say:"
+          "texto": "Listen:"
         },
         {
           "voz": "en",
-          "texto": "I live alone, but I'm not lonely.",
+          "texto": "Vegetable."
+        },
+        {
+          "voz": "en",
+          "texto": "I eat a vegetable every day.",
           "mostra": "grande"
         }
       ],
-      "pequeno": "alone = fact"
+      "pequeno": "VEJ-tuh-bul"
     },
     {
       "tipo": "tela",
@@ -80,7 +89,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "I live alone, but I'm not lonely.",
+          "texto": "I eat a vegetable every day.",
           "mostra": "grande"
         },
         {
@@ -92,29 +101,33 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "lonely at a party",
+      "grande": "vegetables\n= VEJ-tuh-bulz",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: you can feel lonely, even with many people.",
+          "texto": "Bonus: the plural keeps the same short sound.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "I felt lonely at the big party.",
+          "texto": "Vegetables.",
           "mostra": "pequeno"
+        },
+        {
+          "voz": "narr",
+          "texto": "Just add a z sound at the end."
         }
       ],
-      "pequeno": "lonely = feeling"
+      "pequeno": "VEJ-tuh-bulz"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "She lives ___,\nbut she isn't sad.",
+      "grande": "vegetable:\nwhich part is strong?",
       "falas": [
         {
           "voz": "narr",
-          "texto": "She is not sad. Which word fits? Comment A or B!",
+          "texto": "Which part do we stress? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -123,8 +136,8 @@
         }
       ],
       "opcoes": [
-        "alone",
-        "lonely"
+        "VEJ",
+        "TUH"
       ]
     }
   ]

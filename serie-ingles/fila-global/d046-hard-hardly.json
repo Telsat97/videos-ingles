@@ -1,0 +1,132 @@
+{
+  "slug": "d046-hard-hardly",
+  "episodio": 246,
+  "formato": "dica",
+  "titulo": "Hard or hardly?",
+  "tema": "I work hardly?",
+  "post": {
+    "titulo": "I work HARDLY? Your boss hears something else",
+    "descricao": "Hard vs hardly: hardly means almost not.\n❌ I work hardly every day. ✅ I work hard every day.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishvocabulary",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "boss": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: I work hardly\nevery day!",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Boss, I work hardly every day!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Boss: You almost\ndon't work?! 😳",
+      "falas": [
+        {
+          "voz": "boss",
+          "texto": "Wait. You almost don't work?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "HARDLY = almost not\nHARD = with effort",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Hardly means almost not. Leo wanted hard.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I work hard\nevery day.",
+      "pequeno": "Boss: Great! 👍",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "I work hard every day.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "boss",
+          "texto": "Great!",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like Leo:",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I work hard every day."
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I'm so tired. I ___\nslept last night.",
+      "opcoes": [
+        "hardly",
+        "hard"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! The boss gave you the clue.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ],
+  "formato_teste": "mini-historia"
+}

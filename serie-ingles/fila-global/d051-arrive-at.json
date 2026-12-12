@@ -1,0 +1,127 @@
+{
+  "slug": "d051-arrive-at",
+  "episodio": 251,
+  "formato": "dica",
+  "formato_teste": "quiz-primeiro",
+  "titulo": "Arrive at or to?",
+  "tema": "Arrive to or arrive at?",
+  "post": {
+    "titulo": "ARRIVE TO or ARRIVE AT? Quick test",
+    "descricao": "Say arrive at, not arrive to. Use arrive at for a place like an airport, and arrive in for a city or country.\n❌ I arrived to the airport. ✅ I arrived at the airport.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I arrived ___\nthe airport.",
+      "opcoes": [
+        "at",
+        "to"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quick test. A or B? Three seconds.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I arrived at\nthe airport.",
+      "pequeno": "arrive + at",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A!"
+        },
+        {
+          "voz": "en",
+          "texto": "I arrived at the airport.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "ARRIVE AT a place\nARRIVE IN a city",
+      "pequeno": "We arrived in London.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Arrive at a place. Arrive in a city. Don't say arrive to.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "We arrived in London.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "You are at the hotel.\nI arrived...",
+      "pequeno": "I arrived at the hotel.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say the full sentence.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "I arrived at the hotel.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "She arrived ___\nTokyo yesterday.",
+      "opcoes": [
+        "at",
+        "in"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Harder one. Comment A or B! Not sure? Watch the rule again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

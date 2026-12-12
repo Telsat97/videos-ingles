@@ -1,12 +1,12 @@
 {
-  "slug": "d045-should-have",
-  "episodio": 245,
+  "slug": "d056-win-beat",
+  "episodio": 256,
   "formato": "dica",
-  "titulo": "Should have",
-  "tema": "Should of?",
+  "titulo": "Win vs Beat",
+  "tema": "Win or beat him?",
   "post": {
-    "titulo": "Should have or should of? Write it right",
-    "descricao": "Should have, not should of: after should, could and would, use have. I should have called you.\n❌ I should of called you. ✅ I should have called you.",
+    "titulo": "Win vs beat: say “I beat him at chess”",
+    "descricao": "Win vs beat: use beat for a person or a team. ❌ I won him at chess. ✅ I beat him at chess.\nYou win a game or a prize; you beat the other player.",
     "hashtags": [
       "#englishgrammar",
       "#learnenglish",
@@ -28,11 +28,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "I should of\ncalled you.",
+      "grande": "I won him\nat chess.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "I should of called you. Many people write this. Is it right?",
+          "texto": "I won him at chess. Does it sound right? Check it.",
           "mostra": "grande"
         }
       ]
@@ -40,37 +40,37 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "should have\ncould have",
+      "grande": "win = game, prize\nbeat = person",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Should've sounds like should of, but we write have.",
+          "texto": "You win a game or a prize.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Use have after should, could and would.",
+          "texto": "You beat a person or a team.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "should + have"
+      "pequeno": "beat + person"
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I should have\ncalled you.",
+      "grande": "I beat him\nat chess.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "So write:"
+          "texto": "The other player is a person, so say:"
         },
         {
           "voz": "en",
-          "texto": "I should have called you.",
+          "texto": "I beat him at chess.",
           "mostra": "grande"
         }
       ],
-      "pequeno": "should've = should have"
+      "pequeno": "beat him"
     },
     {
       "tipo": "tela",
@@ -79,7 +79,7 @@
       "falas": [
         {
           "voz": "en",
-          "texto": "I should have called you.",
+          "texto": "I beat him at chess.",
           "mostra": "grande"
         },
         {
@@ -91,29 +91,29 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "could have\nwould have",
+      "grande": "I won the game.\nI beat him.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: it works the same with could and would.",
+          "texto": "Bonus: the game is won. The player is beaten.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "I could have helped you.",
+          "texto": "I won the game. I beat him.",
           "mostra": "pequeno"
         }
       ],
-      "pequeno": "could + have"
+      "pequeno": "win + game · beat + person"
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "We could ___\nwon.",
+      "grande": "Our team ___\nthe other team.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "After could, which word do we write? Comment A or B!",
+          "texto": "Is the other team a person or a game? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -122,8 +122,8 @@
         }
       ],
       "opcoes": [
-        "of",
-        "have"
+        "won",
+        "beat"
       ]
     }
   ]
