@@ -1,0 +1,275 @@
+{
+  "slug": "k025-dinossauros",
+  "episodio": 425,
+  "formato": "kids",
+  "titulo": "Dinossauro, ovo e vulcão: DINOSSAUROS em INGLÊS com o Pedro e a Pepita 🦖",
+  "personagens": {
+    "crianca": {
+      "nome": "Pedro",
+      "tipo": "menino",
+      "pele": "#FFDBB4",
+      "cabelo": {
+        "cor": "#E6C15A",
+        "estilo": "curto"
+      },
+      "roupa": "#43AA8B",
+      "roupa2": "#F9C74F",
+      "olhos": "#3A6EA5"
+    },
+    "animal": {
+      "tipo": "papagaio",
+      "nome": "Pepita",
+      "cor": "#F72585",
+      "cor2": "#FFD60A"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-ThalitaNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "DINOSSAUROS em INGLÊS com o Pedro e a Pepita 🦖",
+    "descricao": "Aprenda em inglês: dinosaur, egg, tooth, bone e volcano! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#dinossauros"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Pepita! E esse é o meu amigo Pedro!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Pedro!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai ao mundo dos dinossauros aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦖",
+      "quantidade": 1,
+      "en": "dinosaur",
+      "pt": "dinossauro",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Grrr! Ele é enorme e viveu há muito, muito tempo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Dinosaur!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: dinosaur!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🥚",
+      "quantidade": 1,
+      "en": "egg",
+      "pt": "ovo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "O bebê dinossauro nasce dentro dele!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Egg!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: egg!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦷",
+      "quantidade": 1,
+      "en": "tooth",
+      "pt": "dente",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Nhac, nhac! O dinossauro usa pra morder!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Tooth!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: tooth!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦴",
+      "quantidade": 1,
+      "en": "bone",
+      "pt": "osso",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Os cientistas acham ele debaixo da terra!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bone!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bone!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🌋",
+      "quantidade": 1,
+      "en": "volcano",
+      "pt": "vulcão",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Buuum! Ele solta fogo e fumaça!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Volcano!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: volcano!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Dinosaur, egg, tooth, bone and volcano!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🦖",
+      "en": "dinosaur",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz dinossauro em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Dinosaur!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Dinossauro é dinosaur! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

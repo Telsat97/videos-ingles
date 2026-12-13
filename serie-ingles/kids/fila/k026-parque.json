@@ -1,0 +1,275 @@
+{
+  "slug": "k026-parque",
+  "episodio": 426,
+  "formato": "kids",
+  "titulo": "Patinete, skate e esquilo: PARQUE em INGLÊS com a Hana e o Tico 🛴",
+  "personagens": {
+    "crianca": {
+      "nome": "Hana",
+      "tipo": "menina",
+      "pele": "#F3D2B3",
+      "cabelo": {
+        "cor": "#2B1B10",
+        "estilo": "marias"
+      },
+      "roupa": "#EF476F",
+      "roupa2": "#06D6A0",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "gato",
+      "nome": "Tico",
+      "cor": "#F4A261",
+      "cor2": "#FFFFFF"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "Patinete, skate e esquilo: PARQUE em INGLÊS com a Hana e o Tico 🛴",
+    "descricao": "Aprenda as palavras do parque em inglês: scooter, skateboard, basket, squirrel e dog! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#parqueemingles"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Tico! E essa é a minha amiga Hana!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Hana!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai brincar no parque e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🛴",
+      "quantidade": 1,
+      "en": "scooter",
+      "pt": "patinete",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem duas rodinhas e a gente vai empurrando com o pé!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Scooter!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: scooter!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🛹",
+      "quantidade": 1,
+      "en": "skateboard",
+      "pt": "skate",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem quatro rodinhas e a gente fica em pé em cima!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Skateboard!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: skateboard!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🧺",
+      "quantidade": 1,
+      "en": "basket",
+      "pt": "cesta",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente leva o lanche do piquenique dentro dela!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Basket!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: basket!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐿️",
+      "quantidade": 1,
+      "en": "squirrel",
+      "pt": "esquilo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele sobe na árvore e guarda nozes!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Squirrel!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: squirrel!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐕",
+      "quantidade": 1,
+      "en": "dog",
+      "pt": "cachorro",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Au, au! Ele adora correr no parque!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Dog!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: dog!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Scooter, skateboard, basket, squirrel and dog!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🐿️",
+      "en": "squirrel",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz esquilo em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Squirrel!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Esquilo é squirrel! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

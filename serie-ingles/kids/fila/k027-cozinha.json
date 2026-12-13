@@ -1,0 +1,275 @@
+{
+  "slug": "k027-cozinha",
+  "episodio": 427,
+  "formato": "kids",
+  "titulo": "Colher, garfo e prato: COZINHA em INGLÊS com o Bruno e o Pingo 🥄",
+  "personagens": {
+    "crianca": {
+      "nome": "Bruno",
+      "tipo": "menino",
+      "pele": "#D9A066",
+      "cabelo": {
+        "cor": "#3B2314",
+        "estilo": "cacheado"
+      },
+      "roupa": "#FFB703",
+      "roupa2": "#023047",
+      "olhos": "#5A3A1E"
+    },
+    "animal": {
+      "tipo": "sapo",
+      "nome": "Pingo",
+      "cor": "#2A9D8F",
+      "cor2": "#B7E4C7"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "Colher, garfo e prato: COZINHA em INGLÊS com o Bruno e o Pingo 🥄",
+    "descricao": "Aprenda as palavras da cozinha em inglês: spoon, fork, plate, glass e bowl! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#cozinhaemingles"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Pingo! E esse é o meu amigo Bruno!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Bruno!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai pra cozinha aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🥄",
+      "quantidade": 1,
+      "en": "spoon",
+      "pt": "colher",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente usa pra tomar sopa!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Spoon!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: spoon!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🍴",
+      "quantidade": 1,
+      "en": "fork",
+      "pt": "garfo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem pontinhas pra espetar a comida!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Fork!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: fork!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🍽️",
+      "quantidade": 1,
+      "en": "plate",
+      "pt": "prato",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é redondo e a comida fica em cima!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Plate!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: plate!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🥛",
+      "quantidade": 1,
+      "en": "glass",
+      "pt": "copo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente enche de leite e bebe!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Glass!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: glass!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🥣",
+      "quantidade": 1,
+      "en": "bowl",
+      "pt": "tigela",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É funda, boa pra comer cereal!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bowl!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bowl!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Spoon, fork, plate, glass and bowl!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "desafio": true,
+      "imagem": "🍽️",
+      "en": "plate",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz prato em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Plate!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Prato é plate! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "d063-take-a-photo",
+  "episodio": 263,
+  "formato": "dica",
+  "titulo": "Take a photo",
+  "tema": "Make a photo?",
+  "post": {
+    "titulo": "Take a photo or make a photo? Say it right",
+    "descricao": "Take a photo: in English we use take, not make, with photo and picture.\n❌ Can I make a photo? ✅ Can I take a photo?",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Can I make\na photo?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Can I make a photo? Does this sound right? Think first.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "photo + TAKE\nnot make",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "With photos, English uses take.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "We say take a photo.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "take a picture too"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Can I take\na photo?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like this:"
+        },
+        {
+          "voz": "en",
+          "texto": "Can I take a photo?",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "take + photo"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nAsk about the dog.",
+      "pequeno": "Can I take a photo of your dog?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. You see a cute dog. Ask for a photo.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "Can I take a photo of your dog?",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Let's take\na picture!",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: picture works the same way.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "Let's take a picture!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "photo = picture"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Smile! Let's ___\na photo.",
+      "opcoes": [
+        "make",
+        "take"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

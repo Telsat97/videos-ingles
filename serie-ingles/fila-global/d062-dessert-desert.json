@@ -1,0 +1,134 @@
+{
+  "slug": "d062-dessert-desert",
+  "episodio": 262,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Dessert or desert?",
+  "tema": "I want a desert?",
+  "post": {
+    "titulo": "DESSERT or DESERT? Which one is sweet?",
+    "descricao": "Dessert or desert? Dessert is sweet food after a meal: di-ZERT. Desert is hot, dry land: DEZ-ert.\n❌ I want a desert after lunch. ✅ I want a dessert after lunch.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishvocabulary",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: After lunch,\nI want a desert!",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "After lunch, I want a desert!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: A desert?!\nHere? With no sand? 🏜️",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "A desert? Here? We have no sand!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "DESSERT = sweet food\nDESERT = hot, dry land",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo wanted dessert. Dessert is sweet food. Desert is hot, dry land.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I want a dessert.\nLet's get cake!",
+      "pequeno": "Mia: Good idea! 🍰",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "After lunch, I want a dessert. Let's get cake!",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Good idea!",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nOrder something sweet.",
+      "pequeno": "Dessert, please: ice cream!",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Order something sweet.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "Dessert, please: ice cream!",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Camels live\nin the ___.",
+      "opcoes": [
+        "dessert",
+        "desert"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

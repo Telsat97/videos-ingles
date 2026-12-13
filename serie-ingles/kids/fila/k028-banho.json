@@ -1,0 +1,275 @@
+{
+  "slug": "k028-banho",
+  "episodio": 428,
+  "formato": "kids",
+  "titulo": "Sabonete, bolhas e chuveiro: HORA DO BANHO em INGLÊS com a Zara e o Algodão 🧼",
+  "personagens": {
+    "crianca": {
+      "nome": "Zara",
+      "tipo": "menina",
+      "pele": "#FFE0C4",
+      "cabelo": {
+        "cor": "#C1440E",
+        "estilo": "curto"
+      },
+      "roupa": "#7209B7",
+      "roupa2": "#F72585",
+      "olhos": "#2E6BA6"
+    },
+    "animal": {
+      "tipo": "coelho",
+      "nome": "Algodão",
+      "cor": "#D9D9D9",
+      "cor2": "#FFC8DD"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "HORA DO BANHO em INGLÊS com a Zara e o Algodão 🧼",
+    "descricao": "Aprenda em inglês: soap, toothbrush, bubbles, shower e mirror! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#horadobanho"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Algodão! E essa é a minha amiga Zara!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Zara!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje é hora do banho! Vamos aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🧼",
+      "quantidade": 1,
+      "en": "soap",
+      "pt": "sabonete",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele faz espuma e deixa a gente cheirosinho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Soap!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: soap!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🪥",
+      "quantidade": 1,
+      "en": "toothbrush",
+      "pt": "escova de dentes",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente escova os dentes todo dia com ela!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Toothbrush!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: toothbrush!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🫧",
+      "quantidade": 1,
+      "en": "bubbles",
+      "pt": "bolhas",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Elas voam e fazem pop!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bubbles!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bubbles!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🚿",
+      "quantidade": 1,
+      "en": "shower",
+      "pt": "chuveiro",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A água cai lá de cima, plic, plic, plic!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Shower!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: shower!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🪞",
+      "quantidade": 1,
+      "en": "mirror",
+      "pt": "espelho",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente se vê nele! Olha que lindo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Mirror!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: mirror!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Soap, toothbrush, bubbles, shower and mirror!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "desafio": true,
+      "imagem": "🪥",
+      "en": "toothbrush",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz escova de dentes em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Toothbrush!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Escova de dentes é toothbrush! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

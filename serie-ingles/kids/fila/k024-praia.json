@@ -1,0 +1,275 @@
+{
+  "slug": "k024-praia",
+  "episodio": 424,
+  "formato": "kids",
+  "titulo": "Concha, onda e balde: PRAIA em INGLÊS com a Ayla e o Bolinha 🐚",
+  "personagens": {
+    "crianca": {
+      "nome": "Ayla",
+      "tipo": "menina",
+      "pele": "#7A4B2A",
+      "cabelo": {
+        "cor": "#1B1B1B",
+        "estilo": "black"
+      },
+      "roupa": "#00B4D8",
+      "roupa2": "#FFD166",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "cachorro",
+      "nome": "Bolinha",
+      "cor": "#E8D5B5",
+      "cor2": "#8B6B3E"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "Concha, onda e balde: PRAIA em INGLÊS com a Ayla e o Bolinha 🐚",
+    "descricao": "Aprenda as palavras da praia em inglês: shell, wave, bucket, sunglasses e island! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#praiaemingles"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Bolinha! E essa é a minha amiga Ayla!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Ayla!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai passear na praia e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐚",
+      "quantidade": 1,
+      "en": "shell",
+      "pt": "concha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela fica na areia e guarda o barulho do mar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Shell!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: shell!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🌊",
+      "quantidade": 1,
+      "en": "wave",
+      "pt": "onda",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela vem e vai, vem e vai! Splash!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Wave!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: wave!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🪣",
+      "quantidade": 1,
+      "en": "bucket",
+      "pt": "balde",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente enche de areia pra fazer castelo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bucket!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bucket!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🕶️",
+      "quantidade": 1,
+      "en": "sunglasses",
+      "pt": "óculos de sol",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente usa quando o sol está forte!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Sunglasses!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: sunglasses!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏝️",
+      "quantidade": 1,
+      "en": "island",
+      "pt": "ilha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É um pedacinho de terra no meio do mar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Island!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: island!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Shell, wave, bucket, sunglasses and island!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🌊",
+      "en": "wave",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz onda em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Wave!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Onda é wave! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

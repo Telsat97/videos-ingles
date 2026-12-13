@@ -1,0 +1,275 @@
+{
+  "slug": "k029-floresta",
+  "episodio": 429,
+  "formato": "kids",
+  "titulo": "Folha, montanha e cogumelo: FLORESTA em INGLÊS com o Ian e o Tobi 🍄",
+  "personagens": {
+    "crianca": {
+      "nome": "Ian",
+      "tipo": "menino",
+      "pele": "#B07A4F",
+      "cabelo": {
+        "cor": "#141414",
+        "estilo": "black"
+      },
+      "roupa": "#E76F51",
+      "roupa2": "#264653",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "urso",
+      "nome": "Tobi",
+      "cor": "#6B4423",
+      "cor2": "#C9A27A"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "Folha, montanha e cogumelo: FLORESTA em INGLÊS com o Ian e o Tobi 🍄",
+    "descricao": "Aprenda as palavras da natureza em inglês: leaf, mountain, rock, mushroom e river! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#naturezaemingles"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Tobi! E esse é o meu amigo Ian!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Ian!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai passear na floresta e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🍃",
+      "quantidade": 1,
+      "en": "leaf",
+      "pt": "folha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é verdinha e balança com o vento!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Leaf!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: leaf!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "⛰️",
+      "quantidade": 1,
+      "en": "mountain",
+      "pt": "montanha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é altíssima e tem neve lá no topo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Mountain!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: mountain!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🪨",
+      "quantidade": 1,
+      "en": "rock",
+      "pt": "pedra",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é dura e pesada!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Rock!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: rock!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🍄",
+      "quantidade": 1,
+      "en": "mushroom",
+      "pt": "cogumelo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele cresce na floresta e tem um chapeuzinho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Mushroom!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: mushroom!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏞️",
+      "quantidade": 1,
+      "en": "river",
+      "pt": "rio",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A água corre por ele até chegar no mar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "River!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: river!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Leaf, mountain, rock, mushroom and river!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🏞️",
+      "en": "river",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz rio em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "River!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Rio é river! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}
