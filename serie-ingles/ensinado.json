@@ -791,6 +791,15 @@
       "ensina": [
         "What do you call\nthis in English?"
       ]
+    },
+    {
+      "slug": "d049-miss-bus",
+      "episodio": 249,
+      "titulo": "Miss the bus",
+      "temas": [],
+      "ensina": [
+        "Sorry I'm late.\nI missed the bus."
+      ]
     }
   ]
 }
