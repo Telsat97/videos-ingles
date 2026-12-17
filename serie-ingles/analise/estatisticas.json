@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-15",
+ "gerado": "2026-12-17",
  "videos": [
   {
    "video": "L2w1BIbwklI",
-   "views": 22297,
-   "estimatedMinutesWatched": 7007,
+   "views": 22836,
+   "estimatedMinutesWatched": 7167,
    "averageViewDuration": 43,
-   "averageViewPercentage": 70.87,
+   "averageViewPercentage": 70.94,
    "subscribersGained": 7,
-   "likes": 70,
+   "likes": 71,
    "comments": 1,
-   "shares": 25,
+   "shares": 29,
    "titulo": "Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar",
    "roteiro": ""
   },
@@ -29,7 +29,7 @@
   },
   {
    "video": "TCKxBjabcxw",
-   "views": 1114,
+   "views": 1115,
    "estimatedMinutesWatched": 93,
    "averageViewDuration": 16,
    "averageViewPercentage": 48.97,
@@ -145,8 +145,21 @@
    "roteiro": "d019-comfortable"
   },
   {
+   "video": "zmTa4bRw-ZM",
+   "views": 653,
+   "estimatedMinutesWatched": 59,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 36.75,
+   "subscribersGained": 0,
+   "likes": 5,
+   "comments": 1,
+   "shares": 1,
+   "titulo": "Whose vs Who's: the 2-second test",
+   "roteiro": "d044-whose-whos"
+  },
+  {
    "video": "Krf8Jxtjfn0",
-   "views": 608,
+   "views": 610,
    "estimatedMinutesWatched": 77,
    "averageViewDuration": 23,
    "averageViewPercentage": 62.74999999999999,
@@ -210,6 +223,19 @@
    "roteiro": "d017-p-and-b"
   },
   {
+   "video": "YKeSygHCMFc",
+   "views": 430,
+   "estimatedMinutesWatched": 36,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 50.74000000000001,
+   "subscribersGained": 0,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "titulo": "I work HARDLY? Your boss hears something else",
+   "roteiro": "d046-hard-hardly"
+  },
+  {
    "video": "EEoah_KjgUE",
    "views": 423,
    "estimatedMinutesWatched": 26,
@@ -224,7 +250,7 @@
   },
   {
    "video": "i0dSU_3dfD0",
-   "views": 410,
+   "views": 411,
    "estimatedMinutesWatched": 39,
    "averageViewDuration": 22,
    "averageViewPercentage": 57.8,
@@ -262,6 +288,19 @@
    "roteiro": "d009-married-to"
   },
   {
+   "video": "e5D0bO4QOMM",
+   "views": 368,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 52.59,
+   "subscribersGained": 2,
+   "likes": 6,
+   "comments": 0,
+   "shares": 1,
+   "titulo": "Rob vs Steal: which one takes the thing?",
+   "roteiro": "d043-rob-steal"
+  },
+  {
    "video": "fNaf7WAxqIw",
    "views": 354,
    "estimatedMinutesWatched": 37,
@@ -275,19 +314,6 @@
    "roteiro": "d021-look-see-watch"
   },
   {
-   "video": "e5D0bO4QOMM",
-   "views": 340,
-   "estimatedMinutesWatched": 30,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 51.690000000000005,
-   "subscribersGained": 2,
-   "likes": 4,
-   "comments": 0,
-   "shares": 1,
-   "titulo": "Rob vs Steal: which one takes the thing?",
-   "roteiro": "d043-rob-steal"
-  },
-  {
    "video": "-9fYEq0YBQc",
    "views": 333,
    "estimatedMinutesWatched": 47,
@@ -299,6 +325,19 @@
    "shares": 0,
    "titulo": "I am agree or I agree? Quick fix",
    "roteiro": "d025-i-agree"
+  },
+  {
+   "video": "8vw991eiVgA",
+   "views": 313,
+   "estimatedMinutesWatched": 28,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 49.06,
+   "subscribersGained": 1,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Two years AGO or BEFORE two years? Quick test",
+   "roteiro": "d045-ago"
   },
   {
    "video": "c8Wf7RVpl3g",
@@ -315,7 +354,7 @@
   },
   {
    "video": "ocFxaELudgk",
-   "views": 293,
+   "views": 294,
    "estimatedMinutesWatched": 26,
    "averageViewDuration": 15,
    "averageViewPercentage": 44.56,
@@ -331,7 +370,7 @@
    "views": 287,
    "estimatedMinutesWatched": 27,
    "averageViewDuration": 19,
-   "averageViewPercentage": 49.61,
+   "averageViewPercentage": 49.21,
    "subscribersGained": 0,
    "likes": 6,
    "comments": 0,
@@ -354,7 +393,7 @@
   },
   {
    "video": "lrOBz3XxK7g",
-   "views": 252,
+   "views": 253,
    "estimatedMinutesWatched": 28,
    "averageViewDuration": 24,
    "averageViewPercentage": 64.67,
@@ -611,45 +650,6 @@
    "shares": 1,
    "titulo": "Since vs For: stop mixing them up",
    "roteiro": "d005-since-for"
-  },
-  {
-   "video": "xMvNkyBMEuE",
-   "views": 41,
-   "estimatedMinutesWatched": 7,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 19.24,
-   "subscribersGained": 0,
-   "likes": 1,
-   "comments": 0,
-   "shares": 2,
-   "titulo": "5 erros de inglês que TODO brasileiro comete 😳 (você comete o nº 3?)",
-   "roteiro": "ep001-cinco-erros"
-  },
-  {
-   "video": "uPJxm_TwONc",
-   "views": 37,
-   "estimatedMinutesWatched": 16,
-   "averageViewDuration": 97,
-   "averageViewPercentage": 15.380000000000003,
-   "subscribersGained": 0,
-   "likes": 2,
-   "comments": 1,
-   "shares": 0,
-   "titulo": "Praticando Listening 👂 and Shadowing 🗣️@Slow_English_Podcast  @englishbyjay.official",
-   "roteiro": ""
-  },
-  {
-   "video": "-OvNXJYXVGw",
-   "views": 36,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 39.01,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Receita Federal e agora ? Rifas! #rifa #sorteios #receitafederal",
-   "roteiro": ""
   }
  ],
  "dias": [
@@ -1081,15 +1081,27 @@
   },
   {
    "day": "2026-12-11",
-   "views": 665,
+   "views": 662,
    "subscribersGained": 0,
-   "estimatedMinutesWatched": 126
+   "estimatedMinutesWatched": 127
   },
   {
    "day": "2026-12-12",
-   "views": 513,
+   "views": 512,
    "subscribersGained": 2,
-   "estimatedMinutesWatched": 132
+   "estimatedMinutesWatched": 131
+  },
+  {
+   "day": "2026-12-13",
+   "views": 1176,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 190
+  },
+  {
+   "day": "2026-12-14",
+   "views": 809,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 108
   }
  ]
 }
