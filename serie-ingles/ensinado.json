@@ -827,6 +827,15 @@
       "ensina": [
         "I'm hungry.\nLet's get pizza!"
       ]
+    },
+    {
+      "slug": "d053-advice-uncountable",
+      "episodio": 253,
+      "titulo": "Advice, not advices",
+      "temas": [],
+      "ensina": [
+        "Can you give me\nsome advice?"
+      ]
     }
   ]
 }
