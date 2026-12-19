@@ -845,6 +845,15 @@
       "ensina": [
         "I speak\nEnglish well."
       ]
+    },
+    {
+      "slug": "d055-vegetable",
+      "episodio": 255,
+      "titulo": "Vegetable",
+      "temas": [],
+      "ensina": [
+        "I eat a\nvegetable every day."
+      ]
     }
   ]
 }
