@@ -1,0 +1,140 @@
+{
+  "slug": "d072-bed-bad",
+  "episodio": 272,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Bed or bad?",
+  "tema": "I'm sick. I go to bad?",
+  "post": {
+    "titulo": "BED or BAD? Hear the small difference",
+    "descricao": "Bed has the short E sound. Bad has the open A sound. One vowel changes the word.\n❌ I'm tired. I go to bad. ✅ I'm tired. I go to bed.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishpronunciation",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: I'm tired.\nI go to bad.",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "I'm tired. I go to bad.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: To bad?\nIs that a place?! 😮",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "To bad? What place is that?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "BED = short e\nBAD = open a",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo wanted bed. Bed has the short E sound.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Bad has an open A. Listen: bed, bad.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "bed · bad"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I'm tired.\nI go to bed.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "I'm tired. I go to bed.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Good night, Leo!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Mia: Good night! 🌙"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nSay good night.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say you are going to sleep.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I'm going to bed.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I'm going to bed."
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "It's late.\nTime for ___.",
+      "opcoes": [
+        "bed",
+        "bad"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

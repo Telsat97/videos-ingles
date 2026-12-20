@@ -1,0 +1,275 @@
+{
+  "slug": "k034-opostos",
+  "episodio": 434,
+  "formato": "kids",
+  "titulo": "GRANDE, PEQUENO, QUENTE e FRIO: OPOSTOS em INGLÊS 🔥",
+  "personagens": {
+    "crianca": {
+      "nome": "Clara",
+      "tipo": "menina",
+      "pele": "#FFDBB4",
+      "cabelo": {
+        "cor": "#5B3A29",
+        "estilo": "cacheado"
+      },
+      "roupa": "#06A77D",
+      "roupa2": "#F4F1DE",
+      "olhos": "#4A7C59"
+    },
+    "animal": {
+      "tipo": "papagaio",
+      "nome": "Caju",
+      "cor": "#E63946",
+      "cor2": "#FFD166"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "GRANDE, PEQUENO, QUENTE e FRIO: OPOSTOS em INGLÊS 🔥",
+    "descricao": "Aprenda os opostos em inglês: big, small, hot, cold e fast! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#opostos"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Caju! E essa é a minha amiga Clara!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Clara!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai aprender os opostos em inglês. Oposto é quando uma coisa é bem diferente da outra! Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐘",
+      "quantidade": 1,
+      "en": "big",
+      "pt": "grande",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "O elefante é assim, enorme!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Big!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: big!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐜",
+      "quantidade": 1,
+      "en": "small",
+      "pt": "pequeno",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A formiguinha é assim, bem miudinha!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Small!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: small!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🔥",
+      "quantidade": 1,
+      "en": "hot",
+      "pt": "quente",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "O fogo é assim, cuidado!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hot!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: hot!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🧊",
+      "quantidade": 1,
+      "en": "cold",
+      "pt": "frio",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "O gelo é assim, brrr!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cold!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: cold!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐆",
+      "quantidade": 1,
+      "en": "fast",
+      "pt": "rápido",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "O guepardo corre assim, bem depressa!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Fast!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: fast!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Big, small, hot, cold and fast!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🧊",
+      "en": "cold",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz frio em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cold!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Frio é cold! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

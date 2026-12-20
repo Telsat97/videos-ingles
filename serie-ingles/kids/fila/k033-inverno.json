@@ -1,0 +1,275 @@
+{
+  "slug": "k033-inverno",
+  "episodio": 433,
+  "formato": "kids",
+  "titulo": "NEVE, LUVAS e BOTAS: INVERNO em INGLÊS com o Jonas e o Floco ⛄",
+  "personagens": {
+    "crianca": {
+      "nome": "Jonas",
+      "tipo": "menino",
+      "pele": "#8D5524",
+      "cabelo": {
+        "cor": "#2B1B10",
+        "estilo": "curto"
+      },
+      "roupa": "#1D70A2",
+      "roupa2": "#F1FAEE",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "cachorro",
+      "nome": "Floco",
+      "cor": "#F5F5F5",
+      "cor2": "#B0BEC5"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "NEVE, LUVAS e BOTAS: INVERNO em INGLÊS com o Jonas e o Floco ⛄",
+    "descricao": "Aprenda as palavras do inverno em inglês: snow, snowman, scarf, gloves e boots! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#inverno"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Floco! E esse é o meu amigo Jonas!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Jonas!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje está fazendo frio e a gente vai aprender as palavras do inverno em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "❄️",
+      "quantidade": 1,
+      "en": "snow",
+      "pt": "neve",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é branquinha, fria e cai do céu!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Snow!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: snow!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "⛄",
+      "quantidade": 1,
+      "en": "snowman",
+      "pt": "boneco de neve",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem nariz de cenoura e nunca sente frio!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Snowman!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: snowman!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🧣",
+      "quantidade": 1,
+      "en": "scarf",
+      "pt": "cachecol",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele aquece o pescoço da gente!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Scarf!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: scarf!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🧤",
+      "quantidade": 1,
+      "en": "gloves",
+      "pt": "luvas",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Elas esquentam as mãozinhas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Gloves!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: gloves!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🥾",
+      "quantidade": 1,
+      "en": "boots",
+      "pt": "botas",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Elas protegem os pés na neve!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Boots!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: boots!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Snow, snowman, scarf, gloves and boots!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "❄️",
+      "en": "snow",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz neve em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Snow!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Neve é snow! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

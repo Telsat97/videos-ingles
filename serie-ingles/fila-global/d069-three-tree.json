@@ -1,0 +1,140 @@
+{
+  "slug": "d069-three-tree",
+  "episodio": 269,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Three or tree?",
+  "tema": "I have tree kids?",
+  "post": {
+    "titulo": "THREE or TREE? Don't say it wrong",
+    "descricao": "Three starts with the TH sound: tongue between your teeth. Tree starts with T.\n❌ I have tree sisters. ✅ I have three sisters.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishpronunciation",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: I have\ntree sisters!",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "I have tree sisters!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: Trees?\nYour sisters are plants?! 🌳",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Tree sisters? Are your sisters plants?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "THREE = tongue out\nTREE = plant",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo wanted three. Put your tongue between your teeth.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Tree starts with a quick T.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "three ≠ tree"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I have\nthree sisters.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "I have three sisters.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Oh! Three sisters. Nice!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Mia: Nice! 😄"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nSay your number.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say: I have three friends. Tongue out!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I have three friends.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I have three friends."
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "There is a big ___\nin the park.",
+      "opcoes": [
+        "three",
+        "tree"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

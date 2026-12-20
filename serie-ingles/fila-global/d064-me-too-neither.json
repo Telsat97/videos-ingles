@@ -1,0 +1,127 @@
+{
+  "slug": "d064-me-too-neither",
+  "episodio": 264,
+  "formato": "dica",
+  "formato_teste": "quiz-primeiro",
+  "titulo": "Me too or me neither?",
+  "tema": "Me too or me neither?",
+  "post": {
+    "titulo": "Me too or me neither? Quick test",
+    "descricao": "Me neither agrees with a negative sentence. Me too agrees with a positive one.\n❌ I don't like coffee. — Me too. ✅ I don't like coffee. — Me neither.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I don't like tea.\n— Me ___.",
+      "opcoes": [
+        "too",
+        "neither"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quick test. You don't like tea either. What do you say? A or B? Three seconds.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I don't like tea.\nMe neither.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's B!"
+        },
+        {
+          "voz": "en",
+          "texto": "I don't like tea. Me neither.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "no + neither"
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "NO = NEITHER\nYES = TOO",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Negative sentence? Say me neither.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Positive sentence? Say me too.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I love pizza. Me too."
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "I can't swim.\n— Me ___.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Your friend says, I can't swim. You can't swim either. Answer.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "Me neither.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Me neither."
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I'm not tired.\n— Me ___.",
+      "opcoes": [
+        "too",
+        "neither"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

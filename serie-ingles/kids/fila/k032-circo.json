@@ -1,0 +1,275 @@
+{
+  "slug": "k032-circo",
+  "episodio": 432,
+  "formato": "kids",
+  "titulo": "PALHAÇO, BALÃO e TENDA: CIRCO em INGLÊS com a Mei e o Tuca 🎪",
+  "personagens": {
+    "crianca": {
+      "nome": "Mei",
+      "tipo": "menina",
+      "pele": "#F3D2B3",
+      "cabelo": {
+        "cor": "#2B1B10",
+        "estilo": "rabo"
+      },
+      "roupa": "#E63946",
+      "roupa2": "#FFD166",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "urso",
+      "nome": "Tuca",
+      "cor": "#8D6E63",
+      "cor2": "#EFEBE9"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "PALHAÇO, BALÃO e TENDA: CIRCO em INGLÊS com a Mei e o Tuca 🎪",
+    "descricao": "Aprenda as palavras do circo em inglês: clown, hat, balloon, tent e star! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#circo"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Tuca! E essa é a minha amiga Mei!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Mei!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai ao circo para aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🤡",
+      "quantidade": 1,
+      "en": "clown",
+      "pt": "palhaço",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele usa nariz vermelho e faz todo mundo rir!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Clown!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: clown!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🎩",
+      "quantidade": 1,
+      "en": "hat",
+      "pt": "chapéu",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "O mágico tira coelhinhos de dentro dele!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hat!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: hat!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🎈",
+      "quantidade": 1,
+      "en": "balloon",
+      "pt": "balão",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é colorido e voa para o alto!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Balloon!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: balloon!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🎪",
+      "quantidade": 1,
+      "en": "tent",
+      "pt": "tenda",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É a casa grandona onde acontece o circo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Tent!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: tent!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "⭐",
+      "quantidade": 1,
+      "en": "star",
+      "pt": "estrela",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela brilha bem forte no show!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Star!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: star!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Clown, hat, balloon, tent and star!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🎩",
+      "en": "hat",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz chapéu em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hat!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Chapéu é hat! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

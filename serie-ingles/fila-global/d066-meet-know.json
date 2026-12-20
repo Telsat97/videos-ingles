@@ -1,0 +1,140 @@
+{
+  "slug": "d066-meet-know",
+  "episodio": 266,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Nice to meet you",
+  "tema": "Nice to know you?",
+  "post": {
+    "titulo": "Nice to MEET you or nice to KNOW you?",
+    "descricao": "Use meet the first time. Use know for people you already have a history with.\n❌ Nice to know you! ✅ Nice to meet you!",
+    "hashtags": [
+      "#learnenglish",
+      "#englishvocabulary",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: Nice to know\nyou, Mia!",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Hello! Nice to know you, Mia!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: Know me?\nWe just said hi! 😅",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Know me? We just said hello!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "FIRST TIME = MEET\nOLD FRIEND = KNOW",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo wanted meet. Use meet for the first time.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Use know for people you already know.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I know her. I met her today."
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Nice to meet you!\nI'm Leo.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "Nice to meet you! I'm Leo.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Nice to meet you too!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Mia: Nice to meet you too!"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nMeet a new friend.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say hello to someone new.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "Nice to meet you! I'm Leo.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Nice to meet you!"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "We met today.\nNow I ___ her.",
+      "opcoes": [
+        "meet",
+        "know"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

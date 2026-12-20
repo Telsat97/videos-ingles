@@ -1,0 +1,127 @@
+{
+  "slug": "d068-job-work",
+  "episodio": 268,
+  "formato": "dica",
+  "formato_teste": "quiz-primeiro",
+  "titulo": "A new job, not a new work",
+  "tema": "I need a new work?",
+  "post": {
+    "titulo": "I need a new work? Say job, not work",
+    "descricao": "A job is one position at a company. Work is the tasks you do, and we do not say a work.\n❌ I got a new work. ✅ I got a new job.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishvocabulary",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "She got a new ___\nat the bank.",
+      "opcoes": [
+        "work",
+        "job"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quick test. A or B? Three seconds.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "She got a new job\nat the bank.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's B!"
+        },
+        {
+          "voz": "en",
+          "texto": "She got a new job at the bank.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "a job = one position"
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "A JOB = a position\nWORK = what you do",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "A job is the position you have.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Work is the effort. We don't say a work.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I have a job. I like my work."
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nTell me your job.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say what job you have, or want.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "I have a new job as a teacher.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I have a job as a teacher."
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "He needs a ___\nin a hotel.",
+      "opcoes": [
+        "job",
+        "work"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Harder one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "slug": "k030-hora-de-dormir",
+  "episodio": 430,
+  "formato": "kids",
+  "titulo": "CAMA, LUZ e URSINHO: hora de dormir em INGLÊS 😴",
+  "personagens": {
+    "crianca": {
+      "nome": "Rosa",
+      "tipo": "menina",
+      "pele": "#6F4E37",
+      "cabelo": {
+        "cor": "#1B1B1B",
+        "estilo": "black"
+      },
+      "roupa": "#8E7DBE",
+      "roupa2": "#F6C85F",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "gato",
+      "nome": "Soneca",
+      "cor": "#9AA5B1",
+      "cor2": "#F2F2F2"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-FranciscaNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "CAMA, LUZ e URSINHO: hora de dormir em INGLÊS 😴",
+    "descricao": "Aprenda as palavras da hora de dormir em inglês: bed, lamp, clock, book e teddy bear! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#horadedormir"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Soneca! E essa é a minha amiga Rosa!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Rosa!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai se preparar para dormir e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🛏️",
+      "quantidade": 1,
+      "en": "bed",
+      "pt": "cama",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é macia e gostosa de deitar!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bed!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bed!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "💡",
+      "quantidade": 1,
+      "en": "lamp",
+      "pt": "abajur",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele faz uma luzinha quando está escuro!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Lamp!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: lamp!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "⏰",
+      "quantidade": 1,
+      "en": "clock",
+      "pt": "relógio",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele mostra que horas são!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Clock!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: clock!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "📖",
+      "quantidade": 1,
+      "en": "book",
+      "pt": "livro",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "A gente lê uma historinha antes de dormir!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Book!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: book!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🧸",
+      "quantidade": 1,
+      "en": "teddy bear",
+      "pt": "ursinho de pelúcia",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É o amigo que dorme abraçado com a gente!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Teddy bear!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: teddy bear!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bed, lamp, clock, book and teddy bear!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "desafio": true,
+      "imagem": "🧸",
+      "en": "teddy bear",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz ursinho de pelúcia em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Teddy bear!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Ursinho de pelúcia é teddy bear! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

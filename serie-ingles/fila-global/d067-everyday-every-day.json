@@ -1,0 +1,136 @@
+{
+  "slug": "d067-everyday-every-day",
+  "episodio": 267,
+  "formato": "dica",
+  "titulo": "Everyday or every day?",
+  "tema": "Everyday or every day?",
+  "post": {
+    "titulo": "Everyday or every day? One space matters",
+    "descricao": "Every day means each day. Everyday means normal, ordinary.\n❌ I walk everyday. ✅ I walk every day.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "I walk\neveryday.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "I walk everyday. Is this right? Think first.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "EVERY DAY = each day\nEVERYDAY = normal",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Every day, with a space, means each day.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Everyday, one word, means normal.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "everyday + noun"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I walk\nevery day.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like this:"
+        },
+        {
+          "voz": "en",
+          "texto": "I walk every day.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "each day = every day"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nWhat do you do?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say something you do each day.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "I drink water every day.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I drink water every day."
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Everyday clothes\nare comfy.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: one word comes before a noun.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "I love my everyday clothes.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "everyday clothes"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I use these\n___ shoes.",
+      "opcoes": [
+        "every day",
+        "everyday"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which one fits before shoes? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

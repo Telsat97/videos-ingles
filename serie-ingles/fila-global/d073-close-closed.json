@@ -1,0 +1,136 @@
+{
+  "slug": "d073-close-closed",
+  "episodio": 273,
+  "formato": "dica",
+  "titulo": "Closed, not close",
+  "tema": "The shop is close?",
+  "post": {
+    "titulo": "The shop is close? Say closed, not close",
+    "descricao": "Closed means not open. Close means near.\n❌ The shop is close now. ✅ The shop is closed now.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "The shop\nis close now.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "The shop is close now. Does this mean the shop is shut? Think first.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "CLOSED = not open\nCLOSE = near",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Closed, with D, means not open.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Close, with an S sound, means near.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "close = near"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "The shop\nis closed now.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like this:"
+        },
+        {
+          "voz": "en",
+          "texto": "The shop is closed now.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "closed = not open"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nThe bank is shut.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. The bank is not open. Say it.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "The bank is closed today.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "The bank is closed today."
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "The shop is close.\nWalk five minutes.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: close can mean near.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "The shop is close to my house.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "close to = near"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Sorry, we are ___.\nCome back at nine.",
+      "opcoes": [
+        "closed",
+        "close"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

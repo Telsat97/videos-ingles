@@ -1,0 +1,275 @@
+{
+  "slug": "k031-bichinhos",
+  "episodio": 431,
+  "formato": "kids",
+  "titulo": "FORMIGA, ABELHA e JOANINHA: bichinhos em INGLÊS 🐞",
+  "personagens": {
+    "crianca": {
+      "nome": "Otto",
+      "tipo": "menino",
+      "pele": "#FFDBAC",
+      "cabelo": {
+        "cor": "#8B5A2B",
+        "estilo": "cacheado"
+      },
+      "roupa": "#2D6A4F",
+      "roupa2": "#FFD166",
+      "olhos": "#3A6EA5"
+    },
+    "animal": {
+      "tipo": "sapo",
+      "nome": "Sapeca",
+      "cor": "#7CB342",
+      "cor2": "#DCEDC8"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "FORMIGA, ABELHA e JOANINHA: bichinhos em INGLÊS 🐞",
+    "descricao": "Aprenda os bichinhos do jardim em inglês: ant, bee, ladybug, snail e spider! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#bichinhos"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Sapeca! E esse é o meu amigo Otto!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Otto!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai procurar os bichinhos do jardim e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐜",
+      "quantidade": 1,
+      "en": "ant",
+      "pt": "formiga",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é pequenininha e carrega comida nas costas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Ant!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: ant!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐝",
+      "quantidade": 1,
+      "en": "bee",
+      "pt": "abelha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela voa de flor em flor e faz mel!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bee!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bee!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐞",
+      "quantidade": 1,
+      "en": "ladybug",
+      "pt": "joaninha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é vermelha com bolinhas pretas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Ladybug!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: ladybug!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🐌",
+      "quantidade": 1,
+      "en": "snail",
+      "pt": "caracol",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é bem devagar e carrega a casinha nas costas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Snail!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: snail!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🕷️",
+      "quantidade": 1,
+      "en": "spider",
+      "pt": "aranha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela faz uma teia bem grandona!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Spider!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: spider!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Ant, bee, ladybug, snail and spider!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🐞",
+      "en": "ladybug",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz joaninha em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Ladybug!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Joaninha é ladybug! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

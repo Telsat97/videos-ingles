@@ -1,0 +1,275 @@
+{
+  "slug": "k035-piquenique",
+  "episodio": 435,
+  "formato": "kids",
+  "titulo": "SANDUÍCHE, SUCO e BISCOITO: PIQUENIQUE em INGLÊS 🧺",
+  "personagens": {
+    "crianca": {
+      "nome": "Joana",
+      "tipo": "menina",
+      "pele": "#C68642",
+      "cabelo": {
+        "cor": "#3B2314",
+        "estilo": "curto"
+      },
+      "roupa": "#F77F00",
+      "roupa2": "#FCBF49",
+      "olhos": "#5A3A1E"
+    },
+    "animal": {
+      "tipo": "coelho",
+      "nome": "Chiclete",
+      "cor": "#F8BBD0",
+      "cor2": "#FFFFFF"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-FranciscaNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "SANDUÍCHE, SUCO e BISCOITO: PIQUENIQUE em INGLÊS 🧺",
+    "descricao": "Aprenda as palavras do piquenique em inglês: basket, sandwich, juice, cookie e watermelon! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#piquenique"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Chiclete! E essa é a minha amiga Joana!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Joana!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai fazer um piquenique no parque e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🧺",
+      "quantidade": 1,
+      "en": "basket",
+      "pt": "cesta",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela guarda toda a comidinha do piquenique!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Basket!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: basket!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🥪",
+      "quantidade": 1,
+      "en": "sandwich",
+      "pt": "sanduíche",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem pão, queijo e muito recheio!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Sandwich!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: sandwich!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🧃",
+      "quantidade": 1,
+      "en": "juice",
+      "pt": "suco",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É gostoso e geladinho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Juice!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: juice!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🍪",
+      "quantidade": 1,
+      "en": "cookie",
+      "pt": "biscoito",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é docinho e crocante!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cookie!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: cookie!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🍉",
+      "quantidade": 1,
+      "en": "watermelon",
+      "pt": "melancia",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é verde por fora e vermelha por dentro!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Watermelon!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: watermelon!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Basket, sandwich, juice, cookie and watermelon!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🍉",
+      "en": "watermelon",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz melancia em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Watermelon!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Melancia é watermelon! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

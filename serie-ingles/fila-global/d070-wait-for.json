@@ -1,0 +1,136 @@
+{
+  "slug": "d070-wait-for",
+  "episodio": 270,
+  "formato": "dica",
+  "titulo": "Wait for",
+  "tema": "I'm waiting you?",
+  "post": {
+    "titulo": "I'm waiting you? Say wait for you",
+    "descricao": "We say wait for someone, not wait someone.\n❌ I'm waiting you. ✅ I'm waiting for you.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "I'm waiting you\nat the door.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "I'm waiting you at the door. Does this sound right? Think first.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "WAIT + FOR\n+ person",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "After wait, we need a small word: for.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Wait for him. Wait for the bus.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "wait for + person"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I'm waiting\nfor you.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like this:"
+        },
+        {
+          "voz": "en",
+          "texto": "I'm waiting for you.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "wait + for"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nWait for the bus.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. You are at the bus stop. Say you wait.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "I'm waiting for the bus.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I'm waiting for the bus."
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Please wait.\nOne minute!",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: with no person or thing, you can say just wait.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "Please wait one minute.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "wait = no for"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "We wait ___\nour teacher.",
+      "opcoes": [
+        "for",
+        "to"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}
