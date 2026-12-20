@@ -854,6 +854,15 @@
       "ensina": [
         "I eat a\nvegetable every day."
       ]
+    },
+    {
+      "slug": "d056-win-beat",
+      "episodio": 256,
+      "titulo": "Win vs Beat",
+      "temas": [],
+      "ensina": [
+        "I beat him\nat chess."
+      ]
     }
   ]
 }
