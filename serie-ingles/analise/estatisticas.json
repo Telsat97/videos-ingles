@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-17",
+ "gerado": "2026-12-21",
  "videos": [
   {
    "video": "L2w1BIbwklI",
-   "views": 22836,
-   "estimatedMinutesWatched": 7167,
+   "views": 23808,
+   "estimatedMinutesWatched": 7450,
    "averageViewDuration": 43,
-   "averageViewPercentage": 70.94,
-   "subscribersGained": 7,
-   "likes": 71,
-   "comments": 1,
-   "shares": 29,
+   "averageViewPercentage": 70.81,
+   "subscribersGained": 8,
+   "likes": 74,
+   "comments": 2,
+   "shares": 30,
    "titulo": "Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar",
    "roteiro": ""
   },
@@ -29,7 +29,7 @@
   },
   {
    "video": "TCKxBjabcxw",
-   "views": 1115,
+   "views": 1116,
    "estimatedMinutesWatched": 93,
    "averageViewDuration": 16,
    "averageViewPercentage": 48.97,
@@ -120,10 +120,10 @@
   },
   {
    "video": "klChyOVxaKk",
-   "views": 787,
+   "views": 788,
    "estimatedMinutesWatched": 51,
    "averageViewDuration": 12,
-   "averageViewPercentage": 42.78,
+   "averageViewPercentage": 42.99,
    "subscribersGained": 0,
    "likes": 8,
    "comments": 1,
@@ -145,8 +145,21 @@
    "roteiro": "d019-comfortable"
   },
   {
+   "video": "9m2zi8hmQJY",
+   "views": 659,
+   "estimatedMinutesWatched": 84,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 54.96,
+   "subscribersGained": 1,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "titulo": "HOW do you call this? or WHAT? Quick test",
+   "roteiro": "d048-what-call"
+  },
+  {
    "video": "zmTa4bRw-ZM",
-   "views": 653,
+   "views": 656,
    "estimatedMinutesWatched": 59,
    "averageViewDuration": 12,
    "averageViewPercentage": 36.75,
@@ -172,7 +185,7 @@
   },
   {
    "video": "fr-99zwbj-k",
-   "views": 549,
+   "views": 551,
    "estimatedMinutesWatched": 45,
    "averageViewDuration": 15,
    "averageViewPercentage": 43.39,
@@ -210,6 +223,19 @@
    "roteiro": "d028-speak-talk"
   },
   {
+   "video": "XmzhzBnsa9Q",
+   "views": 476,
+   "estimatedMinutesWatched": 63,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 59.43000000000001,
+   "subscribersGained": 2,
+   "likes": 6,
+   "comments": 1,
+   "shares": 2,
+   "titulo": "ARRIVE TO or ARRIVE AT? Quick test",
+   "roteiro": "d051-arrive-at"
+  },
+  {
    "video": "2CaX1HXNXIY",
    "views": 473,
    "estimatedMinutesWatched": 51,
@@ -224,10 +250,10 @@
   },
   {
    "video": "YKeSygHCMFc",
-   "views": 430,
-   "estimatedMinutesWatched": 36,
+   "views": 458,
+   "estimatedMinutesWatched": 39,
    "averageViewDuration": 16,
-   "averageViewPercentage": 50.74000000000001,
+   "averageViewPercentage": 50.73,
    "subscribersGained": 0,
    "likes": 5,
    "comments": 1,
@@ -289,10 +315,10 @@
   },
   {
    "video": "e5D0bO4QOMM",
-   "views": 368,
-   "estimatedMinutesWatched": 34,
+   "views": 374,
+   "estimatedMinutesWatched": 35,
    "averageViewDuration": 18,
-   "averageViewPercentage": 52.59,
+   "averageViewPercentage": 51.57000000000001,
    "subscribersGained": 2,
    "likes": 6,
    "comments": 0,
@@ -314,6 +340,19 @@
    "roteiro": "d021-look-see-watch"
   },
   {
+   "video": "8vw991eiVgA",
+   "views": 338,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 54.2,
+   "subscribersGained": 1,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Two years AGO or BEFORE two years? Quick test",
+   "roteiro": "d045-ago"
+  },
+  {
    "video": "-9fYEq0YBQc",
    "views": 333,
    "estimatedMinutesWatched": 47,
@@ -325,19 +364,6 @@
    "shares": 0,
    "titulo": "I am agree or I agree? Quick fix",
    "roteiro": "d025-i-agree"
-  },
-  {
-   "video": "8vw991eiVgA",
-   "views": 313,
-   "estimatedMinutesWatched": 28,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 49.06,
-   "subscribersGained": 1,
-   "likes": 4,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Two years AGO or BEFORE two years? Quick test",
-   "roteiro": "d045-ago"
   },
   {
    "video": "c8Wf7RVpl3g",
@@ -354,10 +380,10 @@
   },
   {
    "video": "ocFxaELudgk",
-   "views": 294,
+   "views": 296,
    "estimatedMinutesWatched": 26,
    "averageViewDuration": 15,
-   "averageViewPercentage": 44.56,
+   "averageViewPercentage": 45.28,
    "subscribersGained": 2,
    "likes": 2,
    "comments": 1,
@@ -367,7 +393,7 @@
   },
   {
    "video": "lqr1AdyKOAQ",
-   "views": 287,
+   "views": 293,
    "estimatedMinutesWatched": 27,
    "averageViewDuration": 19,
    "averageViewPercentage": 49.21,
@@ -379,8 +405,21 @@
    "roteiro": "d042-fewer-less"
   },
   {
+   "video": "ajJE-hnVbFY",
+   "views": 288,
+   "estimatedMinutesWatched": 27,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 55.45,
+   "subscribersGained": 0,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "titulo": "Should have or should of? Write it right",
+   "roteiro": "d047-should-have"
+  },
+  {
    "video": "_UujQn4MVe0",
-   "views": 258,
+   "views": 259,
    "estimatedMinutesWatched": 31,
    "averageViewDuration": 16,
    "averageViewPercentage": 44.14,
@@ -390,6 +429,19 @@
    "shares": 0,
    "titulo": "Lose vs Loose: the spelling trap in English",
    "roteiro": "d032-lose-loose"
+  },
+  {
+   "video": "5ZauS675rNQ",
+   "views": 253,
+   "estimatedMinutesWatched": 29,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 51.129999999999995,
+   "subscribersGained": 1,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "titulo": "I LOST the bus? Your friend hears something else",
+   "roteiro": "d049-miss-bus"
   },
   {
    "video": "lrOBz3XxK7g",
@@ -416,6 +468,19 @@
    "shares": 0,
    "titulo": "Bring vs Take: it depends where you are",
    "roteiro": "d030-bring-take"
+  },
+  {
+   "video": "0rIDp76erY4",
+   "views": 220,
+   "estimatedMinutesWatched": 32,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 61.809999999999995,
+   "subscribersGained": 0,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Advice or advices? Say it the right way",
+   "roteiro": "d053-advice-uncountable"
   },
   {
    "video": "oJZw0avoXBs",
@@ -574,82 +639,17 @@
    "roteiro": "d006-until-by"
   },
   {
-   "video": "IRQJtcGvej4",
-   "views": 94,
+   "video": "cGLB4QY70hE",
+   "views": 110,
    "estimatedMinutesWatched": 10,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 41.34,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 41.24,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "titulo": "TH sound: the tongue trick for “thank you”",
-   "roteiro": "d010-th-sound"
-  },
-  {
-   "video": "eTMKzClrjdk",
-   "views": 94,
-   "estimatedMinutesWatched": 13,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 61.55,
-   "subscribersGained": 1,
-   "likes": 3,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Actually vs Currently: a false friend",
-   "roteiro": "d022-actually-currently"
-  },
-  {
-   "video": "7fDiP4NkpBM",
-   "views": 84,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 52.38,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 1,
-   "titulo": "Never say “discuss about” in English",
-   "roteiro": "d003-discuss-it"
-  },
-  {
-   "video": "uj7VAnCfO-w",
-   "views": 62,
-   "estimatedMinutesWatched": 21,
-   "averageViewDuration": 63,
-   "averageViewPercentage": 65.84,
-   "subscribersGained": 1,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Açaí congelado nunca mais! Venda com qualidade. #acaì #loja #trafego #cremoso",
-   "roteiro": ""
-  },
-  {
-   "video": "WTk5wcEdmEs",
-   "views": 47,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 27.449999999999996,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Do the needful? A clearer email phrase",
-   "roteiro": "d037-do-the-needful"
-  },
-  {
-   "video": "oGDM9IhIJCw",
-   "views": 44,
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 74.69,
-   "subscribersGained": 0,
-   "likes": 2,
-   "comments": 1,
-   "shares": 1,
-   "titulo": "Since vs For: stop mixing them up",
-   "roteiro": "d005-since-for"
+   "titulo": "HUNGRY or ANGRY? Don't drop the H",
+   "roteiro": "d052-hungry-angry"
   }
  ],
  "dias": [
@@ -1093,15 +1093,39 @@
   },
   {
    "day": "2026-12-13",
-   "views": 1176,
+   "views": 1166,
    "subscribersGained": 1,
    "estimatedMinutesWatched": 190
   },
   {
    "day": "2026-12-14",
-   "views": 809,
+   "views": 807,
    "subscribersGained": 1,
    "estimatedMinutesWatched": 108
+  },
+  {
+   "day": "2026-12-15",
+   "views": 602,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 99
+  },
+  {
+   "day": "2026-12-16",
+   "views": 971,
+   "subscribersGained": 2,
+   "estimatedMinutesWatched": 149
+  },
+  {
+   "day": "2026-12-17",
+   "views": 830,
+   "subscribersGained": 2,
+   "estimatedMinutesWatched": 152
+  },
+  {
+   "day": "2026-12-18",
+   "views": 676,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 147
   }
  ]
 }
