@@ -890,6 +890,15 @@
       "ensina": [
         "The sheep is\nnear the ship."
       ]
+    },
+    {
+      "slug": "d060-quiet-quite",
+      "episodio": 260,
+      "titulo": "Quiet vs Quite",
+      "temas": [],
+      "ensina": [
+        "Please be quiet."
+      ]
     }
   ]
 }
