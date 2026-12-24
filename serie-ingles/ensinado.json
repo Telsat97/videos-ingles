@@ -917,6 +917,15 @@
       "ensina": [
         "I want a dessert.\nLet's get cake!"
       ]
+    },
+    {
+      "slug": "d063-take-a-photo",
+      "episodio": 263,
+      "titulo": "Take a photo",
+      "temas": [],
+      "ensina": [
+        "Can I take\na photo?"
+      ]
     }
   ]
 }
