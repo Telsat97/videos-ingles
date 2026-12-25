@@ -926,6 +926,15 @@
       "ensina": [
         "Can I take\na photo?"
       ]
+    },
+    {
+      "slug": "d064-me-too-neither",
+      "episodio": 264,
+      "titulo": "Me too or me neither?",
+      "temas": [],
+      "ensina": [
+        "I don't like tea.\nMe neither."
+      ]
     }
   ]
 }
