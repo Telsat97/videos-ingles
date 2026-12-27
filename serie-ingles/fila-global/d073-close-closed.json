@@ -2,16 +2,23 @@
   "slug": "d073-close-closed",
   "episodio": 273,
   "formato": "dica",
-  "titulo": "Closed, not close",
+  "formato_teste": "situacao-real",
+  "estilo": "quente",
+  "serie_longa": "palavras-parecidas",
+  "titulo": "Close or closed?",
   "tema": "The shop is close?",
+  "valor": {
+    "tipo": "situacao",
+    "texto": "On a shop door, the sign says: Sorry, we're closed."
+  },
   "post": {
-    "titulo": "The shop is close? Say closed, not close",
-    "descricao": "Closed means not open. Close means near.\n❌ The shop is close now. ✅ The shop is closed now.",
+    "titulo": "CLOSE or CLOSED? What the shop sign means",
+    "descricao": "At nine at night the supermarket door is locked, and someone says the shop is close. In English that says the shop is near, not shut.\nThe two words look almost the same, but closed ends in a D sound and close (near) has an S sound. Real shop signs help: Sorry, we're closed.\nOne more: The pharmacy is closed, but another one is close by.\n❌ The shop is close now. ✅ The shop is closed now.",
     "hashtags": [
-      "#learnenglish",
-      "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#confusingwords",
+      "#shoppingenglish",
+      "#englishvocabulary",
+      "#learnenglishdaily"
     ]
   },
   "vozes": {
@@ -28,11 +35,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "The shop\nis close now.",
+      "grande": "🛒 9 p.m. Door locked.\n\"The shop is close.\"",
       "falas": [
         {
           "voz": "narr",
-          "texto": "The shop is close now. Does this mean the shop is shut? Think first.",
+          "texto": "Nine p.m. The door is locked. You say: the shop is close. Hmm, not quite!",
           "mostra": "grande"
         }
       ]
@@ -40,11 +47,12 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "CLOSED = not open\nCLOSE = near",
+      "grande": "CLOSED 🔒 = not open\nCLOSE 📍 = near",
+      "pequeno": "close (S) · closed (Z + D)",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Closed, with D, means not open.",
+          "texto": "Closed, with a D, means not open.",
           "mostra": "grande"
         },
         {
@@ -52,34 +60,35 @@
           "texto": "Close, with an S sound, means near.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "close = near"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "The shop\nis closed now.",
+      "grande": "The shop is\nclosed now. 🔒",
+      "pequeno": "SORRY, WE'RE CLOSED",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "Say it like this:"
+          "voz": "en",
+          "texto": "Oh no. The shop is closed now.",
+          "mostra": "grande"
         },
         {
-          "voz": "en",
-          "texto": "The shop is closed now.",
-          "mostra": "grande"
+          "voz": "narr",
+          "texto": "On a shop door, the sign says: Sorry, we're closed.",
+          "mostra": "pequeno"
         }
-      ],
-      "pequeno": "closed = not open"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nThe bank is shut.",
+      "grande": "Your turn!\nThe bank, on Sunday. 🏦",
+      "pequeno": "The bank is closed on Sundays.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. The bank is not open. Say it.",
+          "texto": "Your turn. It's Sunday. The bank is not open. Say it.",
           "mostra": "grande"
         },
         {
@@ -88,34 +97,33 @@
         },
         {
           "voz": "en",
-          "texto": "The bank is closed today.",
+          "texto": "The bank is closed on Sundays.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "The bank is closed today."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "The shop is close.\nWalk five minutes.",
+      "grande": "Good news! 📍\nAnother shop is close by.",
+      "pequeno": "close by = near",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: close can mean near.",
+          "texto": "Good news: there's another shop near here.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "The shop is close to my house.",
+          "texto": "There's another shop close by.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "close to = near"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Sorry, we are ___.\nCome back at nine.",
+      "grande": "The pharmacy is ___.\nIt's only 2 minutes away.",
       "opcoes": [
         "closed",
         "close"
@@ -123,7 +131,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "texto": "Not open, or near? Comment A or B!",
           "mostra": "grande"
         },
         {

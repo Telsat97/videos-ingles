@@ -2,16 +2,23 @@
   "slug": "d079-enough",
   "episodio": 279,
   "formato": "dica",
-  "titulo": "Big enough",
-  "tema": "The room is enough big?",
+  "formato_teste": "quiz-primeiro",
+  "estilo": "noite",
+  "titulo": "Warm enough or enough warm?",
+  "tema": "Enough warm?",
+  "valor": {
+    "tipo": "excecao",
+    "texto": "But with a noun, enough comes first: enough coats."
+  },
+  "serie_longa": "ordem-das-palavras",
   "post": {
-    "titulo": "Enough big? No: say “big enough”",
-    "descricao": "Enough comes after an adjective: big enough, not enough big.\n❌ The room is enough big. ✅ The room is big enough.",
+    "titulo": "WARM ENOUGH or ENOUGH WARM? Snow test",
+    "descricao": "It is snowing, and the test opens the video: is the jacket warm enough or enough warm?\nAfter an adjective, enough goes last: warm enough, old enough, big enough. The twist is nouns, where enough comes first: enough coats, enough pizza.\nOne more: Is the water hot enough for tea?\n❌ This jacket isn't enough warm. ✅ This jacket isn't warm enough.",
     "hashtags": [
-      "#learnenglish",
       "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#wordorder",
+      "#englishtest",
+      "#learnenglishonline"
     ]
   },
   "vozes": {
@@ -27,12 +34,37 @@
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "erro",
-      "grande": "The room is\nenough big.",
+      "visual": "quiz",
+      "grande": "Snow outside! ❄️\nThis jacket isn't ___.",
+      "opcoes": [
+        "warm enough",
+        "enough warm"
+      ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "The room is enough big. Does it sound right? Think first.",
+          "texto": "Snow outside! Which one sounds right? A or B?",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "This jacket isn't\nwarm enough. 🧥",
+      "pequeno": "warm + enough",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "A is right!"
+        },
+        {
+          "voz": "en",
+          "texto": "This jacket isn't warm enough.",
           "mostra": "grande"
         }
       ]
@@ -40,41 +72,43 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "ADJECTIVE + ENOUGH",
+      "grande": "adjective + ENOUGH\nwarm enough ✅",
+      "pequeno": "old enough · big enough",
       "falas": [
         {
           "voz": "narr",
-          "texto": "With an adjective, enough comes after it.",
+          "texto": "With an adjective, enough goes last.",
           "mostra": "grande"
         }
-      ],
-      "pequeno": "big enough · old enough"
+      ]
     },
     {
       "tipo": "tela",
-      "visual": "certo",
-      "grande": "The room is\nbig enough.",
+      "visual": "bonus",
+      "grande": "ENOUGH + noun\nenough coats 🧥🧥",
+      "pequeno": "We don't have enough coats.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Say it like this:"
+          "texto": "But with a noun, enough comes first: enough coats.",
+          "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "The room is big enough.",
-          "mostra": "grande"
+          "texto": "We don't have enough coats.",
+          "mostra": "pequeno"
         }
-      ],
-      "pequeno": "big enough"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nThe box is strong.",
+      "grande": "Your turn!\nThe boy is 5. 🎢\nThe ride is for 8+.",
+      "pequeno": "He isn't old enough.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Say: the box is strong, with enough.",
+          "texto": "Your turn. The boy is five. The ride is for kids over eight.",
           "mostra": "grande"
         },
         {
@@ -83,42 +117,23 @@
         },
         {
           "voz": "en",
-          "texto": "The box is strong enough.",
+          "texto": "He isn't old enough.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "strong enough"
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "enough water\nenough time",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Bonus: before a noun, enough comes first.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "en",
-          "texto": "We have enough chairs.",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "enough + noun"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I can't see the words.\nThey are not ___.",
+      "grande": "We have ___\nfor everyone. 🍕",
       "opcoes": [
-        "big enough",
-        "enough big"
+        "pizza enough",
+        "enough pizza"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Last one, with a noun. Comment A or B!",
           "mostra": "grande"
         },
         {

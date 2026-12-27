@@ -13,13 +13,71 @@ import {momento, type Cena, type Episodio as Ep, type Fala} from './tipos';
 // sozinho o quadro de capa dos Shorts, e os 5 com capa laranja ("Your turn!") tiveram 787-1.200 views contra mediana
 // ~200 dos de fundo escuro. Todas as telas ficam quentes e vivas, ainda com cor diferente a cada tela.
 // Paleta escura anterior: erro #2B0E14, certo #0E3B2A, regra #13224A, bonus #3B1F66, quiz #101826.
-const PALETA: Record<NonNullable<Cena['visual']>, {fundo: string; texto: string; destaque: string; selo: string}> = {
+type Cor = {fundo: string; texto: string; destaque: string; selo: string};
+const PALETA: Record<NonNullable<Cena['visual']>, Cor> = {
   erro: {fundo: '#F59200', texto: '#FFFFFF', destaque: '#FFFFFF', selo: '❌'},
   certo: {fundo: '#F07A1A', texto: '#FFFFFF', destaque: '#FFF3B0', selo: '✅'},
   regra: {fundo: '#E8456B', texto: '#FFFFFF', destaque: COR.amarelo, selo: '💡'},
   vez: {fundo: COR.coral, texto: '#FFFFFF', destaque: COR.amarelo, selo: '🎤'},
   bonus: {fundo: '#D9480F', texto: '#FFFFFF', destaque: '#FFE3F7', selo: '🎁'},
   quiz: {fundo: '#B3245F', texto: '#FFFFFF', destaque: COR.amarelo, selo: '🤔'},
+};
+
+// Estilos visuais (dez/2026, auditoria de monetização: Shorts seguidos não podem parecer o mesmo vídeo com outra
+// palavra). Cada roteiro escolhe um "estilo"; o roteirista alterna para nunca repetir o do Short anterior.
+// fundo = cor por tela (continua mudando a cada tela); claro = texto escuro, sem sombra.
+type Estilo = {cores: Record<NonNullable<Cena['visual']>, string>; texto: string; destaque: string; claro?: boolean};
+const ESTILOS: Record<string, Estilo> = {
+  caderno: {cores: {erro: '#FFF4D6', certo: '#EAF7E4', regra: '#FDF0E0', vez: '#FFF4D6', bonus: '#F3ECFF', quiz: '#E8F1FF'},
+    texto: COR.tinta, destaque: '#D6336C', claro: true},
+  lousa: {cores: {erro: '#2F4A3A', certo: '#24453A', regra: '#2B4034', vez: '#22403A', bonus: '#33463B', quiz: '#1F3A33'},
+    texto: '#F4F1E8', destaque: '#FFE066'},
+  noite: {cores: {erro: '#1B1446', certo: '#0E2A47', regra: '#24104A', vez: '#0F2440', bonus: '#2A0F3F', quiz: '#121A3F'},
+    texto: '#FFFFFF', destaque: '#5CF2E8'},
+  chat: {cores: {erro: '#E7F0EA', certo: '#DDF3E4', regra: '#E9ECF5', vez: '#E7F0EA', bonus: '#F3E9F5', quiz: '#E5EEF7'},
+    texto: COR.tinta, destaque: '#128C7E', claro: true},
+};
+const cores = (estilo: string | undefined, v: NonNullable<Cena['visual']>): Cor & {claro: boolean} => {
+  const e = estilo ? ESTILOS[estilo] : undefined;
+  if (!e) return {...PALETA[v], claro: false};
+  return {fundo: e.cores[v], texto: e.texto, destaque: e.destaque, selo: PALETA[v].selo, claro: !!e.claro};
+};
+
+// Fundo próprio de cada estilo (desenhado em CSS, leve para o render).
+const Fundo: React.FC<{estilo?: string; p: Cor}> = ({estilo, p}) => {
+  if (estilo === 'caderno')
+    return (
+      <AbsoluteFill style={{backgroundImage: 'repeating-linear-gradient(0deg, transparent 0 78px, rgba(60,110,200,.22) 78px 81px)'}}>
+        <div style={{position: 'absolute', left: 120, top: 0, bottom: 0, width: 5, background: 'rgba(214,51,108,.45)'}} />
+      </AbsoluteFill>
+    );
+  if (estilo === 'lousa')
+    return (
+      <AbsoluteFill style={{boxShadow: 'inset 0 0 0 26px #6B4A2B, inset 0 0 0 34px #4A3320, inset 0 0 220px rgba(0,0,0,.45)',
+        backgroundImage: 'radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px)', backgroundSize: '9px 9px'}} />
+    );
+  if (estilo === 'noite')
+    return (
+      <AbsoluteFill style={{background: `radial-gradient(circle at 50% 40%, ${p.destaque}30 0%, transparent 50%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,.04) 0 2px, transparent 2px 90px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 2px, transparent 2px 90px)`}} />
+    );
+  if (estilo === 'chat') return <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(18,140,126,.10) 2px, transparent 2px)', backgroundSize: '40px 40px'}} />;
+  return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 38%, ${p.destaque}33 0%, transparent 55%)`}} />;
+};
+
+// No estilo "chat", uma fala de personagem ("Leo: ...") vira balão de mensagem: quem fala primeiro fica à esquerda.
+const Balao: React.FC<{texto: string; direita: boolean; fs: number; p: Cor}> = ({texto, direita, fs, p}) => {
+  const [nome, ...resto] = texto.split(':');
+  return (
+    <div style={{alignSelf: direita ? 'flex-end' : 'flex-start', maxWidth: '92%', background: direita ? '#D9FDD3' : '#FFFFFF',
+      borderRadius: direita ? '44px 44px 8px 44px' : '44px 44px 44px 8px', padding: '26px 38px', boxShadow: '0 10px 30px rgba(0,0,0,.15)'}}>
+      <div style={{fontFamily: TEXTO, fontWeight: 900, fontSize: 44, color: p.destaque}}>{nome.trim()}</div>
+      <div style={{fontFamily: TITULO, fontWeight: 700, fontSize: Math.min(fs, 96), lineHeight: 1.1, color: p.texto, whiteSpace: 'pre-line'}}>
+        {resto.join(':').trim()}
+      </div>
+    </div>
+  );
 };
 
 const SFX: Record<NonNullable<Cena['visual']>, string> = {erro: 'erro', certo: 'ding', regra: 'pop', vez: 'pop', bonus: 'whoosh', quiz: 'tick'};
@@ -32,10 +90,10 @@ const tamanho = (texto: string, max: number) => {
   return Math.min(max, porLargura, linhas > 2 ? 104 : max);
 };
 
-const Tela: React.FC<{cena: Cena}> = ({cena}) => {
+const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]}> = ({cena, estilo, falantes}) => {
   const {t, frame, fps} = useT();
   const v = cena.visual ?? 'regra';
-  const p = PALETA[v];
+  const p = cores(estilo, v);
   // O erro é o gancho: aparece já no corte (quadro 0 na primeira tela). Ele é mostrado, nunca falado.
   const tGrande = v === 'erro' ? cena.inicio : momento(cena, 'grande') ?? cena.inicio;
   const tPequeno = momento(cena, 'pequeno');
@@ -52,11 +110,12 @@ const Tela: React.FC<{cena: Cena}> = ({cena}) => {
   const risco = v === 'erro' ? interpolate(t, [tGrande + 0.35, tGrande + 0.7], [0, 100], clamp) : 0;
   const grande = cena.grande ?? '';
   const fs = tamanho(grande, v === 'quiz' ? 96 : 132);
+  const balao = estilo === 'chat' ? /^([A-Z][a-z]+):/.exec(grande)?.[1] : undefined;
 
   return (
     <AbsoluteFill style={{background: p.fundo, overflow: 'hidden'}}>
-      {/* brilho radial estático (sem blur por quadro: render leve) */}
-      <AbsoluteFill style={{background: `radial-gradient(circle at 50% 38%, ${p.destaque}33 0%, transparent 55%)`}} />
+      {/* fundo de cada estilo (sem blur por quadro: render leve) */}
+      <Fundo estilo={estilo} p={p} />
       <AbsoluteFill
         style={{
           transform: `scale(${punch * deriva}) translate(${treme * Math.sin(frame * 2.3)}px, ${treme * Math.cos(frame * 3.1)}px)`,
@@ -72,11 +131,17 @@ const Tela: React.FC<{cena: Cena}> = ({cena}) => {
           <div style={{transform: `scale(${mSelo}) rotate(${6 * Math.sin(t * 2)}deg)`}}>
             <Ilustracao emoji={p.selo} tam={210} />
           </div>
+          {balao ? (
+            <div style={{width: '100%', display: 'flex', flexDirection: 'column', opacity: interpolate(mG, [0, 0.3], [0, 1], clamp),
+              transform: `translateY(${(1 - mG) * 60}px)`}}>
+              <Balao texto={grande} direita={falantes.indexOf(balao) % 2 === 1} fs={fs} p={p} />
+            </div>
+          ) : (
           <div
             style={{
               position: 'relative', fontFamily: TITULO, fontWeight: 700, fontSize: fs, lineHeight: 1.05, color: p.texto,
               textAlign: 'center', whiteSpace: 'pre-line', opacity: interpolate(mG, [0, 0.3], [0, 1], clamp),
-              transform: `scale(${0.7 + 0.3 * mG})`, textShadow: '0 8px 30px rgba(0,0,0,.45)',
+              transform: `scale(${0.7 + 0.3 * mG})`, textShadow: p.claro ? 'none' : '0 8px 30px rgba(0,0,0,.45)',
             }}
           >
             {grande}
@@ -84,6 +149,7 @@ const Tela: React.FC<{cena: Cena}> = ({cena}) => {
               <div style={{position: 'absolute', left: 0, top: '52%', height: 16, width: `${risco}%`, background: p.destaque, borderRadius: 8}} />
             )}
           </div>
+          )}
           {cena.pequeno && (
             <div
               style={{
@@ -143,7 +209,7 @@ const Pausa: React.FC<{cena: Cena}> = ({cena}) => {
 };
 
 // Legenda grande em blocos de até 4 palavras (nunca uma palavra solta), na faixa y 1270-1450.
-const Legenda: React.FC<{falas: Fala[]}> = ({falas}) => {
+const Legenda: React.FC<{falas: Fala[]; claro?: boolean}> = ({falas, claro}) => {
   const {t, frame, fps} = useT();
   const fala = falas.find((f) => f.palavras?.length && t >= f.palavras[0].s - 0.05 && t < f.fim);
   if (!fala?.palavras) return null;
@@ -168,8 +234,8 @@ const Legenda: React.FC<{falas: Fala[]}> = ({falas}) => {
             key={p.s}
             style={{
               fontFamily: TEXTO, fontWeight: 900, fontSize: 80, lineHeight: 1.1, padding: '0 10px', borderRadius: 14,
-              color: ativa ? COR.tinta : '#FFFFFF', background: ativa ? (modelo ? '#38E39A' : COR.amarelo) : 'transparent',
-              WebkitTextStroke: ativa ? undefined : '3px rgba(0,0,0,.55)', opacity: dita ? 1 : 0,
+              color: ativa || claro ? COR.tinta : '#FFFFFF', background: ativa ? (modelo ? '#38E39A' : COR.amarelo) : 'transparent',
+              WebkitTextStroke: ativa || claro ? undefined : '3px rgba(0,0,0,.55)', opacity: dita ? 1 : 0,
               transform: `scale(${dita ? 0.85 + 0.15 * pop : 0.85})`,
             }}
           >
@@ -202,15 +268,15 @@ const Tema: React.FC<{texto: string; dia: number | null}> = ({texto, dia}) => {
 };
 
 // Barra de progresso em segmentos (uma por tela).
-const Progresso: React.FC<{ep: Ep}> = ({ep}) => {
+const Progresso: React.FC<{ep: Ep; claro?: boolean}> = ({ep, claro}) => {
   const {t} = useT();
   return (
     <div style={{position: 'absolute', left: 64, right: 180, top: 372, display: 'flex', gap: 10}}>
       {ep.cenas.map((c, i) => {
         const p = interpolate(t, [c.inicio, c.fim], [0, 1], clamp);
         return (
-          <div key={i} style={{flex: 1, height: 14, borderRadius: 7, background: 'rgba(255,255,255,.25)', overflow: 'hidden'}}>
-            <div style={{width: `${p * 100}%`, height: '100%', background: '#FFFFFF'}} />
+          <div key={i} style={{flex: 1, height: 14, borderRadius: 7, background: claro ? 'rgba(31,42,68,.15)' : 'rgba(255,255,255,.25)', overflow: 'hidden'}}>
+            <div style={{width: `${p * 100}%`, height: '100%', background: claro ? COR.tinta : '#FFFFFF'}} />
           </div>
         );
       })}
@@ -225,13 +291,15 @@ export const Dica: React.FC<{ep: Ep; formato?: 'horizontal' | 'vertical'; capa?:
   const f = (s: number) => Math.round(s * fps);
   const atual = ep.cenas.findIndex((c, i) => frame >= (i === 0 ? 0 : f(c.inicio)) && (i === ep.cenas.length - 1 || frame < f(c.fim)));
   const cena = ep.cenas[Math.max(0, atual)];
+  const claro = !!(ep.estilo && ESTILOS[ep.estilo]?.claro);
+  const falantes = [...new Set(ep.cenas.map((c) => /^([A-Z][a-z]+):/.exec(c.grande ?? '')?.[1]).filter((x): x is string => !!x))];
   return (
     <AbsoluteFill style={{background: '#000'}}>
       {/* A primeira tela "começa" 0,4 s antes do vídeo: no quadro 0 o gancho já está inteiro na tela. */}
-      <Tela cena={atual <= 0 ? {...cena, inicio: -0.4} : cena} />
+      <Tela cena={atual <= 0 ? {...cena, inicio: -0.4} : cena} estilo={ep.estilo} falantes={falantes} />
       <Tema texto={ep.tema ?? ep.titulo} dia={Number(/^d(\d+)-/.exec(ep.slug)?.[1]) || null} />
-      <Progresso ep={ep} />
-      {!capa && <Legenda falas={cena.falas} />}
+      <Progresso ep={ep} claro={claro} />
+      {!capa && <Legenda falas={cena.falas} claro={claro} />}
       <Audio src={staticFile(ep.audio)} />
       {ep.cenas.map((c, i) => (
         <Sequence key={`sfx${i}`} from={f(c.visual === 'erro' ? c.inicio : momento(c, 'grande') ?? c.inicio)} durationInFrames={f(1)} layout="none">

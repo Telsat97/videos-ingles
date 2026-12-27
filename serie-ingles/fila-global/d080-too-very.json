@@ -2,16 +2,22 @@
   "slug": "d080-too-very",
   "episodio": 280,
   "formato": "dica",
-  "formato_teste": "quiz-primeiro",
+  "formato_teste": "mini-historia",
+  "estilo": "caderno",
   "titulo": "Very or too?",
   "tema": "Thank you too much?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Trick: too has an extra O. Too means extra, more than you want."
+  },
+  "serie_longa": "gramatica-basica",
   "post": {
-    "titulo": "THANK YOU very much or too much?",
-    "descricao": "Very means a lot. Too means more than you want.\n❌ Thank you too much! ✅ Thank you very much!",
+    "titulo": "THANK YOU TOO MUCH? Leo thinks he helped too much",
+    "descricao": "Leo carries all of Mia's boxes. She says thank you too much, and now Leo thinks his help was a problem.\nVery makes a word stronger. Too means more than you want or need, so it often brings a problem: too hot, too late.\nWith a to-verb after it, use too: This bag is too heavy to lift.\n❌ Thank you too much, Leo! ✅ Thank you very much, Leo!",
     "hashtags": [
-      "#learnenglish",
       "#englishgrammar",
-      "#commonmistakes",
+      "#englishvocabulary",
+      "#politeenglish",
       "#esl"
     ]
   },
@@ -20,75 +26,89 @@
       "voz": "en-US-AndrewMultilingualNeural",
       "rate": "-4%"
     },
-    "en": {
+    "mia": {
       "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "rate": "-6%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "quiz",
-      "grande": "Thank you ___ much!",
-      "opcoes": [
-        "very",
-        "too"
-      ],
+      "visual": "erro",
+      "grande": "Leo carries the boxes. 📦\nMia: Thank you\ntoo much, Leo!",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Quick test. You want to say a big thank you. A or B? Three seconds.",
+          "texto": "Leo carries all the boxes for Mia.",
           "mostra": "grande"
         },
         {
-          "pausa": 3.0,
-          "mostra": "opcoes"
+          "voz": "mia",
+          "texto": "Thank you too much, Leo!"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Leo: Too much?\nSorry! Was it bad? 😟",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Too much? Oh, sorry! Was it bad?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "VERY = a lot 👍\nTOO = more than you want",
+      "pequeno": "TOO: extra O = extra",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Very means a lot. Too often means a problem.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Trick: too has an extra O. Too means extra, more than you want.",
+          "mostra": "pequeno"
         }
       ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "Thank you\nvery much!",
+      "grande": "Mia: No, no! Thank you\nvery much, Leo! 💛",
+      "pequeno": "Leo: Phew! You're welcome! 😅",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "It's A!"
-        },
-        {
-          "voz": "en",
-          "texto": "Thank you very much!",
-          "mostra": "grande"
-        }
-      ],
-      "pequeno": "very = a lot"
-    },
-    {
-      "tipo": "tela",
-      "visual": "regra",
-      "grande": "VERY = a lot\nTOO = more than OK",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Very means a lot.",
+          "voz": "mia",
+          "texto": "No, no! Thank you very much, Leo!",
           "mostra": "grande"
         },
         {
-          "voz": "narr",
-          "texto": "Too means more than you want.",
+          "voz": "leo",
+          "texto": "Phew! You're welcome!",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "too hot = I can't drink it"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nThe tea is so hot.",
+      "grande": "Your turn!\nThe shoes cost $500.\nYou can't buy them. 👟",
+      "pequeno": "They're too expensive.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. The tea is so hot that you cannot drink it. Say it.",
+          "texto": "Your turn. The shoes cost five hundred dollars. You can't buy them.",
           "mostra": "grande"
         },
         {
@@ -96,43 +116,24 @@
           "mostra": "suavez"
         },
         {
-          "voz": "en",
-          "texto": "This tea is too hot!",
+          "voz": "mia",
+          "texto": "They're too expensive.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "too hot"
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "Me too!\nToo = also",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Bonus: too can also mean also.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "en",
-          "texto": "I like pizza too.",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "too = also"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "It's ___ cold to swim.\nWe stay out.",
+      "grande": "This bag is ___\nheavy to lift. 😩",
       "opcoes": [
-        "too",
-        "very"
+        "very",
+        "too"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Which word means a problem? Comment A or B!",
           "mostra": "grande"
         },
         {

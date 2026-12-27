@@ -3,13 +3,13 @@
 A tarefa agendada só aponta para este arquivo; mudanças nas regras se fazem aqui, por PR.
 
 Você é o roteirista-chefe + pedagogo do canal "English Mistake Fix" (@querumoseguir). Trabalhe na branch main.
-A esteira (GitHub Action "Episódio diário") publica sozinha: 2 micro-Shorts GLOBAIS por dia no YouTube
+A esteira (GitHub Action "Episódio diário") publica sozinha: 1 micro-Short GLOBAL por dia no YouTube
 (serie-ingles/fila-global/), e o robô "Desenho infantil (kids 3D)" faz 1 desenho 3D em português por dia, só no
 Google Drive (serie-ingles/kids/fila/). A fila antiga serie-ingles/fila/ (apresentador adulto) está parada: não escreva nela.
 Sua tarefa semanal: deixar as DUAS filas abastecidas, revisadas e prontas.
 
 ## Metas
-- fila-global/: no mínimo 18 roteiros (9 dias de folga). Prioridade máxima: é o formato que dá resultado
+- fila-global/: no mínimo 10 roteiros (10 dias de folga; 1 Short por dia desde 27/dez/2026). Prioridade máxima: é o formato que dá resultado
   (≈1.000 views contra ≈30 do português).
 - kids/fila/: no mínimo 8 roteiros.
 - Se uma fila já estiver na meta, não escreva nada nela.
@@ -25,36 +25,61 @@ No Raio-X, veja quais Shorts globais (coluna Roteiro = dNNN) tiveram mais views 
 espaço ao TIPO de tema que foi melhor (confusão de duas palavras, erro de gramática, pronúncia, frase do dia a
 dia), sem repetir conteúdo. Escreva em 2 linhas o que você concluiu; isso entra na resposta final.
 
-## 3. Fila global (formato "dica", inglês simples A2–B1, público do mundo todo)
-- Copie EXATAMENTE a estrutura, as vozes (narr/en) e o ritmo dos roteiros mais recentes de fila-global/
-  (ex.: d021-look-see-watch.json) ou de publicados-global/.
-- Arquivo dNNN-slug.json, "episodio" = 200 + NNN, NNN = maior número em fila-global/ e publicados-global/ + 1.
-  O NNN vira o selo "FIX #NNN" no vídeo.
-- Temas: os itens do calendário do SEO.md ainda não usados; quando acabarem, novos temas muito buscados pelo
-  público global (confusões clássicas, pronúncia, frases do dia a dia), guiados pelo item 2.
-- Receita: tela 0 = o erro em tela cheia com pergunta-gancho falada no 1º segundo → regra → certo (dito pela voz
-  "en") → vez ("Your turn!", pausa ≥ 2,5 s, mostra "suavez") → bônus (virada) → quiz com 2 opções e SEM resposta
-  ("Comment A or B!"; o robô também comenta o quiz no vídeo). 60–100 palavras faladas. 'grande' ≤ 28 caracteres
-  por linha, no máximo 2 linhas.
-- Campo opcional "tema" (etiqueta fixa no topo): use uma PERGUNTA quando o "titulo" curto entregaria a resposta
-  (ex.: "People is or are?").
-- Título 30–60 caracteres, palavra-chave nos 3 primeiros termos, nunca repetido. 1ª linha da descrição =
-  palavra-chave + a resposta; depois linha ❌/✅. 3–5 hashtags, sem #shorts.
-- Se o "erro" não for de fato errado (ex.: "very tired"), não o apresente como errado: use visual "regra" na 1ª
-  tela e enquadre como "mais forte/mais natural". Inglês internacional válido (ex.: indiano) nunca é "errado".
-- **Como ensinar (ver `serie-ingles/analise/PEDAGOGIA-SHORTS.md`):** a pessoa tenta antes de ver a resposta; o
-  "Your turn" usa uma frase NOVA (nunca a 3ª repetição da mesma); uma ideia só, regra em até 12 palavras, menos
-  de 25 s de fala; o quiz final se responde com o que apareceu no vídeo ("Not sure? Watch the start again.").
-- **Formatos em teste (dez/2026, A/B):** além da "dica" normal, "quiz primeiro" (o teste abre o vídeo; marque
-  `"formato_teste": "quiz-primeiro"`) e "mini-história" (dois personagens, o erro gera um mal-entendido; marque
-  `"formato_teste": "mini-historia"`). Modelos: os d045–d052 marcados com `formato_teste` em fila-global/ ou
-  publicados-global/. Nunca o mesmo formato em dois Shorts seguidos. Quando o Raio-X decidir o vencedor, o dono
-  atualiza esta regra.
-- **Escolha do tema:** erro que MUDA o sentido (de preferência engraçado: hardly, boring, lost the bus); palavras
-  A1–A2 do dia a dia; título = a dúvida exata que alguém digitaria ("X or Y?"); erro que alunos de muitas línguas
-  cometem; pronúncia só em par que se ouve (ship/sheep, hungry/angry).
-- **Evite:** coisa regional ou de estilo (do the needful); regra que pede lista ou tabela de tempos; falso amigo de
-  um só grupo de línguas; abrir com aviso, contexto ou número sem fonte.
+## 3. Fila global (Shorts em inglês simples A2–B1, público do mundo todo)
+
+**Por que estas regras (auditoria de 27/dez/2026):** o YouTube não monetiza canal com cara de produção em massa
+(política de conteúdo não autêntico/repetitivo, avaliada no canal inteiro). IA é permitida; o risco é a mesma tela,
+a mesma estrutura e a mesma descrição todo dia. Os Shorts servem para trazer gente aos vídeos longos.
+
+**Ritmo:** 1 Short por dia. Mais capricho em cada um.
+
+**Formato (`formato_teste`), nunca o mesmo em dois Shorts seguidos:** o quiz ganhou o teste de dez/2026 e é a base,
+mas não é molde único. Rodízio sugerido: quiz-primeiro → dialogo → quiz-primeiro → situacao-real → mini-historia → …
+- `quiz-primeiro`: o teste abre o vídeo (2 opções, pausa 3 s), depois resposta, regra, vez, quiz final.
+- `mini-historia`: dois personagens, o erro gera um mal-entendido (nomes no card: "Leo: ...").
+- `dialogo`: conversa de Mia e Leo do começo ao fim (vozes mia/leo + narr curta), use com estilo "chat".
+- `situacao-real`: um lugar de verdade (café, aeroporto, trabalho, mensagem para o chefe): o que dizer ali.
+- `dica`: o formato antigo (erro → regra → certo), só de vez em quando.
+
+**Visual (`estilo`), nunca o mesmo em dois Shorts seguidos:** quente (laranja), caderno (folha pautada clara),
+lousa (quadro verde com moldura), noite (azul escuro neon), chat (balões de mensagem: o `grande` começa com
+"Nome: "). Varie também a abertura: pergunta, situação, cena, número do teste. Trocar só a palavra e a cor não conta.
+
+**Valor próprio (`valor`), obrigatório:** algo além da regra, dito no vídeo com a mesma frase do campo `valor.texto`:
+`por-que` (por que quem fala outras línguas erra isso), `situacao` (onde a frase aparece de verdade), `excecao` (o
+caso que foge à regra) ou `truque` (truque de memória). Público quase todo fora do Brasil: fale de alunos de muitas
+línguas, nunca só de brasileiros. **Nada de história pessoal inventada** (do dono ou de "um aluno meu").
+Experiência real do dono só quando ele mandar.
+
+**Descrição própria:** 3+ linhas, 220+ caracteres, escrita para AQUELE vídeo (o que acontece nele, por que se erra,
+um exemplo a mais, a linha ❌/✅). Nunca copie linha de outro Short (o validador compara com os últimos 10). O
+rodapé com o aviso de IA e o crédito do Twemoji entra sozinho. Hashtags: 3–5, variadas pelo tema, sem #shorts.
+
+**Ligação com os longos:** escolha temas em grupos de 5–10 erros parecidos (ex.: verbos com preposição, pares
+de pronúncia, frases de restaurante) para virar um vídeo longo de 8–12 min. Anote o grupo no campo `serie_longa`
+(ex.: "verbos-preposicao"). O dono liga o Short ao longo no YouTube Studio ("vídeo relacionado").
+
+**Técnica (igual antes):** arquivo dNNN-slug.json, "episodio" = 200 + NNN, NNN = maior número em fila-global/ e
+publicados-global/ + 1 (vira o selo "FIX #NNN"). Todas as cenas `tipo: "tela"`, visuais erro/certo/regra/vez/bonus/
+quiz. 'grande' ≤ 28 caracteres por linha, no máximo 3 linhas. Vozes narr/en (e mia/leo nos diálogos). Campo "tema"
+(etiqueta do topo): uma PERGUNTA quando o título entregaria a resposta. Título 30–60 caracteres, em inglês,
+palavra-chave nos 3 primeiros termos, nunca repetido. Modelos: d087–d089 (diálogo/chat, situação real/caderno,
+quiz/noite).
+
+**Como ensinar (ver `serie-ingles/analise/PEDAGOGIA-SHORTS.md`):** a pessoa tenta antes de ver a resposta; o
+"Your turn" usa uma frase NOVA; uma ideia só, regra em até 12 palavras, menos de 25 s de fala; o quiz final se
+responde com o que apareceu no vídeo. Se o "erro" não for de fato errado, diga "soa rude/estranho" ou "mais natural",
+nunca "errado". Inglês internacional válido (ex.: indiano) nunca é "errado".
+
+**Escolha do tema:** erro que MUDA o sentido (de preferência engraçado: hardly, lost the bus, fell/felt); palavras
+A1–A2 do dia a dia; título = a dúvida exata que alguém digitaria ("X or Y?"); erro de alunos de muitas línguas;
+pronúncia só em par que se ouve. **Evite:** coisa regional ou de estilo; regra que pede lista ou tabela de tempos;
+falso amigo de um só grupo de línguas; abrir com aviso, contexto ou número sem fonte; tema parecido com um dos
+últimos 10 (ex.: dois Shorts seguidos sobre "meet").
+
+**Portão anti-repetição (antes de salvar):** abra os 10 últimos de publicados-global/ e compare. Se o seu roteiro
+parecer o mesmo vídeo com outra palavra (mesma abertura, mesma ordem de telas, mesmo estilo, mesmo tipo de frase),
+refaça. Diga na resposta final, para cada roteiro, o que o torna diferente dos vizinhos.
 
 ## 4. Fila infantil (formato "kids", desenho 3D, só Drive → TikTok/Facebook)
 Copie a estrutura de serie-ingles/kids/fila/k002-partes-do-corpo.json (ou de kids/publicados/): formato "kids";
@@ -80,7 +105,7 @@ sua.
 
 ## 6. Validar
 `PYTHONIOENCODING=utf-8 python tools/narrar.py --so-conferir serie-ingles/fila-global/*.json serie-ingles/kids/fila/*.json`
-precisa dar "ok" em todos. Não gere áudio, não renderize, não rode tools/produzir.py.
+precisa dar "ok" em todos e nenhuma linha "SEQUÊNCIA:" (formato/estilo repetido em seguida ou descrição copiada). Não gere áudio, não renderize, não rode tools/produzir.py.
 
 ## 7. Pauta
 Marque `[f]` na serie-ingles/pauta.md as linhas usadas.

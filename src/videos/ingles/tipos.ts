@@ -65,6 +65,7 @@ export type Episodio = {
   serie?: string; // podcast: Easy | Real Talk
   ep?: number; // podcast: número do episódio na série
   personagens?: Personagens; // kids: criança e animal do episódio
+  estilo?: 'quente' | 'caderno' | 'lousa' | 'noite' | 'chat'; // dica: visual do Short (padrão quente); variar entre Shorts seguidos
   capa?: string; // podcast: 2-4 palavras grandes da miniatura (\n quebra linha) // ver serie-ingles/ESTRATEGIA.md (padrão: episodio)
   duracao: number;
   audio: string;

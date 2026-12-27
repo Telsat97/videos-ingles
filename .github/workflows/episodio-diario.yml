@@ -1,6 +1,6 @@
 # Robô diário da série (GitHub Actions, sem o seu PC). Ver serie-ingles/PLANO-DO-TIME.md.
 # - Acorda a cada 2 h e tools/agenda.py decide se está "na hora" (o GitHub atrasa e pula agendamentos fixos):
-#   2 micro-Shorts GLOBAIS por dia (serie-ingles/fila-global/, YouTube + Drive), 9 h entre eles, janela 11-02 UTC;
+#   1 micro-Short GLOBAL por dia (serie-ingles/fila-global/, YouTube + Drive), 20 h entre eles (decisão de 27/dez/2026);
 #   1 episódio em PORTUGUÊS por dia (serie-ingles/fila/), só para o Drive (o dono reposta no TikTok e no Facebook).
 # Quem sai da fila vai para publicados-global/ ou publicados/. Segredos: serie-ingles/SETUP.md.
 name: Episódio diário

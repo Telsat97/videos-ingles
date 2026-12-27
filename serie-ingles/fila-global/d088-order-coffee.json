@@ -1,0 +1,125 @@
+{
+  "slug": "d088-order-coffee",
+  "episodio": 288,
+  "formato": "dica",
+  "formato_teste": "situacao-real",
+  "estilo": "caderno",
+  "titulo": "Order a coffee politely",
+  "tema": "Give me a coffee?",
+  "valor": {
+    "tipo": "situacao",
+    "texto": "In a café, start with can I have. It sounds friendly."
+  },
+  "post": {
+    "titulo": "GIVE ME a coffee? Order it the polite way",
+    "descricao": "In many languages a short command is a normal way to order. In English, give me a coffee is correct, but at a café counter it can sound a bit rude.\nThe easy polite start is can I have, then add please at the end.\nSay: Can I have a coffee, please? You can also say: Could I get a small latte, please?\nYour turn in the video: order a cup of tea the same way.",
+    "hashtags": [
+      "#englishspeaking",
+      "#learnenglish",
+      "#travelenglish",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "☕ At the counter:\n\"Give me a coffee.\"",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "You are at a café. You say: give me a coffee. Is that OK?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "Polite start:\nCAN I HAVE…?",
+      "pequeno": "+ please",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It is correct, but it can sound a bit rude.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "In a café, start with can I have. It sounds friendly.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Can I have a\ncoffee, please?",
+      "pequeno": "Could I get a small latte, please?",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "Can I have a coffee, please?",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "Could I get a small latte, please?",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nOrder a cup of tea. 🍵",
+      "pequeno": "Can I have a tea, please?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Order a cup of tea.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "Can I have a tea, please?",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Which sounds\nfriendlier? 🙂",
+      "opcoes": [
+        "Give me water.",
+        "Can I have some water, please?"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which one sounds friendlier? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

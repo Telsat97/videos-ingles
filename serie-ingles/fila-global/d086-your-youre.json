@@ -2,17 +2,23 @@
   "slug": "d086-your-youre",
   "episodio": 286,
   "formato": "dica",
-  "formato_teste": "quiz-primeiro",
-  "titulo": "Your or you're?",
-  "tema": "Your or you're?",
+  "formato_teste": "situacao-real",
+  "estilo": "lousa",
+  "titulo": "Your or you're at work",
+  "tema": "Your right or you're right?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Try you are in its place. If it works, write you're."
+  },
+  "serie_longa": "palavras-parecidas",
   "post": {
-    "titulo": "YOUR or YOU'RE? The 2-word test",
-    "descricao": "You're means you are. Your means it belongs to you.\n❌ Your late again! ✅ You're late again!",
+    "titulo": "YOUR or YOU'RE? Check your text to the boss",
+    "descricao": "Your boss writes that the report is late, and you reply in the team chat. The words sound the same, so the mistake only shows in writing.\nQuick test from the video: put you are in the gap. You are right works, so write you're. Your goes before a thing: your report, your desk.\nOne more: You're welcome! Thanks for your email.\n❌ Your right, sorry! ✅ You're right, sorry!",
     "hashtags": [
-      "#learnenglish",
-      "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#businessenglish",
+      "#englishwriting",
+      "#grammartips",
+      "#englishatwork"
     ]
   },
   "vozes": {
@@ -28,67 +34,56 @@
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "quiz",
-      "grande": "___ late again!",
-      "opcoes": [
-        "You're",
-        "Your"
-      ],
+      "visual": "erro",
+      "grande": "💬 To your boss:\n\"Your right. Sorry!\"",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Quick test. Which one fits? A or B? Three seconds.",
+          "texto": "Your boss says the report is late. You text back: your right, sorry. Can you see the mistake?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "YOU'RE = you are\nYOUR = it belongs to you",
+      "pequeno": "you are right ✔ → you're",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "They sound the same. Only the spelling changes.",
           "mostra": "grande"
         },
         {
-          "pausa": 3.0,
-          "mostra": "opcoes"
+          "voz": "narr",
+          "texto": "Try you are in its place. If it works, write you're.",
+          "mostra": "pequeno"
         }
       ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "You're late\nagain!",
+      "grande": "You're right. I'll\nsend it today.",
+      "pequeno": "your report · your desk",
       "falas": [
-        {
-          "voz": "narr",
-          "texto": "It's A!"
-        },
         {
           "voz": "en",
-          "texto": "You're late again!",
+          "texto": "You're right. I'll send it today.",
           "mostra": "grande"
         }
-      ],
-      "pequeno": "you're = you are"
-    },
-    {
-      "tipo": "tela",
-      "visual": "regra",
-      "grande": "YOU'RE = you are\nYOUR = belongs to you",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "You're means you are.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "narr",
-          "texto": "Your means it belongs to you.",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "test: say “you are”"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nIs this ___ phone?",
+      "grande": "Your turn!\nThank your boss\nfor the help. 🙏",
+      "pequeno": "Thank you for your help.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Ask about a phone that belongs to your friend.",
+          "texto": "Your turn. Write a thank you to your boss for the help.",
           "mostra": "grande"
         },
         {
@@ -97,42 +92,23 @@
         },
         {
           "voz": "en",
-          "texto": "Is this your phone?",
+          "texto": "Thank you for your help.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "Is this your phone?"
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "you are → you're",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Bonus: the little mark takes the place of the letter A.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "en",
-          "texto": "You're right, and it's your turn!",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "you're = you are"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I like ___ new shoes.\nThey belong to you.",
+      "grande": "Boss: ___ meeting\nis at three. 📅",
       "opcoes": [
-        "Your",
-        "You're"
+        "You're",
+        "Your"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Use the test. Does you are fit? Comment A or B!",
           "mostra": "grande"
         },
         {

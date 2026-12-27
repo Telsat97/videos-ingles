@@ -2,17 +2,23 @@
   "slug": "d081-live-leave",
   "episodio": 281,
   "formato": "dica",
-  "formato_teste": "mini-historia",
+  "formato_teste": "dialogo",
+  "estilo": "chat",
   "titulo": "Live or leave?",
-  "tema": "I live now. Bye!",
+  "tema": "Where do you live?",
+  "valor": {
+    "tipo": "por-que",
+    "texto": "In many languages there is only one I sound. English has two."
+  },
+  "serie_longa": "pronuncia-pares",
   "post": {
-    "titulo": "LIVE or LEAVE? Don't mix the sounds",
-    "descricao": "Live has a short I. Leave has a long EE.\n❌ It's late. I live now. ✅ It's late. I leave now.",
+    "titulo": "LIVE or LEAVE? Mia thinks Leo is moving away",
+    "descricao": "Mia asks Leo where he lives now, and his answer makes her think he is leaving the city forever.\nLive has a short i sound and leave has a long ee sound. Many languages have only one i sound, so learners often say them the same way.\nAnother pair to try: I live near the station. / I leave the station at six.\n❌ I leave in Rome. (I am going away) ✅ I live in Rome. (my home is there)",
     "hashtags": [
-      "#learnenglish",
       "#englishpronunciation",
-      "#commonmistakes",
-      "#esl"
+      "#minimalpairs",
+      "#learnenglish",
+      "#englishvowels"
     ]
   },
   "vozes": {
@@ -20,24 +26,36 @@
       "voz": "en-US-AndrewMultilingualNeural",
       "rate": "-4%"
     },
-    "leo": {
-      "voz": "en-US-GuyNeural",
-      "rate": "-6%"
-    },
     "mia": {
       "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
       "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: Hi Leo! Where\ndo you live now? 🏠",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Hi Leo! Where do you live now?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
       "visual": "erro",
-      "grande": "Leo: It's late.\nI live now. Bye!",
+      "grande": "Leo: I leave in\nRome now.",
       "falas": [
         {
           "voz": "leo",
-          "texto": "It's late. I live now. Bye!",
+          "texto": "I leave in Rome now.",
           "mostra": "grande"
         }
       ]
@@ -45,11 +63,11 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "Mia: You live now?\nLive where? 🤔",
+      "grande": "Mia: You're leaving\nRome?! Why? 😢",
       "falas": [
         {
           "voz": "mia",
-          "texto": "You live now? Live where? Here?",
+          "texto": "You're leaving Rome? Oh no! Why?",
           "mostra": "grande"
         }
       ]
@@ -57,51 +75,48 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "LIVE = short I\nLEAVE = long EE",
+      "grande": "LIVE = short i\nLEAVE = long ee",
+      "pequeno": "live 🏠 · leave 👋",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Leo wanted leave. Leave has a long E E sound.",
+          "texto": "In many languages there is only one I sound. English has two.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Live has a short I. Listen: live, leave.",
+          "texto": "Short for live, long for leave. Live. Leave.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "live · leave"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "It's late.\nI leave now.",
+      "grande": "Leo: No! I live\nin Rome. I love it!",
+      "pequeno": "Mia: Oh, phew! 😅",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "Try again, Leo."
-        },
-        {
           "voz": "leo",
-          "texto": "It's late. I leave now. Bye!",
+          "texto": "No, no! I live in Rome. I love it!",
           "mostra": "grande"
         },
         {
           "voz": "mia",
-          "texto": "Bye, Leo!",
+          "texto": "Oh, phew!",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "Mia: Bye, Leo! 👋"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nClass is over.",
+      "grande": "Your turn!\nTell Mia your city.",
+      "pequeno": "I live in a small town.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Class is over. Say you are leaving.",
+          "texto": "Your turn. Tell Mia where your home is.",
           "mostra": "grande"
         },
         {
@@ -110,16 +125,15 @@
         },
         {
           "voz": "leo",
-          "texto": "I'm leaving. See you tomorrow!",
+          "texto": "I live in a small town.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I'm leaving."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Bye! I ___ at five.\nI go home.",
+      "grande": "Mia: My bus is at six.\nI ___ at five! 🚌",
       "opcoes": [
         "leave",
         "live"
@@ -127,7 +141,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "texto": "Mia has a bus to catch. Which word? Comment A or B!",
           "mostra": "grande"
         },
         {

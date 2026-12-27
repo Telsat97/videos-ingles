@@ -3,16 +3,22 @@
   "episodio": 269,
   "formato": "dica",
   "formato_teste": "mini-historia",
+  "estilo": "lousa",
+  "serie_longa": "pronuncia-pares",
   "titulo": "Three or tree?",
-  "tema": "I have tree kids?",
+  "tema": "Tree apples, please?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Three: show your tongue. Tree: hide it."
+  },
   "post": {
-    "titulo": "THREE or TREE? Don't say it wrong",
-    "descricao": "Three starts with the TH sound: tongue between your teeth. Tree starts with T.\n❌ I have tree sisters. ✅ I have three sisters.",
+    "titulo": "THREE or TREE? The apple stall mix-up",
+    "descricao": "Leo goes to a fruit stall and asks for tree apples, so the seller thinks he wants a whole apple tree.\nThe TH sound in three does not exist in many languages, so learners often say T, S or F instead. Show your tongue for three, hide it for tree.\nOne more to practise: There are three trees in my garden.\n❌ Tree apples, please. ✅ Three apples, please.",
     "hashtags": [
-      "#learnenglish",
+      "#thsound",
       "#englishpronunciation",
-      "#commonmistakes",
-      "#esl"
+      "#englishnumbers",
+      "#speakenglish"
     ]
   },
   "vozes": {
@@ -33,11 +39,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "Leo: I have\ntree sisters!",
+      "grande": "Leo: Tree apples,\nplease! 🍎",
       "falas": [
         {
           "voz": "leo",
-          "texto": "I have tree sisters!",
+          "texto": "Hi! Tree apples, please.",
           "mostra": "grande"
         }
       ]
@@ -45,11 +51,11 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "Mia: Trees?\nYour sisters are plants?! 🌳",
+      "grande": "Mia: An apple TREE?\nIt won't fit in a bag! 🌳",
       "falas": [
         {
           "voz": "mia",
-          "texto": "Tree sisters? Are your sisters plants?",
+          "texto": "An apple tree? Sorry, it won't fit in your bag!",
           "mostra": "grande"
         }
       ]
@@ -57,51 +63,48 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "THREE = tongue out\nTREE = plant",
+      "grande": "THREE = 3 👅\nTREE = 🌳",
+      "pequeno": "Show it: three · Hide it: tree",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Leo wanted three. Put your tongue between your teeth.",
+          "texto": "Leo wanted the number three.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Tree starts with a quick T.",
+          "texto": "Three: show your tongue. Tree: hide it.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "three ≠ tree"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I have\nthree sisters.",
+      "grande": "Leo: Three apples,\nplease.",
+      "pequeno": "Mia: Three! Here you go. 😄",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "Try again, Leo."
-        },
-        {
           "voz": "leo",
-          "texto": "I have three sisters.",
+          "texto": "Three apples, please.",
           "mostra": "grande"
         },
         {
           "voz": "mia",
-          "texto": "Oh! Three sisters. Nice!",
+          "texto": "Ah, three! Here you go.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "Mia: Nice! 😄"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nSay your number.",
+      "grande": "Your turn!\nYou need 3 tickets. 🎟️",
+      "pequeno": "Three tickets, please.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Say: I have three friends. Tongue out!",
+          "texto": "Your turn. You need three tickets. Ask for them.",
           "mostra": "grande"
         },
         {
@@ -110,24 +113,23 @@
         },
         {
           "voz": "leo",
-          "texto": "I have three friends.",
+          "texto": "Three tickets, please.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I have three friends."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "There is a big ___\nin the park.",
+      "grande": "We sat under a big\n___ in the park.",
       "opcoes": [
-        "three",
-        "tree"
+        "tree",
+        "three"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "texto": "Which word fits? Comment A or B! Remember Leo's apples.",
           "mostra": "grande"
         },
         {
