@@ -1,0 +1,143 @@
+{
+  "slug": "d087-fell-felt",
+  "episodio": 287,
+  "formato": "dica",
+  "formato_teste": "dialogo",
+  "estilo": "chat",
+  "titulo": "Fell or felt?",
+  "tema": "Fell or felt?",
+  "valor": {
+    "tipo": "por-que",
+    "texto": "They sound almost the same. Listen for the T."
+  },
+  "post": {
+    "titulo": "I FELL bad or I FELT bad? Mia got worried",
+    "descricao": "Felt is the past of feel: I felt bad, I felt tired. Fell is the past of fall: I fell down.\nLeo wants to say he was sick, but he says fell, and Mia thinks he had an accident.\nThe two words sound almost the same, so say the T at the end of felt clearly.\n❌ I fell bad yesterday. ✅ I felt bad yesterday.",
+    "hashtags": [
+      "#englishverbs",
+      "#learnenglish",
+      "#englishpronunciation",
+      "#englishconversation"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "mia": {
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
+    },
+    "leo": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: I fell bad\nyesterday. 🤒",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Sorry I missed class. I fell bad yesterday.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: You FELL?!\nAre you hurt? 😟",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Wait... you fell?! Oh no! Are you hurt?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "FEEL → FELT 🤒\nFALL → FELL 🤕",
+      "pequeno": "Listen for the T: felT",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Feel becomes felt. Fall becomes fell.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "They sound almost the same. Listen for the T.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Leo: No, no! I felt\nbad. I was sick.",
+      "pequeno": "Mia: Phew! Feel better! 💚",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "No, no! I felt bad. I was sick.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Phew! Okay. Feel better!",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nYou were tired last night.",
+      "pequeno": "I felt tired last night.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. You were tired last night.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "mia",
+          "texto": "I felt tired last night.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "The ice was slippery\nand I ___ down. 🧊",
+      "opcoes": [
+        "felt",
+        "fell"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word? Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ],
+  "lugar": "casa"
+}

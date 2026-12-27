@@ -130,6 +130,64 @@ def registrar(roteiro: dict) -> None:
     print(f"registrado em {REGISTRO.relative_to(RAIZ)}")
 
 
+# Shorts globais (dNNN): regras da auditoria de monetização de 27/dez/2026 (conteúdo repetitivo). Ver
+# serie-ingles/ROTEIRISTA-SEMANAL.md, seção 3.
+FORMATOS_GLOBAIS = {"quiz-primeiro", "mini-historia", "dialogo", "situacao-real", "dica"}
+ESTILOS_GLOBAIS = {"quente", "caderno", "lousa", "noite", "chat"}
+
+
+def validar_global(roteiro: dict) -> list[str]:
+    erros = []
+    if not re.match(r"d\d+-", roteiro.get("slug", "")):
+        return erros
+    if roteiro.get("formato_teste") not in FORMATOS_GLOBAIS:
+        erros.append(f"falta 'formato_teste' (um de {sorted(FORMATOS_GLOBAIS)})")
+    if roteiro.get("estilo") not in ESTILOS_GLOBAIS:
+        erros.append(f"falta 'estilo' (um de {sorted(ESTILOS_GLOBAIS)})")
+    if roteiro.get("estilo") == "chat" and not any(re.match(r"[A-Z][a-z]+:", c.get("grande", "")) for c in roteiro.get("cenas", [])):
+        erros.append("estilo 'chat' sem nenhuma fala de personagem no 'grande' (ex.: 'Mia: ...')")
+    valor = roteiro.get("valor") or {}
+    if valor.get("tipo") not in {"por-que", "situacao", "excecao", "truque"} or not valor.get("texto"):
+        erros.append("falta 'valor' {tipo: por-que|situacao|excecao|truque, texto}: o algo a mais além da regra")
+    else:
+        falado = normalizar(" ".join(f.get("texto", "") for c in roteiro["cenas"] for f in c.get("falas", [])))
+        if normalizar(valor["texto"]) not in falado:
+            erros.append("o 'valor.texto' precisa ser dito no vídeo (copie a fala exata)")
+    desc = roteiro.get("post", {}).get("descricao", "")
+    if len(desc) < 220 or desc.count("\n") < 2:
+        erros.append(f"descrição curta ({len(desc)} caracteres): escreva uma própria, com 3+ linhas e 220+ caracteres")
+    return erros
+
+
+def conferir_sequencia(arquivos: list[Path]) -> list[str]:
+    """Shorts seguidos não podem ter o mesmo formato nem o mesmo estilo; a descrição não copia linhas dos últimos 10."""
+    fila = sorted(a for a in arquivos if a.parent.name == "fila-global")
+    if not fila:
+        return []
+    pub = sorted((RAIZ / "serie-ingles" / "publicados-global").glob("d*.json"))[-10:]
+    seq = [(a, json.loads(a.read_text(encoding="utf-8"))) for a in pub + fila]
+    erros = []
+    for i in range(len(pub), len(seq)):
+        a, r = seq[i]
+        ant = seq[i - 1][1] if i else None
+        if ant is not None:
+            for campo, padrao in (("formato_teste", "dica"), ("estilo", "quente")):
+                if r.get(campo, padrao) == ant.get(campo, padrao):
+                    erros.append(f"{a.name}: mesmo {campo} ({r.get(campo, padrao)}) do Short anterior ({seq[i - 1][0].name})")
+        # A primeira frase e a primeira tela decidem se a pessoa passa o Short: não repetir a abertura dos últimos 10.
+        abre = lambda x: " ".join(re.sub(r"[^\w\s]", "", next((f["texto"] for f in x["cenas"][0]["falas"] if f.get("texto")), "")).lower().split()[:2])
+        anteriores = {abre(x): b.name for b, x in seq[max(0, i - 10):i]}
+        if abre(r) and abre(r) in anteriores:
+            erros.append(f"{a.name}: abre com as mesmas palavras ({abre(r)!r}) de {anteriores[abre(r)]}; varie a primeira frase")
+        if ant is not None and ant["cenas"][0].get("visual") == r["cenas"][0].get("visual") and ant.get("lugar") == r.get("lugar"):
+            erros.append(f"{a.name}: primeira tela igual à do Short anterior (mesmo tipo de cena e mesmo lugar); varie")
+        linhas = {l.strip() for _, x in seq[max(0, i - 10):i] for l in x["post"]["descricao"].splitlines() if len(l.strip()) > 25}
+        rep = [l for l in r["post"]["descricao"].splitlines() if l.strip() in linhas]
+        if rep:
+            erros.append(f"{a.name}: descrição repete linha de um dos últimos 10 Shorts: {rep[0][:60]}")
+    return erros
+
+
 def validar(roteiro: dict) -> list[str]:
     """Erros de estrutura que quebrariam o vídeo."""
     erros = []
@@ -275,7 +333,7 @@ async def main(proj: Path, gravar_registro: bool) -> None:
         **{k: roteiro[k] for k in ("slug", "episodio", "titulo")},
         "formato": roteiro.get("formato", "episodio"),
         "tema": roteiro.get("tema", roteiro["titulo"]),
-        **{k: roteiro[k] for k in ("nivel", "serie", "ep", "capa", "personagens") if k in roteiro},
+        **{k: roteiro[k] for k in ("nivel", "serie", "ep", "capa", "personagens", "estilo", "lugar") if k in roteiro},
         "cenario": roteiro.get("cenario", []),
         "duracao": round(t, 3),
         "audio": f"{nome}/audio/narracao.wav",
@@ -308,7 +366,7 @@ if __name__ == "__main__":
         falhou = False
         for arq in [a for a in sys.argv[1:] if not a.startswith("--")]:
             r = json.loads(Path(arq).read_text(encoding="utf-8"))
-            erros = validar(r)
+            erros = validar(r) + validar_global(r)
             try:
                 conferir_repeticao(r)
             except SystemExit as e:
@@ -317,6 +375,9 @@ if __name__ == "__main__":
             for e in erros:
                 print("  -", e)
             falhou |= bool(erros)
-        sys.exit(1 if falhou else 0)
+        seq = conferir_sequencia([Path(a).resolve() for a in sys.argv[1:] if not a.startswith("--")])
+        for e in seq:
+            print("SEQUÊNCIA:", e)
+        sys.exit(1 if falhou or seq else 0)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     asyncio.run(main(Path(args[0]).resolve(), "--registrar" in sys.argv))

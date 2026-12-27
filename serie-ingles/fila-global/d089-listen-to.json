@@ -1,0 +1,133 @@
+{
+  "slug": "d089-listen-to",
+  "episodio": 289,
+  "formato": "dica",
+  "formato_teste": "quiz-primeiro",
+  "estilo": "noite",
+  "titulo": "Listen to music",
+  "tema": "Listen or listen to?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Memory trick: your ears go to the sound. Listen to."
+  },
+  "post": {
+    "titulo": "LISTEN MUSIC or LISTEN TO music? Quick test",
+    "descricao": "Listen needs to before the thing you hear: listen to music, listen to me, listen to this song.\nMemory trick from the video: your ears go to the sound, so you listen to it.\nWhen you don't say what you hear, stop after listen: Listen! or Please listen.\n❌ I listen music every day. ✅ I listen to music every day.",
+    "hashtags": [
+      "#englishgrammar",
+      "#learnenglish",
+      "#prepositions",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "🎧 Headphones on!\nI listen ___\nmusic every day.",
+      "opcoes": [
+        "to",
+        "(no word)"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Headphones on! One word is missing. A or B?",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.5,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I listen to\nmusic every day.",
+      "pequeno": "listen + to + thing",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A!"
+        },
+        {
+          "voz": "en",
+          "texto": "I listen to music every day.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "👂 ➡️ 🎵\nLISTEN TO",
+      "pequeno": "No object? Just: Listen!",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Memory trick: your ears go to the sound. Listen to.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "If you don't say what you hear, just say: listen!",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nYour friend is talking.\nI'm listening ___ you.",
+      "pequeno": "I'm listening to you.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Your friend is talking.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "I'm listening to you.",
+          "mostra": "pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Shh! ___\nThat's my song!",
+      "opcoes": [
+        "Listen to!",
+        "Listen!"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Harder one. Comment A or B!",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ],
+  "lugar": "casa"
+}

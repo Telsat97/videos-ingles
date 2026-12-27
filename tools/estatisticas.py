@@ -56,6 +56,26 @@ def roteiros_por_titulo() -> dict[str, str]:
     return out
 
 
+def origem_dos_ultimos(tk: str) -> list[str]:
+    """De onde vieram as views dos últimos 10 Shorts publicados pelo robô (feed de Shorts, busca, canal...).
+    Um Short com ~0 views e sem SHORTS no feed quer dizer que o YouTube nem o testou (ver ROTEIRISTA-SEMANAL.md)."""
+    pub = sorted((RAIZ / "serie-ingles" / "publicados-global").glob("d*.json"))[-10:]
+    linhas = ["", "## Origem das views dos últimos Shorts", "",
+              "| Roteiro | Formato | Estilo | Views | De onde vieram |", "|---|---|---|---:|---|"]
+    achou = False
+    for f in reversed(pub):
+        r = json.loads(f.read_text(encoding="utf-8"))
+        if not r.get("youtube_id"):
+            continue
+        achou = True
+        fontes = relatorio(tk, metrics="views", dimensions="insightTrafficSourceType", filters=f"video=={r['youtube_id']}", sort="-views")
+        total = sum(x["views"] for x in fontes)
+        texto = ", ".join(f"{x['insightTrafficSourceType']} {x['views']}" for x in fontes) or "nenhuma view ainda"
+        linhas.append(f"| [{f.stem}](https://youtu.be/{r['youtube_id']}) | {r.get('formato_teste', 'dica')} | "
+                      f"{r.get('estilo', 'quente')} | {total:,} | {texto} |")
+    return linhas if achou else []
+
+
 def main() -> None:
     tk = token()
     videos = relatorio(tk, metrics=METRICAS, dimensions="video", sort="-views", maxResults=50)
@@ -84,6 +104,7 @@ def main() -> None:
             f"| [{v['titulo']}](https://youtu.be/{v['video']}) | {v['roteiro']} | {v['views']:,} | {v['averageViewPercentage']:.0f}% | "
             f"{v['averageViewDuration']} s | {v['subscribersGained']} | {v['likes']} | {v['comments']} | {v['shares']} |"
         )
+    linhas += origem_dos_ultimos(tk)
     linhas += ["", "## Por dia", "", "| Dia | Views | Inscritos |", "|---|---:|---:|"]
     linhas += [f"| {d['day']} | {d['views']:,} | {d['subscribersGained']} |" for d in dias[-14:]]
     (SAIDA / "estatisticas.md").write_text("\n".join(linhas) + "\n", encoding="utf-8")

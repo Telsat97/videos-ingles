@@ -2,17 +2,23 @@
   "slug": "d083-look-for",
   "episodio": 283,
   "formato": "dica",
-  "formato_teste": "quiz-primeiro",
-  "titulo": "Look for or look at?",
-  "tema": "I'm looking my glasses?",
+  "formato_teste": "situacao-real",
+  "estilo": "quente",
+  "titulo": "Looking for in a shop",
+  "tema": "I'm looking a jacket?",
+  "valor": {
+    "tipo": "situacao",
+    "texto": "Don't need help? Say: I'm just looking, thanks."
+  },
+  "serie_longa": "verbos-preposicao",
   "post": {
-    "titulo": "Looking for or looking at? Quick test",
-    "descricao": "Look for means try to find. Look at means turn your eyes to something.\n❌ I'm looking my glasses. ✅ I'm looking for my glasses.",
+    "titulo": "LOOKING FOR a jacket? What to say in a shop",
+    "descricao": "A shop assistant asks if you need help. In the video you learn the two answers you really need at the counter.\nMany learners drop the for, because in their language one verb means both look and search. In English, look for means try to find.\nTwo real lines: I'm looking for a black jacket, size M. / No thanks, I'm just looking.\n❌ I'm looking a jacket. ✅ I'm looking for a jacket.",
     "hashtags": [
-      "#learnenglish",
-      "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#shoppingenglish",
+      "#phrasalverbs",
+      "#englishforbeginners",
+      "#realenglish"
     ]
   },
   "vozes": {
@@ -21,74 +27,72 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "quiz",
-      "grande": "I lost my glasses.\nI'm ___ them.",
-      "opcoes": [
-        "looking for",
-        "looking at"
-      ],
+      "visual": "erro",
+      "grande": "🛍️ In a clothes shop:\n\"I'm looking a jacket.\"",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "Hi! Can I help you?"
+        },
+        {
+          "voz": "narr",
+          "texto": "You answer: I'm looking a jacket. One word is missing. Which one?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "LOOK FOR = try to find\nLOOK AT = use your eyes",
+      "pequeno": "find 🔍 · see 👀",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Quick test. Your glasses are lost. A or B? Three seconds.",
+          "texto": "Look for means you try to find it.",
           "mostra": "grande"
         },
         {
-          "pausa": 3.0,
-          "mostra": "opcoes"
+          "voz": "narr",
+          "texto": "Look at means your eyes are on it.",
+          "mostra": "pequeno"
         }
       ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I'm looking for\nmy glasses.",
+      "grande": "I'm looking for\na warm jacket.",
+      "pequeno": "No help? I'm just looking. 🙂",
       "falas": [
-        {
-          "voz": "narr",
-          "texto": "It's A!"
-        },
         {
           "voz": "en",
-          "texto": "I'm looking for my glasses.",
-          "mostra": "grande"
-        }
-      ],
-      "pequeno": "look for = try to find"
-    },
-    {
-      "tipo": "tela",
-      "visual": "regra",
-      "grande": "LOOK FOR = try to find\nLOOK AT = turn your eyes",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Look for means you try to find something.",
+          "texto": "I'm looking for a warm jacket.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Look at means you turn your eyes to it.",
+          "texto": "Don't need help? Say: I'm just looking, thanks.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "look for glasses · look at a map"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nYou need a bank.",
+      "grande": "Your turn!\nYou need shoes\nfor running. 👟",
+      "pequeno": "I'm looking for running shoes.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. You need a bank. Ask a stranger.",
+          "texto": "Your turn. You need shoes for running. Tell the assistant.",
           "mostra": "grande"
         },
         {
@@ -97,24 +101,23 @@
         },
         {
           "voz": "en",
-          "texto": "Excuse me, I'm looking for a bank.",
+          "texto": "I'm looking for running shoes.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I'm looking for a bank."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Please ___ this photo.\nIt's my family.",
+      "grande": "\"Can I help you?\"\n\"No, I'm just ___,\nthanks.\"",
       "opcoes": [
-        "look at",
-        "look for"
+        "looking",
+        "looking for"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "You don't need help. What do you say? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -123,5 +126,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "mercado"
 }

@@ -2,17 +2,23 @@
   "slug": "d078-coming-going",
   "episodio": 278,
   "formato": "dica",
-  "formato_teste": "mini-historia",
+  "formato_teste": "situacao-real",
+  "estilo": "quente",
   "titulo": "Coming or going?",
-  "tema": "Dinner is ready! I'm going!",
+  "tema": "Doorbell: I'm going?",
+  "valor": {
+    "tipo": "por-que",
+    "texto": "Some languages say I go here. English says coming."
+  },
+  "serie_longa": "frases-do-dia-a-dia",
   "post": {
-    "titulo": "COMING or GOING? Answer the call right",
-    "descricao": "Use come when you move toward the person you talk to.\n❌ Dinner is ready! I'm going! ✅ Dinner is ready! I'm coming!",
+    "titulo": "COMING or GOING? What to shout when the doorbell rings",
+    "descricao": "Ding dong, a delivery is at your door, and you shout: I'm going! The driver may think you are leaving.\nUse come when you move toward the person you are talking to. Use go for another place. Some languages use their go verb here, so this slip is very common.\nGo is still right here: Bye! I'm going to the shop.\n❌ (doorbell) I'm going! ✅ (doorbell) Coming! Just a second!",
     "hashtags": [
-      "#learnenglish",
-      "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#dailyenglish",
+      "#englishverbs",
+      "#speakenglish",
+      "#englishtips"
     ]
   },
   "vozes": {
@@ -20,12 +26,8 @@
       "voz": "en-US-AndrewMultilingualNeural",
       "rate": "-4%"
     },
-    "leo": {
-      "voz": "en-US-GuyNeural",
-      "rate": "-6%"
-    },
-    "mia": {
-      "voz": "en-US-AvaNeural",
+    "en": {
+      "voz": "en-US-AriaNeural",
       "rate": "-6%"
     }
   },
@@ -33,27 +35,11 @@
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "Mia: Dinner is ready!\nLeo: I'm going!",
+      "grande": "🔔 Ding dong! A delivery!\nYou shout: \"I'm going!\"",
       "falas": [
         {
-          "voz": "mia",
-          "texto": "Dinner is ready! Where are you?",
-          "mostra": "grande"
-        },
-        {
-          "voz": "leo",
-          "texto": "I'm going!"
-        }
-      ]
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "Mia: Going where?\nAway from me? 😮",
-      "falas": [
-        {
-          "voz": "mia",
-          "texto": "Going? Going where? Away from me?",
+          "voz": "narr",
+          "texto": "Ding dong! A delivery at your door. You shout: I'm going! Hmm.",
           "mostra": "grande"
         }
       ]
@@ -61,51 +47,60 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "COME = toward you\nGO = away from you",
+      "grande": "COME = to the listener\nGO = to another place",
+      "pequeno": "toward the person = come",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Leo moves toward Mia. That is come.",
+          "texto": "You move to the driver at the door, so use come.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Go means moving away from the other person.",
+          "texto": "Some languages say I go here. English says coming.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "toward you = come"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "Dinner is ready!\nI'm coming!",
+      "grande": "Coming!\nJust a second! 📦",
+      "falas": [
+        {
+          "voz": "en",
+          "texto": "Coming! Just a second!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Bye! I'm going\nto the shop. 🛒",
+      "pequeno": "another place = go",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Try again, Leo."
-        },
-        {
-          "voz": "leo",
-          "texto": "I'm coming!",
+          "texto": "Leaving for another place? Then go.",
           "mostra": "grande"
         },
         {
-          "voz": "mia",
-          "texto": "Hurry up!",
+          "voz": "en",
+          "texto": "Bye! I'm going to the shop.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "Mia: Hurry up! 🍝"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nVisit your friend.",
+      "grande": "Your turn!\nYou're late. Your\nfriend calls you. 📞",
+      "pequeno": "Sorry! I'm coming. I'm on my way.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Say you will visit your friend's house at six.",
+          "texto": "Your turn. You're late, and your friend calls from the party.",
           "mostra": "grande"
         },
         {
@@ -113,25 +108,24 @@
           "mostra": "suavez"
         },
         {
-          "voz": "leo",
-          "texto": "I'll come to your house at six.",
+          "voz": "en",
+          "texto": "Sorry! I'm coming. I'm on my way.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I'll come to your house."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Mom calls: Dinner!\nI'm ___!",
+      "grande": "At your door, Sam asks:\nCan I ___ in? 🚪",
       "opcoes": [
-        "coming",
-        "going"
+        "go",
+        "come"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "texto": "Which word does Sam need? Comment A or B!",
           "mostra": "grande"
         },
         {
@@ -140,5 +134,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "casa"
 }

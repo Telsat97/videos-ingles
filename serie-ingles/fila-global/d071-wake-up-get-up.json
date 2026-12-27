@@ -3,16 +3,22 @@
   "episodio": 271,
   "formato": "dica",
   "formato_teste": "quiz-primeiro",
+  "estilo": "noite",
+  "serie_longa": "phrasal-verbs-rotina",
   "titulo": "Wake up or get up?",
   "tema": "Wake up or get up?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Memory trick: eyes first, feet second."
+  },
   "post": {
-    "titulo": "Wake up or get up? What is the difference?",
-    "descricao": "Wake up means stop sleeping. Get up means leave your bed.\nI wake up at 7, but I get up at 7:30.",
+    "titulo": "WAKE UP or GET UP? The eyes and feet test",
+    "descricao": "The video opens with a test: the alarm rings at six, your eyes open, but you stay in bed. Which verb fits?\nLearners mix these two because both happen in the morning and both end in up. Wake up is about your eyes, get up is about your feet.\nAnother example: I woke up at 6, but I got up at 6:30.\n❌ I got up at six, but I stayed in bed. ✅ I woke up at six, but I stayed in bed.",
     "hashtags": [
-      "#learnenglish",
+      "#phrasalverbs",
+      "#morningroutine",
       "#englishvocabulary",
-      "#commonmistakes",
-      "#esl"
+      "#dailyenglish"
     ]
   },
   "vozes": {
@@ -21,15 +27,15 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I opened my eyes.\nI ___ at six.",
+      "grande": "⏰ 6:00. Eyes open,\nstill in bed. I ___.",
       "opcoes": [
         "woke up",
         "got up"
@@ -37,7 +43,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Quick test. Your eyes open, but you stay in bed. A or B? Three seconds.",
+          "texto": "Six a.m. The alarm rings. Your eyes open, but you stay in bed. A or B?",
           "mostra": "grande"
         },
         {
@@ -49,46 +55,47 @@
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I woke up\nat six.",
+      "grande": "I woke up\nat six. 👀",
+      "pequeno": "😴 ➡️ 👀",
       "falas": [
         {
           "voz": "narr",
-          "texto": "It's A!"
+          "texto": "A! Your eyes opened."
         },
         {
           "voz": "en",
           "texto": "I woke up at six.",
           "mostra": "grande"
         }
-      ],
-      "pequeno": "eyes open = wake up"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "WAKE UP = eyes open\nGET UP = leave bed",
+      "grande": "👀 WAKE UP\n🦶 GET UP",
+      "pequeno": "Eyes first, feet second.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Wake up means you stop sleeping.",
+          "texto": "Wake up: you stop sleeping. Get up: you leave your bed.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Get up means you leave your bed.",
+          "texto": "Memory trick: eyes first, feet second.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "wake up, then get up"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nWhen do you get up?",
+      "grande": "Your turn!\nSunday: bed until ten 😴",
+      "pequeno": "On Sunday, I get up at ten.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Say when you leave your bed.",
+          "texto": "Your turn. On Sunday you leave your bed at ten. Say it.",
           "mostra": "grande"
         },
         {
@@ -97,16 +104,15 @@
         },
         {
           "voz": "en",
-          "texto": "I get up at seven, after my alarm.",
+          "texto": "On Sunday, I get up at ten.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I get up at seven."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I left my bed.\nI ___ at six.",
+      "grande": "6:30. Feet on the floor. 🦶\nI ___ at 6:30.",
       "opcoes": [
         "woke up",
         "got up"
@@ -114,7 +120,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Eyes or feet? Your answer in the comments: A or B?",
           "mostra": "grande"
         },
         {
@@ -123,5 +129,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "casa"
 }

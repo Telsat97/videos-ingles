@@ -38,9 +38,34 @@ EFEITOS = {
 }
 
 
+# Trilha de fundo própria de cada estilo dos Shorts (sintetizada aqui, sem direitos autorais): andamento, escala e
+# timbre diferentes para os vídeos não soarem todos iguais. Loop de 16 s.
+def _trilha(bpm: float, notas: list[float], timbre: str, decai: float) -> list[str]:
+    passo = round(60 / bpm, 4)
+    n = len(notas)
+    freq = "+".join(f"{f}*eq(mod(floor(t/{passo}),{n}),{i})" for i, f in enumerate(notas))
+    env = f"exp(-{decai}*mod(t,{passo}))"
+    onda = {"seno": f"sin(2*PI*({freq})*t)",
+            "suave": f"(sin(2*PI*({freq})*t)+0.3*sin(4*PI*({freq})*t))",
+            "sino": f"(sin(2*PI*({freq})*t)+0.5*sin(6*PI*({freq})*t))"}[timbre]
+    baixo = f"0.35*sin(2*PI*({notas[0] / 2})*t)"
+    expr = f"0.3*{onda}*{env}+{baixo}".replace(",", "\\,")  # vírgula separa filtros no lavfi
+    return ["-f", "lavfi", "-i", f"aevalsrc={expr}:s=44100:d=16",
+            "-af", "afade=t=in:d=0.5,lowpass=f=3500,volume=0.8"]
+
+
+TRILHAS = {
+    "musica-quente": _trilha(116, [261.6, 329.6, 392.0, 523.3], "suave", 5),
+    "musica-caderno": _trilha(92, [293.7, 370.0, 440.0, 370.0], "sino", 3),
+    "musica-lousa": _trilha(80, [220.0, 261.6, 329.6, 261.6, 293.7, 349.2], "seno", 2.5),
+    "musica-noite": _trilha(70, [196.0, 233.1, 293.7, 349.2], "seno", 1.2),
+    "musica-chat": _trilha(124, [349.2, 440.0, 523.3, 587.3, 523.3, 440.0], "sino", 6),
+}
+
+
 def gerar_sfx() -> None:
     SFX.mkdir(parents=True, exist_ok=True)
-    for nome, args in EFEITOS.items():
+    for nome, args in {**EFEITOS, **TRILHAS}.items():
         destino = SFX / f"{nome}.wav"
         if not destino.exists():
             subprocess.run(["ffmpeg", "-v", "error", "-y", *args, str(destino)], check=True)

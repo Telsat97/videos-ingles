@@ -3,16 +3,22 @@
   "episodio": 284,
   "formato": "dica",
   "formato_teste": "mini-historia",
+  "estilo": "noite",
   "titulo": "Sing or sink?",
-  "tema": "I sink in the shower.",
+  "tema": "Leo can't sink?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Sing ends softly in your nose. Sink ends with a hard K."
+  },
+  "serie_longa": "pronuncia-pares",
   "post": {
-    "titulo": "SING or SINK? One small K changes it",
-    "descricao": "Sing ends with an NG sound and no K. Sink ends with K.\n❌ I sink in the shower. ✅ I sing in the shower.",
+    "titulo": "SING or SINK? Leo says no to karaoke night",
+    "descricao": "Mia invites Leo to karaoke tonight. He wants to say he can't sing, but a K sound at the end turns it into something about water.\nSome learners add a little K or G after the NG sound, because words in their language never end with it. Keep the end soft: sing.\nPractice pair: The birds sing at night. / Don't put stones in the boat, it will sink.\n❌ I can't sink. 🎤 ✅ I can't sing. 🎤",
     "hashtags": [
-      "#learnenglish",
+      "#karaokeenglish",
       "#englishpronunciation",
-      "#commonmistakes",
-      "#esl"
+      "#soundsofenglish",
+      "#speakenglish"
     ]
   },
   "vozes": {
@@ -20,24 +26,37 @@
       "voz": "en-US-AndrewMultilingualNeural",
       "rate": "-4%"
     },
-    "leo": {
-      "voz": "en-US-GuyNeural",
-      "rate": "-6%"
-    },
     "mia": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-6%"
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
+    },
+    "leo": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: Karaoke tonight!\nCome with us! 🎤",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Leo! Karaoke tonight. Come with us!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
       "visual": "erro",
-      "grande": "Leo: I love music.\nI sink in the shower.",
+      "grande": "Leo: Sorry, Mia.\nI can't sink.",
       "falas": [
         {
           "voz": "leo",
-          "texto": "I love music. I sink in the shower.",
+          "texto": "Sorry, Mia. I can't sink.",
           "mostra": "grande"
         }
       ]
@@ -45,11 +64,11 @@
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "Mia: You sink?!\nCall the lifeguard! 😮",
+      "grande": "Mia: Good! It's a bar,\nnot a pool! 😂",
       "falas": [
         {
           "voz": "mia",
-          "texto": "You sink in the shower? Call the lifeguard!",
+          "texto": "You can't sink? Good! It's a bar, not a pool!",
           "mostra": "grande"
         }
       ]
@@ -57,51 +76,48 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "SING = no K sound\nSINK = ends with K",
+      "grande": "SING 🎤 = ng\nSINK 🌊 = ng + k",
+      "pequeno": "sing · sink",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Leo wanted sing. Sing ends with N G, and no K.",
+          "texto": "Sink means go down in water.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Sink ends with a K. Listen: sing, sink.",
+          "texto": "Sing ends softly in your nose. Sink ends with a hard K.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "sing · sink"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I love music.\nI sing in the shower.",
+      "grande": "Leo: I mean, I can't\nsing. My voice is bad!",
+      "pequeno": "Mia: Everybody sings! 🎶",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "Try again, Leo."
-        },
-        {
           "voz": "leo",
-          "texto": "I love music. I sing in the shower.",
+          "texto": "I mean, I can't sing. My voice is bad!",
           "mostra": "grande"
         },
         {
           "voz": "mia",
-          "texto": "Nice voice!",
+          "texto": "Everybody sings at karaoke!",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "Mia: Nice voice! 🎤"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nYou love songs.",
+      "grande": "Your turn!\nYour sister loves music.\nWhat does she do?",
+      "pequeno": "She sings all day.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Say that you like to sing in the car.",
+          "texto": "Your turn. Your sister loves music. What does she do all day?",
           "mostra": "grande"
         },
         {
@@ -109,17 +125,16 @@
           "mostra": "suavez"
         },
         {
-          "voz": "leo",
-          "texto": "I like to sing in the car.",
+          "voz": "mia",
+          "texto": "She sings all day.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I like to sing."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Birds ___ in the morning.\nIt is a happy song.",
+      "grande": "The boat has a hole.\nIt will ___! 🚤",
       "opcoes": [
         "sing",
         "sink"
@@ -127,7 +142,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "texto": "Which word? Comment A or B! Mia's joke is the clue.",
           "mostra": "grande"
         },
         {

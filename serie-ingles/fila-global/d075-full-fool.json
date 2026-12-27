@@ -3,16 +3,22 @@
   "episodio": 275,
   "formato": "dica",
   "formato_teste": "mini-historia",
+  "estilo": "noite",
   "titulo": "Full or fool?",
-  "tema": "No more, thanks. I'm fool.",
+  "tema": "No more cake. I'm fool?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Trick: full rhymes with pull. Fool rhymes with pool."
+  },
+  "serie_longa": "pronuncia-pares",
   "post": {
-    "titulo": "FULL or FOOL? Say it right at dinner",
-    "descricao": "Full has a short sound. Fool has a long OO sound.\n❌ No more, thanks. I'm fool. ✅ No more, thanks. I'm full.",
+    "titulo": "FULL or FOOL? Don't call yourself a fool at dinner",
+    "descricao": "Mia offers Leo more cake. He wants to say he ate enough, but he says I'm fool, and Mia hears that he is a silly person.\nFull has a short sound, like pull. Fool has a long OO, like pool, and many learners use one U sound for both.\nOne more pair to practise: The train is full. Don't be a fool.\n❌ No more cake, thanks. I'm fool. ✅ No more cake, thanks. I'm full.",
     "hashtags": [
-      "#learnenglish",
       "#englishpronunciation",
-      "#commonmistakes",
-      "#esl"
+      "#vowelsounds",
+      "#minimalpairs",
+      "#speakenglish"
     ]
   },
   "vozes": {
@@ -20,36 +26,41 @@
       "voz": "en-US-AndrewMultilingualNeural",
       "rate": "-4%"
     },
-    "leo": {
-      "voz": "en-US-GuyNeural",
-      "rate": "-6%"
-    },
     "mia": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-6%"
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
+    },
+    "leo": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "Leo: No more, thanks.\nI'm fool.",
+      "grande": "Mia: More cake, Leo? 🍰\nLeo: No, thanks.\nI'm fool.",
       "falas": [
         {
-          "voz": "leo",
-          "texto": "No more, thanks. I'm fool.",
+          "voz": "mia",
+          "texto": "More cake, Leo?",
           "mostra": "grande"
+        },
+        {
+          "voz": "leo",
+          "texto": "No, thanks. I'm fool."
         }
       ]
     },
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "Mia: You are a fool?\nNo, Leo! 😄",
+      "grande": "Mia: A FOOL?!\nWho said that? 😳",
       "falas": [
         {
           "voz": "mia",
-          "texto": "You are a fool? No, Leo!",
+          "texto": "A fool? Who said you are a fool?",
           "mostra": "grande"
         }
       ]
@@ -57,51 +68,48 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "FULL = short sound\nFOOL = long OO",
+      "grande": "FULL 🍽️ short sound\nFOOL 🤡 long OO",
+      "pequeno": "full ~ pull · fool ~ pool",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Leo wanted full. Full has a short sound.",
+          "texto": "Leo meant full, with a short sound. Fool is long.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Fool has a long O O sound. Listen: full, fool.",
+          "texto": "Trick: full rhymes with pull. Fool rhymes with pool.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "full · fool"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "No more, thanks.\nI'm full.",
+      "grande": "Leo: Oh! I'm full,\nthank you! 😅",
+      "pequeno": "Mia: Phew! OK! 😄",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "Try again, Leo."
-        },
-        {
           "voz": "leo",
-          "texto": "No more, thanks. I'm full.",
+          "texto": "Oh! I'm full, thank you!",
           "mostra": "grande"
         },
         {
           "voz": "mia",
-          "texto": "Great, Leo!",
+          "texto": "Phew! OK!",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "Mia: Great! 😊"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nNo empty seats.",
+      "grande": "Your turn!\nYour bag has no space. 🎒",
+      "pequeno": "My bag is full.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. The bus has no empty seat. Say it.",
+          "texto": "Your turn. Your bag has no more space. Say it.",
           "mostra": "grande"
         },
         {
@@ -110,16 +118,15 @@
         },
         {
           "voz": "leo",
-          "texto": "The bus is full.",
+          "texto": "My bag is full.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "The bus is full."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "My glass is ___.\nNo more water.",
+      "grande": "Don't be a ___!\nIt's just a joke. 😜",
       "opcoes": [
         "full",
         "fool"
@@ -127,7 +134,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "texto": "Which word? Comment A or B! The clown is your clue.",
           "mostra": "grande"
         },
         {
@@ -136,5 +143,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "casa"
 }

@@ -22,7 +22,7 @@ GRAPH = "https://graph.facebook.com/v21.0"
 
 # Rodapé por idioma: transparência sobre a voz sintética (política do YouTube) e crédito da licença Twemoji.
 RODAPE = {
-    "en": "New English tip every day. 🔔\nMade with AI-assisted tools and a synthetic (AI) voice.\n"
+    "en": "Made with AI-assisted tools and a synthetic (AI) voice.\n"
           "Illustrations: Twemoji (CC-BY 4.0)",
     "pt": "Uma dica nova de inglês todo dia! 🔔\nFeito com ferramentas de IA e voz sintética.\n"
           "Ilustrações: Twemoji (CC-BY 4.0)",

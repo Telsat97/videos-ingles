@@ -3,16 +3,22 @@
   "episodio": 277,
   "formato": "dica",
   "formato_teste": "quiz-primeiro",
-  "titulo": "Ask for",
-  "tema": "Ask for a coffee?",
+  "estilo": "lousa",
+  "titulo": "Ask for help",
+  "tema": "Asked help or asked for help?",
+  "valor": {
+    "tipo": "situacao",
+    "texto": "At work, you can ask your boss for a day off."
+  },
+  "serie_longa": "verbos-preposicao",
   "post": {
-    "titulo": "ASK FOR a coffee or ASK a coffee?",
-    "descricao": "Ask for + a thing you want. Ask + a person you want an answer from.\n❌ I asked a coffee. ✅ I asked for a coffee.",
+    "titulo": "ASKED HELP or ASKED FOR help? Test yourself",
+    "descricao": "The video opens with a heavy box and a test: did you ask help or ask for help?\nUse ask for when you want a thing, and ask alone when you want an answer from a person. Put both together: I asked my friend for help.\nA real one from the video: Can I ask for a day off?\n❌ I asked help with the box. ✅ I asked for help with the box.",
     "hashtags": [
-      "#learnenglish",
       "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#phrasalverbs",
+      "#prepositions",
+      "#workenglish"
     ]
   },
   "vozes": {
@@ -21,23 +27,23 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "At the café, I ___\na coffee.",
+      "grande": "The box is heavy. 📦\nI ___ help.",
       "opcoes": [
-        "asked for",
-        "asked"
+        "asked",
+        "asked for"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Quick test. You want a coffee. A or B? Three seconds.",
+          "texto": "Test first! The box is too heavy. You need a hand. A or B?",
           "mostra": "grande"
         },
         {
@@ -49,46 +55,65 @@
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I asked for\na coffee.",
+      "grande": "I asked for\nhelp. 🙋",
+      "pequeno": "ask for + what you want",
       "falas": [
         {
           "voz": "narr",
-          "texto": "It's A!"
+          "texto": "It's B!"
         },
         {
           "voz": "en",
-          "texto": "I asked for a coffee.",
+          "texto": "I asked for help.",
           "mostra": "grande"
         }
-      ],
-      "pequeno": "ask for = request a thing"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "ASK FOR + thing\nASK + person",
+      "grande": "ASK FOR = I want it\nASK = I want an answer",
+      "pequeno": "ask Tom → ask Tom for help",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Ask for, plus a thing: you want it.",
+          "texto": "Ask for: you want a thing. Ask: you want an answer.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Ask, plus a person: you want an answer.",
+          "texto": "Both together? Ask Tom for help.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "ask for water · ask Tom"
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "💼 At work",
+      "pequeno": "Can I ask for a day off?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "At work, you can ask your boss for a day off.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "Can I ask for a day off?",
+          "mostra": "pequeno"
+        }
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nYou need a menu.",
+      "grande": "Your turn!\nYou wanted more time. ⏰",
+      "pequeno": "I asked for more time.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. You need a menu. Ask for it.",
+          "texto": "Your turn. Yesterday you wanted more time. Say it.",
           "mostra": "grande"
         },
         {
@@ -97,16 +122,15 @@
         },
         {
           "voz": "en",
-          "texto": "Could I ask for a menu, please?",
+          "texto": "I asked for more time.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "Could I ask for a menu?"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I ___ my teacher.\nI wanted an answer.",
+      "grande": "I ___ the teacher\na question. ❓",
       "opcoes": [
         "asked",
         "asked for"
@@ -114,7 +138,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Last test. Comment A or B! Check the rule on the board.",
           "mostra": "grande"
         },
         {
@@ -123,5 +147,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "trabalho"
 }

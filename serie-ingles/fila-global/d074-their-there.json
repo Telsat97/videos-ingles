@@ -3,16 +3,22 @@
   "episodio": 274,
   "formato": "dica",
   "formato_teste": "quiz-primeiro",
+  "estilo": "caderno",
+  "serie_longa": "escrita-homofonos",
   "titulo": "Their or there?",
   "tema": "Their or there?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "Trick: there has here inside it. Both are places."
+  },
   "post": {
-    "titulo": "THEIR or THERE? Pick the right one",
-    "descricao": "Their means it belongs to them. There means a place.\n❌ There car is red. ✅ Their car is red.",
+    "titulo": "THEIR or THERE? The puppy spelling test",
+    "descricao": "This one starts with a test: the kids love ___ new puppy. Their or there? They sound exactly the same.\nLearners of every language mix them up because the ear cannot help, only the meaning can. Trick from the video: there has here inside it, and both are places.\nOne more: Their house is over there.\n❌ My friends sold there old car. ✅ My friends sold their old car.",
     "hashtags": [
-      "#learnenglish",
-      "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#homophones",
+      "#englishspelling",
+      "#englishwriting",
+      "#grammartips"
     ]
   },
   "vozes": {
@@ -21,23 +27,23 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-AriaNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "___ car is red.\nThey own the car.",
+      "grande": "The kids love\n___ new puppy. 🐶",
       "opcoes": [
-        "Their",
-        "There"
+        "their",
+        "there"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Quick test. They own the car. Which word starts the sentence? A or B? Three seconds.",
+          "texto": "Same sound, two spellings. Which one goes here? A or B?",
           "mostra": "grande"
         },
         {
@@ -49,24 +55,25 @@
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "Their car\nis red.",
+      "grande": "The kids love\ntheir new puppy.",
+      "pequeno": "their = it's theirs",
       "falas": [
         {
           "voz": "narr",
-          "texto": "It's A!"
+          "texto": "A! The puppy belongs to them."
         },
         {
           "voz": "en",
-          "texto": "Their car is red.",
+          "texto": "The kids love their new puppy.",
           "mostra": "grande"
         }
-      ],
-      "pequeno": "their = belongs to them"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "THEIR = belongs to them\nTHERE = a place",
+      "grande": "tHERE = a place 📍\nTHEIR = belongs to them",
+      "pequeno": "t + HERE = there",
       "falas": [
         {
           "voz": "narr",
@@ -75,20 +82,20 @@
         },
         {
           "voz": "narr",
-          "texto": "There means in that place.",
+          "texto": "Trick: there has here inside it. Both are places.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "same sound, different job"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nThey love ___ dog.",
+      "grande": "Your turn!\nWhere's my phone? 📱",
+      "pequeno": "It's over there!",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Say the sentence with the right word.",
+          "texto": "Your turn. Your phone is on that table. Point and say where.",
           "mostra": "grande"
         },
         {
@@ -97,42 +104,23 @@
         },
         {
           "voz": "en",
-          "texto": "They love their dog.",
+          "texto": "It's over there, on the table.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "They love their dog."
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "I live here.\nShe lives there.",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Bonus: there is also the place word. Here is close, there is far.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "en",
-          "texto": "I live here. She lives there.",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "here · there"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Let's go ___.\nIt is a place.",
+      "grande": "My friends sold\n___ old car. 🚗",
       "opcoes": [
-        "Their",
-        "There"
+        "there",
+        "their"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Is it a place? Comment A or B!",
           "mostra": "grande"
         },
         {

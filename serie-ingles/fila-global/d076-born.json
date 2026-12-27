@@ -2,16 +2,23 @@
   "slug": "d076-born",
   "episodio": 276,
   "formato": "dica",
+  "formato_teste": "dialogo",
+  "estilo": "chat",
   "titulo": "I was born",
-  "tema": "I born in 1995?",
+  "tema": "I born in March?",
+  "valor": {
+    "tipo": "por-que",
+    "texto": "Many languages use one word for this. English needs two: was born."
+  },
+  "serie_longa": "gramatica-basica",
   "post": {
-    "titulo": "I born in 1995? Say “I was born”",
-    "descricao": "Born needs was or were. Say: I was born.\n❌ I born in 1995. ✅ I was born in 1995.",
+    "titulo": "I BORN or I WAS BORN? Leo gets his birthday wrong",
+    "descricao": "Mia asks Leo about his birthday and he answers: I born in March. She fixes it with one small word.\nMany languages say this with a single verb, so learners drop was. In English, born always comes with be: I was born, we were born.\nAnother example: My grandmother was born in a small village.\n❌ I born in March. ✅ I was born in March.",
     "hashtags": [
-      "#learnenglish",
       "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#englishconversation",
+      "#speakenglish",
+      "#beginnerenglish"
     ]
   },
   "vozes": {
@@ -19,20 +26,41 @@
       "voz": "en-US-AndrewMultilingualNeural",
       "rate": "-4%"
     },
-    "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+    "mia": {
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
+    },
+    "leo": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "I born\nin 1995.",
+      "grande": "Mia: When's your birthday?\nLeo: I born in March.",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "I born in 1995. Is this right? Think first.",
+          "voz": "mia",
+          "texto": "Leo, when is your birthday?",
+          "mostra": "grande"
+        },
+        {
+          "voz": "leo",
+          "texto": "I born in March."
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: You born? 🤔\nYou mean you WERE born?",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "You born? You mean you were born, Leo.",
           "mostra": "grande"
         }
       ]
@@ -40,7 +68,8 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "BORN needs\nWAS or WERE",
+      "grande": "BORN needs\nWAS / WERE 👶",
+      "pequeno": "I was born · we were born",
       "falas": [
         {
           "voz": "narr",
@@ -49,37 +78,38 @@
         },
         {
           "voz": "narr",
-          "texto": "I was born. We were born.",
+          "texto": "Many languages use one word for this. English needs two: was born.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I was born · We were born"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I was born\nin 1995.",
+      "grande": "Leo: Right! I was\nborn in March. 🎉",
+      "pequeno": "Mia: We were both born in March! 🎂",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "Say it like this:"
+          "voz": "leo",
+          "texto": "Right! I was born in March.",
+          "mostra": "grande"
         },
         {
-          "voz": "en",
-          "texto": "I was born in 1995.",
-          "mostra": "grande"
+          "voz": "mia",
+          "texto": "Me too! We were both born in March!",
+          "mostra": "pequeno"
         }
-      ],
-      "pequeno": "was born + year"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nWhere were you born?",
+      "grande": "Your turn!\nTell Leo your city. 🏙️",
+      "pequeno": "I was born in Cairo.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Say where you were born.",
+          "texto": "Your turn. Tell Leo the city where you started life.",
           "mostra": "grande"
         },
         {
@@ -87,35 +117,16 @@
           "mostra": "suavez"
         },
         {
-          "voz": "en",
-          "texto": "I was born in a small town.",
+          "voz": "mia",
+          "texto": "I was born in Cairo.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I was born in a small town."
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "The birth was\nin the past.",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Bonus: the birth was long ago, so use was.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "en",
-          "texto": "My sister was born in June.",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "was born = past"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "We ___ born in May.\nWe are twins.",
+      "grande": "Leo: My twins ___\nborn on Monday! 👶👶",
       "opcoes": [
         "was",
         "were"
@@ -123,7 +134,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Help Leo. Comment A or B! Mia used it with we.",
           "mostra": "grande"
         },
         {
@@ -132,5 +143,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "rua"
 }

@@ -2,16 +2,23 @@
   "slug": "d070-wait-for",
   "episodio": 270,
   "formato": "dica",
-  "titulo": "Wait for",
+  "formato_teste": "situacao-real",
+  "estilo": "caderno",
+  "serie_longa": "verbos-preposicao",
+  "titulo": "Wait for you",
   "tema": "I'm waiting you?",
+  "valor": {
+    "tipo": "por-que",
+    "texto": "In many languages, wait needs no small word. English needs for."
+  },
   "post": {
-    "titulo": "I'm waiting you? Say wait for you",
-    "descricao": "We say wait for someone, not wait someone.\n❌ I'm waiting you. ✅ I'm waiting for you.",
+    "titulo": "WAIT YOU or WAIT FOR you? Text it right",
+    "descricao": "You are outside a cinema, your friend is late, and you send a quick text. One small word is missing from it.\nIn French, Italian, Russian, Portuguese and many other languages the verb wait goes straight to the person, but English needs for in the middle.\nMore: We're waiting for the taxi. When nothing comes after it, just say: Please wait.\n❌ I'm waiting you outside. ✅ I'm waiting for you outside.",
     "hashtags": [
-      "#learnenglish",
+      "#prepositions",
+      "#textinenglish",
       "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#everydayenglish"
     ]
   },
   "vozes": {
@@ -20,19 +27,19 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-AriaNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "I'm waiting you\nat the door.",
+      "grande": "📱 Outside the cinema:\n\"I'm waiting you.\"",
       "falas": [
         {
           "voz": "narr",
-          "texto": "I'm waiting you at the door. Does this sound right? Think first.",
+          "texto": "Your friend is late for the film. You text: I'm waiting you. What's missing?",
           "mostra": "grande"
         }
       ]
@@ -40,46 +47,48 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "WAIT + FOR\n+ person",
+      "grande": "WAIT FOR\n+ person / thing",
+      "pequeno": "wait for you · wait for the bus",
       "falas": [
         {
           "voz": "narr",
-          "texto": "After wait, we need a small word: for.",
+          "texto": "Wait needs for before the person.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Wait for him. Wait for the bus.",
+          "texto": "In many languages, wait needs no small word. English needs for.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "wait for + person"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "I'm waiting\nfor you.",
+      "grande": "I'm waiting for\nyou outside! 🎬",
+      "pequeno": "Hurry! It starts at 8. ⏰",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "Say it like this:"
+          "voz": "en",
+          "texto": "I'm waiting for you outside!",
+          "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "I'm waiting for you.",
-          "mostra": "grande"
+          "texto": "Hurry, it starts at eight.",
+          "mostra": "pequeno"
         }
-      ],
-      "pequeno": "wait + for"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nWait for the bus.",
+      "grande": "Your turn!\nYour taxi is late. 🚕",
+      "pequeno": "I'm waiting for my taxi.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. You are at the bus stop. Say you wait.",
+          "texto": "Your turn. Your taxi is late. Tell your friend.",
           "mostra": "grande"
         },
         {
@@ -88,42 +97,41 @@
         },
         {
           "voz": "en",
-          "texto": "I'm waiting for the bus.",
+          "texto": "I'm waiting for my taxi.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "I'm waiting for the bus."
+      ]
     },
     {
       "tipo": "tela",
       "visual": "bonus",
-      "grande": "Please wait.\nOne minute!",
+      "grande": "Nothing after it?\nJust: Please wait.",
+      "pequeno": "Please wait here. ✋",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Bonus: with no person or thing, you can say just wait.",
+          "texto": "Nothing after it? Then just say wait.",
           "mostra": "grande"
         },
         {
           "voz": "en",
-          "texto": "Please wait one minute.",
+          "texto": "Please wait here.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "wait = no for"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "We wait ___\nour teacher.",
+      "grande": "The doctor is busy.\nPlease wait ___ her.",
       "opcoes": [
-        "for",
-        "to"
+        "(nothing)",
+        "for"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "texto": "Which one is right? Write A or B below. The text has the clue.",
           "mostra": "grande"
         },
         {
@@ -132,5 +140,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "rua"
 }

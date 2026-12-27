@@ -2,16 +2,23 @@
   "slug": "d085-breath-breathe",
   "episodio": 285,
   "formato": "dica",
-  "titulo": "Breath or breathe",
-  "tema": "Take a deep breathe?",
+  "formato_teste": "quiz-primeiro",
+  "estilo": "caderno",
+  "titulo": "Breath or breathe?",
+  "tema": "Deep breath or deep breathe?",
+  "valor": {
+    "tipo": "truque",
+    "texto": "The E at the end makes the sound long. Breath. Breathe."
+  },
+  "serie_longa": "palavras-parecidas",
   "post": {
-    "titulo": "Breath or breathe? One E changes it",
-    "descricao": "Breath is a noun, with no E. Breathe is a verb, with E.\n❌ Take a deep breathe. ✅ Take a deep breath.",
+    "titulo": "BREATH or BREATHE? The silent E test",
+    "descricao": "This one opens with a spelling test: take a deep breath, or a deep breathe? You have three seconds.\nThe words look almost the same, but they sound different. Breath is the air, a noun, with a short e. Breathe is the action, a verb, with a long ee.\nMore examples: I'm out of breath. / Fish can breathe under water.\n❌ Take a deep breathe. ✅ Take a deep breath.",
     "hashtags": [
-      "#learnenglish",
-      "#englishvocabulary",
-      "#commonmistakes",
-      "#esl"
+      "#englishspelling",
+      "#confusingwords",
+      "#nounsandverbs",
+      "#learnenglish"
     ]
   },
   "vozes": {
@@ -20,19 +27,44 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "erro",
-      "grande": "Take a deep\nbreathe.",
+      "visual": "quiz",
+      "grande": "✏️ Spelling test\nTake a deep ___. 🌬️",
+      "opcoes": [
+        "breath",
+        "breathe"
+      ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Take a deep breathe. Is this spelling right? Think first.",
+          "texto": "Spelling test. One letter is the problem. A or B?",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Take a deep\nbreath.",
+      "pequeno": "breath = the air",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A! Here it's the air you take in."
+        },
+        {
+          "voz": "en",
+          "texto": "Take a deep breath.",
           "mostra": "grande"
         }
       ]
@@ -40,46 +72,30 @@
     {
       "tipo": "tela",
       "visual": "regra",
-      "grande": "BREATH = noun, no E\nBREATHE = verb, with E",
+      "grande": "BREATH = the air\nBREATHE = the action",
+      "pequeno": "breth · breeethe",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Breath, with no E, is the air you take. It's a noun.",
+          "texto": "Breath is a thing. Breathe is what you do.",
           "mostra": "grande"
         },
         {
           "voz": "narr",
-          "texto": "Breathe, with E, is the action. It's a verb.",
+          "texto": "The E at the end makes the sound long. Breath. Breathe.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "breath · breathe"
-    },
-    {
-      "tipo": "tela",
-      "visual": "certo",
-      "grande": "Take a deep\nbreath.",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Say it like this:"
-        },
-        {
-          "voz": "en",
-          "texto": "Take a deep breath.",
-          "mostra": "grande"
-        }
-      ],
-      "pequeno": "breath = the air"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nNow do the action.",
+      "grande": "Your turn!\nUnder water,\nyou can't…? 🤿",
+      "pequeno": "I can't breathe under water.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Now do the action, slowly. Say it.",
+          "texto": "Your turn. You are under water. What can't you do?",
           "mostra": "grande"
         },
         {
@@ -88,42 +104,23 @@
         },
         {
           "voz": "en",
-          "texto": "Now breathe out slowly.",
+          "texto": "I can't breathe under water.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "breathe = verb"
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "out of breath",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Bonus: after you run, you are out of breath.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "en",
-          "texto": "I'm out of breath after the run.",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "out of breath"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "Stop and ___ slowly.",
+      "grande": "It's so cold! I can\nsee my ___. ❄️",
       "opcoes": [
-        "breath",
-        "breathe"
+        "breathe",
+        "breath"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Last one. The air or the action? Comment A or B!",
           "mostra": "grande"
         },
         {

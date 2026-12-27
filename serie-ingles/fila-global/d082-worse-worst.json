@@ -2,16 +2,23 @@
   "slug": "d082-worse-worst",
   "episodio": 282,
   "formato": "dica",
-  "titulo": "Worse",
-  "tema": "Today is more bad?",
+  "formato_teste": "quiz-primeiro",
+  "estilo": "lousa",
+  "titulo": "Worse or more bad?",
+  "tema": "More bad or worse?",
+  "valor": {
+    "tipo": "excecao",
+    "texto": "Most short words add E R. But bad is different. It changes."
+  },
+  "serie_longa": "gramatica-basica",
   "post": {
-    "titulo": "More bad? Say “worse”, not “more bad”",
-    "descricao": "Bad has its own form: worse. Not more bad.\n❌ Today is more bad than yesterday. ✅ Today is worse than yesterday.",
+    "titulo": "WORSE or MORE BAD? A rainy-day test",
+    "descricao": "The video starts with a rainy day and one gap: is today more bad or worse than yesterday?\nLearners mix this up because cold becomes colder and big becomes bigger, so bad looks like it should follow a rule too. It doesn't: bad, worse, worst.\nExtra example: The traffic is worse on Fridays. Monday is the worst day of my week.\n❌ My cold is more bad today. ✅ My cold is worse today.",
     "hashtags": [
-      "#learnenglish",
+      "#comparatives",
       "#englishgrammar",
-      "#commonmistakes",
-      "#esl"
+      "#irregularadjectives",
+      "#learnenglish"
     ]
   },
   "vozes": {
@@ -20,19 +27,44 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-AriaNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
-      "visual": "erro",
-      "grande": "Today is more bad\nthan yesterday.",
+      "visual": "quiz",
+      "grande": "🌧️ Rain again!\nToday is ___\nthan yesterday.",
+      "opcoes": [
+        "worse",
+        "more bad"
+      ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Today is more bad than yesterday. Is this right? Think first.",
+          "texto": "Rain again. Pick A or B before the clock stops.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Today is worse\nthan yesterday.",
+      "pequeno": "never: more bad",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A!"
+        },
+        {
+          "voz": "en",
+          "texto": "Today is worse than yesterday.",
           "mostra": "grande"
         }
       ]
@@ -41,40 +73,29 @@
       "tipo": "tela",
       "visual": "regra",
       "grande": "bad → worse → worst",
+      "pequeno": "cold → colder · bad → WORSE",
       "falas": [
         {
           "voz": "narr",
-          "texto": "The word bad changes shape. Bad, worse, worst.",
+          "texto": "Cold, colder. Big, bigger.",
           "mostra": "grande"
-        }
-      ],
-      "pequeno": "not “more bad”"
-    },
-    {
-      "tipo": "tela",
-      "visual": "certo",
-      "grande": "Today is worse\nthan yesterday.",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Say it like this:"
         },
         {
-          "voz": "en",
-          "texto": "Today is worse than yesterday.",
-          "mostra": "grande"
+          "voz": "narr",
+          "texto": "Most short words add E R. But bad is different. It changes.",
+          "mostra": "pequeno"
         }
-      ],
-      "pequeno": "bad → worse"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "vez",
-      "grande": "Your turn!\nThe number one bad day.",
+      "grande": "Your turn!\nThree bad films.\nThis one is number one.",
+      "pequeno": "This is the worst film of the three.",
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. It is the number one bad day. Use the last word.",
+          "texto": "Your turn. You saw three bad films. This one is number one.",
           "mostra": "grande"
         },
         {
@@ -83,42 +104,23 @@
         },
         {
           "voz": "en",
-          "texto": "This is the worst day ever.",
+          "texto": "This is the worst film of the three.",
           "mostra": "pequeno"
         }
-      ],
-      "pequeno": "the worst"
-    },
-    {
-      "tipo": "tela",
-      "visual": "bonus",
-      "grande": "good → better → best",
-      "falas": [
-        {
-          "voz": "narr",
-          "texto": "Bonus: good changes too. Good, better, best.",
-          "mostra": "grande"
-        },
-        {
-          "voz": "en",
-          "texto": "My tea is better than my coffee.",
-          "mostra": "pequeno"
-        }
-      ],
-      "pequeno": "good → better"
+      ]
     },
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "This pizza is bad.\nThat one is even ___.",
+      "grande": "This pizza is bad.\nThat one is even ___. 🍕",
       "opcoes": [
-        "worse",
-        "more bad"
+        "more bad",
+        "worse"
       ],
       "falas": [
         {
           "voz": "narr",
-          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "texto": "Last one. Comment A or B! The rain gave you the clue.",
           "mostra": "grande"
         },
         {
@@ -127,5 +129,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "casa"
 }

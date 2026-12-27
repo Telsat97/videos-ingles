@@ -9,6 +9,7 @@ O roteiro só sai da fila (git mv + registro em ensinado.json) se chegou ao dest
 O commit e o push ficam com o workflow.
 """
 import json
+import re
 import os
 import subprocess
 import sys
@@ -21,7 +22,7 @@ import narrar  # noqa: E402
 
 # Intervalo mínimo entre duas publicações do mesmo tipo. O GitHub atrasa (e às vezes junta) agendamentos: sem esta
 # trava, um agendamento atrasado somado a um disparo manual publicaria 3 Shorts no mesmo dia (risco de política).
-INTERVALO_H = {"global": 6, "pt": 18}
+INTERVALO_H = {"global": 20, "pt": 18}  # global: 1 Short por dia (27/dez/2026)
 
 FILAS = {
     "global": (RAIZ / "serie-ingles" / "fila-global", RAIZ / "serie-ingles" / "publicados-global"),
@@ -69,6 +70,11 @@ def main() -> None:
         y = rodar([sys.executable, "tools/publicar.py", "youtube", str(pasta / "post.json")])
         print(y.stdout, y.stderr[-3000:], sep="\n")
         no_youtube = y.returncode == 0
+        achado = re.search(r"youtube: \S+/(?:shorts/|watch\?v=)?([\w-]{11})", y.stdout)
+        if no_youtube and achado:  # guarda o id: o Raio-X confere a origem das views de cada Short (ver estatisticas.py)
+            r = json.loads(roteiro.read_text(encoding="utf-8"))
+            r["youtube_id"] = achado.group(1)
+            roteiro.write_text(json.dumps(r, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     entregue = no_youtube if tipo == "global" else no_drive
     if not entregue:
