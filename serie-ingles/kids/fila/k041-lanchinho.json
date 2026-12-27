@@ -1,0 +1,275 @@
+{
+  "slug": "k041-lanchinho",
+  "episodio": 441,
+  "formato": "kids",
+  "titulo": "PIZZA, HAMBÚRGUER e PIPOCA: LANCHINHO em INGLÊS 🍕",
+  "personagens": {
+    "crianca": {
+      "nome": "Rafa",
+      "tipo": "menino",
+      "pele": "#FFDBAC",
+      "cabelo": {
+        "cor": "#E6C15A",
+        "estilo": "curto"
+      },
+      "roupa": "#F77F00",
+      "roupa2": "#003049",
+      "olhos": "#3A6EA5"
+    },
+    "animal": {
+      "tipo": "urso",
+      "nome": "Panqueca",
+      "cor": "#C98B5B",
+      "cor2": "#F4E3D0"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-FranciscaNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "PIZZA, HAMBÚRGUER e PIPOCA: LANCHINHO em INGLÊS 🍕",
+    "descricao": "Aprenda as palavras do lanchinho em inglês: pizza, hamburger, french fries, hot dog e popcorn! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#lanchinho"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Panqueca! E esse é o meu amigo Rafa!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Rafa!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai fazer um lanchinho e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🍕",
+      "quantidade": 1,
+      "en": "pizza",
+      "pt": "pizza",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela tem queijo derretido e vem em fatias!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Pizza!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: pizza!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🍔",
+      "quantidade": 1,
+      "en": "hamburger",
+      "pt": "hambúrguer",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem pão, carne e salada!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hamburger!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: hamburger!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🍟",
+      "quantidade": 1,
+      "en": "french fries",
+      "pt": "batata frita",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É crocante e a gente come com a mão!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "French fries!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: french fries!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🌭",
+      "quantidade": 1,
+      "en": "hot dog",
+      "pt": "cachorro-quente",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tem pão e salsicha!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hot dog!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: hot dog!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "imagem": "🍿",
+      "quantidade": 1,
+      "en": "popcorn",
+      "pt": "pipoca",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela estoura na panela e faz pop pop pop!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Popcorn!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: popcorn!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Pizza, hamburger, french fries, hot dog and popcorn!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "desafio": true,
+      "imagem": "🍟",
+      "en": "french fries",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz batata frita em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "French fries!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Batata frita é french fries! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "cozinha",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

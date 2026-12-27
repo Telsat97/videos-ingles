@@ -1,0 +1,275 @@
+{
+  "slug": "k037-pirata",
+  "episodio": 437,
+  "formato": "kids",
+  "titulo": "TESOURO, MAPA e NAVIO: PIRATAS em INGLÊS 🏴‍☠️",
+  "personagens": {
+    "crianca": {
+      "nome": "Lara",
+      "tipo": "menina",
+      "pele": "#F3D2B3",
+      "cabelo": {
+        "cor": "#8B2E16",
+        "estilo": "marias"
+      },
+      "roupa": "#E63946",
+      "roupa2": "#1D3557",
+      "olhos": "#3A6EA5"
+    },
+    "animal": {
+      "tipo": "papagaio",
+      "nome": "Rubi",
+      "cor": "#2A9D8F",
+      "cor2": "#F9C74F"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-FranciscaNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "TESOURO, MAPA e NAVIO: PIRATAS em INGLÊS 🏴‍☠️",
+    "descricao": "Aprenda as palavras dos piratas em inglês: treasure, map, key, ship e anchor! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#piratas"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Rubi! E essa é a minha amiga Lara!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Lara!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai brincar de pirata e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "💰",
+      "quantidade": 1,
+      "en": "treasure",
+      "pt": "tesouro",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é cheio de moedas brilhantes!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Treasure!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: treasure!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🗺️",
+      "quantidade": 1,
+      "en": "map",
+      "pt": "mapa",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele mostra o caminho até o tesouro!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Map!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: map!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🔑",
+      "quantidade": 1,
+      "en": "key",
+      "pt": "chave",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela abre o baú do tesouro!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Key!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: key!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🚢",
+      "quantidade": 1,
+      "en": "ship",
+      "pt": "navio",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele navega pelo mar bem grandão!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Ship!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: ship!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "⚓",
+      "quantidade": 1,
+      "en": "anchor",
+      "pt": "âncora",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela segura o navio quando ele para!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Anchor!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: anchor!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Treasure, map, key, ship and anchor!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "💰",
+      "en": "treasure",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz tesouro em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Treasure!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Tesouro é treasure! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

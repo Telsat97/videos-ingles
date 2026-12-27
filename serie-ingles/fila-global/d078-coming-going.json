@@ -1,0 +1,144 @@
+{
+  "slug": "d078-coming-going",
+  "episodio": 278,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Coming or going?",
+  "tema": "Dinner is ready! I'm going!",
+  "post": {
+    "titulo": "COMING or GOING? Answer the call right",
+    "descricao": "Use come when you move toward the person you talk to.\n❌ Dinner is ready! I'm going! ✅ Dinner is ready! I'm coming!",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Mia: Dinner is ready!\nLeo: I'm going!",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Dinner is ready! Where are you?",
+          "mostra": "grande"
+        },
+        {
+          "voz": "leo",
+          "texto": "I'm going!"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: Going where?\nAway from me? 😮",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Going? Going where? Away from me?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "COME = toward you\nGO = away from you",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo moves toward Mia. That is come.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Go means moving away from the other person.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "toward you = come"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Dinner is ready!\nI'm coming!",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "I'm coming!",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Hurry up!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Mia: Hurry up! 🍝"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nVisit your friend.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say you will visit your friend's house at six.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I'll come to your house at six.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I'll come to your house."
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Mom calls: Dinner!\nI'm ___!",
+      "opcoes": [
+        "coming",
+        "going"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

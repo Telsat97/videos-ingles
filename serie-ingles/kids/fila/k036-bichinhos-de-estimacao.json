@@ -1,0 +1,275 @@
+{
+  "slug": "k036-bichinhos-de-estimacao",
+  "episodio": 436,
+  "formato": "kids",
+  "titulo": "GATO, COELHO e HAMSTER: BICHINHOS em INGLÊS 🐹",
+  "personagens": {
+    "crianca": {
+      "nome": "Lucas",
+      "tipo": "menino",
+      "pele": "#8D5524",
+      "cabelo": {
+        "cor": "#141414",
+        "estilo": "black"
+      },
+      "roupa": "#3A86FF",
+      "roupa2": "#FFBE0B",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "gato",
+      "nome": "Bigode",
+      "cor": "#6D6875",
+      "cor2": "#F5EBE0"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "GATO, COELHO e HAMSTER: BICHINHOS em INGLÊS 🐹",
+    "descricao": "Aprenda os bichinhos de estimação em inglês: cat, rabbit, hamster, parrot e goldfish! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#bichinhos"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Bigode! E esse é o meu amigo Lucas!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Lucas!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai conhecer os bichinhos de estimação e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🐱",
+      "quantidade": 1,
+      "en": "cat",
+      "pt": "gato",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele faz miau e adora carinho!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cat!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: cat!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🐰",
+      "quantidade": 1,
+      "en": "rabbit",
+      "pt": "coelho",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele tem orelhas compridas e adora cenoura!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Rabbit!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: rabbit!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🐹",
+      "quantidade": 1,
+      "en": "hamster",
+      "pt": "hamster",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É pequenininho e adora correr na roda!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hamster!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: hamster!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🦜",
+      "quantidade": 1,
+      "en": "parrot",
+      "pt": "papagaio",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É colorido e consegue repetir palavras!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Parrot!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: parrot!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🐠",
+      "quantidade": 1,
+      "en": "goldfish",
+      "pt": "peixinho dourado",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele nada no aquário o dia todo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Goldfish!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: goldfish!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Cat, rabbit, hamster, parrot and goldfish!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "desafio": true,
+      "imagem": "🐰",
+      "en": "rabbit",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz coelho em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Rabbit!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Coelho é rabbit! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

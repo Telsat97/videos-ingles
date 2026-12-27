@@ -1,0 +1,275 @@
+{
+  "slug": "k039-esportes",
+  "episodio": 439,
+  "formato": "kids",
+  "titulo": "FUTEBOL, BASQUETE e TÊNIS: ESPORTES em INGLÊS ⚽",
+  "personagens": {
+    "crianca": {
+      "nome": "Sara",
+      "tipo": "menina",
+      "pele": "#B07A4F",
+      "cabelo": {
+        "cor": "#1B1B1B",
+        "estilo": "rabo"
+      },
+      "roupa": "#06A77D",
+      "roupa2": "#F4D35E",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "sapo",
+      "nome": "Salto",
+      "cor": "#43AA8B",
+      "cor2": "#D8F3DC"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "FUTEBOL, BASQUETE e TÊNIS: ESPORTES em INGLÊS ⚽",
+    "descricao": "Aprenda os esportes em inglês: soccer, basketball, tennis, medal e trophy! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#esportes"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Salto! E essa é a minha amiga Sara!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Sara!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai brincar de esportes e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "⚽",
+      "quantidade": 1,
+      "en": "soccer",
+      "pt": "futebol",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Joga com os pés e faz gol!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Soccer!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: soccer!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏀",
+      "quantidade": 1,
+      "en": "basketball",
+      "pt": "basquete",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Joga com as mãos e a bola entra na cesta!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Basketball!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: basketball!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🎾",
+      "quantidade": 1,
+      "en": "tennis",
+      "pt": "tênis",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Joga com raquete e uma bolinha amarela!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Tennis!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: tennis!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏅",
+      "quantidade": 1,
+      "en": "medal",
+      "pt": "medalha",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela brilha e fica no pescoço do campeão!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Medal!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: medal!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏆",
+      "quantidade": 1,
+      "en": "trophy",
+      "pt": "troféu",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é dourado e é o prêmio do campeão!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Trophy!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: trophy!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Soccer, basketball, tennis, medal and trophy!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🏆",
+      "en": "trophy",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz troféu em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Trophy!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Troféu é trophy! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "slug": "k042-acampamento",
+  "episodio": 442,
+  "formato": "kids",
+  "titulo": "FOGUEIRA, LANTERNA e MOCHILA: ACAMPAMENTO em INGLÊS 🔦",
+  "personagens": {
+    "crianca": {
+      "nome": "Elis",
+      "tipo": "menina",
+      "pele": "#6F4E37",
+      "cabelo": {
+        "cor": "#1B1B1B",
+        "estilo": "marias"
+      },
+      "roupa": "#F4A261",
+      "roupa2": "#264653",
+      "olhos": "#2B1B10"
+    },
+    "animal": {
+      "tipo": "gato",
+      "nome": "Fagulha",
+      "cor": "#E76F51",
+      "cor2": "#FFE8D6"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-ThalitaMultilingualNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "FOGUEIRA, LANTERNA e MOCHILA: ACAMPAMENTO em INGLÊS 🔦",
+    "descricao": "Aprenda as palavras do acampamento em inglês: campfire, flashlight, backpack, compass e owl! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#acampamento"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Fagulha! E essa é a minha amiga Elis!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Elis!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai acampar e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🔥",
+      "quantidade": 1,
+      "en": "campfire",
+      "pt": "fogueira",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela esquenta a noite, mas só os adultos acendem!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Campfire!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: campfire!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🔦",
+      "quantidade": 1,
+      "en": "flashlight",
+      "pt": "lanterna",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela ilumina o escuro!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Flashlight!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: flashlight!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🎒",
+      "quantidade": 1,
+      "en": "backpack",
+      "pt": "mochila",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela carrega as coisas do passeio!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Backpack!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: backpack!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🧭",
+      "quantidade": 1,
+      "en": "compass",
+      "pt": "bússola",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela mostra para onde a gente vai!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Compass!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: compass!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🦉",
+      "quantidade": 1,
+      "en": "owl",
+      "pt": "coruja",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela adora ficar acordada de noite!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Owl!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: owl!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Campfire, flashlight, backpack, compass and owl!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🧭",
+      "en": "compass",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz bússola em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Compass!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Bússola é compass! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "d079-enough",
+  "episodio": 279,
+  "formato": "dica",
+  "titulo": "Big enough",
+  "tema": "The room is enough big?",
+  "post": {
+    "titulo": "Enough big? No: say “big enough”",
+    "descricao": "Enough comes after an adjective: big enough, not enough big.\n❌ The room is enough big. ✅ The room is big enough.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "The room is\nenough big.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "The room is enough big. Does it sound right? Think first.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "ADJECTIVE + ENOUGH",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "With an adjective, enough comes after it.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "big enough · old enough"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "The room is\nbig enough.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like this:"
+        },
+        {
+          "voz": "en",
+          "texto": "The room is big enough.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "big enough"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nThe box is strong.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say: the box is strong, with enough.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "The box is strong enough.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "strong enough"
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "enough water\nenough time",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: before a noun, enough comes first.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "We have enough chairs.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "enough + noun"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "I can't see the words.\nThey are not ___.",
+      "opcoes": [
+        "big enough",
+        "enough big"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

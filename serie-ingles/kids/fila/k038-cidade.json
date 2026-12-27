@@ -1,0 +1,275 @@
+{
+  "slug": "k038-cidade",
+  "episodio": 438,
+  "formato": "kids",
+  "titulo": "ESCOLA, HOSPITAL e PONTE: a CIDADE em INGLÊS 🏙️",
+  "personagens": {
+    "crianca": {
+      "nome": "Arthur",
+      "tipo": "menino",
+      "pele": "#D9A066",
+      "cabelo": {
+        "cor": "#3B2314",
+        "estilo": "cacheado"
+      },
+      "roupa": "#2A9D8F",
+      "roupa2": "#E9C46A",
+      "olhos": "#5A3A1E"
+    },
+    "animal": {
+      "tipo": "cachorro",
+      "nome": "Totó",
+      "cor": "#C9A66B",
+      "cor2": "#FFFFFF"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "-12Hz"
+    }
+  },
+  "post": {
+    "titulo": "ESCOLA, HOSPITAL e PONTE: a CIDADE em INGLÊS 🏙️",
+    "descricao": "Aprenda os lugares da cidade em inglês: house, school, hospital, store e bridge! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#cidade"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou o Totó! E esse é o meu amigo Arthur!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Arthur!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai passear pela cidade e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏠",
+      "quantidade": 1,
+      "en": "house",
+      "pt": "casa",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É onde a gente mora!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "House!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: house!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏫",
+      "quantidade": 1,
+      "en": "school",
+      "pt": "escola",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É onde as crianças aprendem e brincam!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "School!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: school!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏥",
+      "quantidade": 1,
+      "en": "hospital",
+      "pt": "hospital",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É onde os médicos cuidam de quem não está bem!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hospital!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: hospital!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🏪",
+      "quantidade": 1,
+      "en": "store",
+      "pt": "loja",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É onde a gente compra coisas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Store!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: store!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "imagem": "🌉",
+      "quantidade": 1,
+      "en": "bridge",
+      "pt": "ponte",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela ajuda a gente a passar por cima do rio!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bridge!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: bridge!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "House, school, hospital, store and bridge!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "desafio": true,
+      "imagem": "🏪",
+      "en": "store",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz loja em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Store!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Loja é store! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "jardim",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

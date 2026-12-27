@@ -1,0 +1,140 @@
+{
+  "slug": "d081-live-leave",
+  "episodio": 281,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Live or leave?",
+  "tema": "I live now. Bye!",
+  "post": {
+    "titulo": "LIVE or LEAVE? Don't mix the sounds",
+    "descricao": "Live has a short I. Leave has a long EE.\n❌ It's late. I live now. ✅ It's late. I leave now.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishpronunciation",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: It's late.\nI live now. Bye!",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "It's late. I live now. Bye!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: You live now?\nLive where? 🤔",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "You live now? Live where? Here?",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "LIVE = short I\nLEAVE = long EE",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo wanted leave. Leave has a long E E sound.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Live has a short I. Listen: live, leave.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "live · leave"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "It's late.\nI leave now.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "It's late. I leave now. Bye!",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Bye, Leo!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Mia: Bye, Leo! 👋"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nClass is over.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Class is over. Say you are leaving.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I'm leaving. See you tomorrow!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I'm leaving."
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Bye! I ___ at five.\nI go home.",
+      "opcoes": [
+        "leave",
+        "live"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

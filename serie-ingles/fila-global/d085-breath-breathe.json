@@ -1,0 +1,136 @@
+{
+  "slug": "d085-breath-breathe",
+  "episodio": 285,
+  "formato": "dica",
+  "titulo": "Breath or breathe",
+  "tema": "Take a deep breathe?",
+  "post": {
+    "titulo": "Breath or breathe? One E changes it",
+    "descricao": "Breath is a noun, with no E. Breathe is a verb, with E.\n❌ Take a deep breathe. ✅ Take a deep breath.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishvocabulary",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Take a deep\nbreathe.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Take a deep breathe. Is this spelling right? Think first.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "BREATH = noun, no E\nBREATHE = verb, with E",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Breath, with no E, is the air you take. It's a noun.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Breathe, with E, is the action. It's a verb.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "breath · breathe"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Take a deep\nbreath.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like this:"
+        },
+        {
+          "voz": "en",
+          "texto": "Take a deep breath.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "breath = the air"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nNow do the action.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Now do the action, slowly. Say it.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "Now breathe out slowly.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "breathe = verb"
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "out of breath",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: after you run, you are out of breath.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "I'm out of breath after the run.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "out of breath"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Stop and ___ slowly.",
+      "opcoes": [
+        "breath",
+        "breathe"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

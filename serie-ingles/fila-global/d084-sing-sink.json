@@ -1,0 +1,140 @@
+{
+  "slug": "d084-sing-sink",
+  "episodio": 284,
+  "formato": "dica",
+  "formato_teste": "mini-historia",
+  "titulo": "Sing or sink?",
+  "tema": "I sink in the shower.",
+  "post": {
+    "titulo": "SING or SINK? One small K changes it",
+    "descricao": "Sing ends with an NG sound and no K. Sink ends with K.\n❌ I sink in the shower. ✅ I sing in the shower.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishpronunciation",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "leo": {
+      "voz": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mia": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "Leo: I love music.\nI sink in the shower.",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "I love music. I sink in the shower.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Mia: You sink?!\nCall the lifeguard! 😮",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "You sink in the shower? Call the lifeguard!",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "SING = no K sound\nSINK = ends with K",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Leo wanted sing. Sing ends with N G, and no K.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Sink ends with a K. Listen: sing, sink.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "sing · sink"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I love music.\nI sing in the shower.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Try again, Leo."
+        },
+        {
+          "voz": "leo",
+          "texto": "I love music. I sing in the shower.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "mia",
+          "texto": "Nice voice!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "Mia: Nice voice! 🎤"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nYou love songs.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say that you like to sing in the car.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "leo",
+          "texto": "I like to sing in the car.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I like to sing."
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Birds ___ in the morning.\nIt is a happy song.",
+      "opcoes": [
+        "sing",
+        "sink"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Which word fits? Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

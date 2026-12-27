@@ -1,0 +1,275 @@
+{
+  "slug": "k040-castelo",
+  "episodio": 440,
+  "formato": "kids",
+  "titulo": "CASTELO, PRINCESA e DRAGÃO: REINO em INGLÊS 🏰",
+  "personagens": {
+    "crianca": {
+      "nome": "Cora",
+      "tipo": "menina",
+      "pele": "#FFDBB4",
+      "cabelo": {
+        "cor": "#5B3A29",
+        "estilo": "cacheado"
+      },
+      "roupa": "#9D4EDD",
+      "roupa2": "#FFD166",
+      "olhos": "#4A7C59"
+    },
+    "animal": {
+      "tipo": "coelho",
+      "nome": "Trufa",
+      "cor": "#E5D5C5",
+      "cor2": "#FFC8DD"
+    }
+  },
+  "vozes": {
+    "animal": {
+      "voz": "pt-BR-ThalitaMultilingualNeural",
+      "rate": "+4%"
+    },
+    "crianca": {
+      "voz": "en-US-AnaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+    }
+  },
+  "post": {
+    "titulo": "CASTELO, PRINCESA e DRAGÃO: REINO em INGLÊS 🏰",
+    "descricao": "Aprenda as palavras do reino encantado em inglês: castle, prince, princess, crown e dragon! Animação para crianças, assista junto com seu filho!",
+    "hashtags": [
+      "#inglesparacriancas",
+      "#aprenderingles",
+      "#desenhoeducativo",
+      "#castelo"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Oi, criançada! Eu sou a Trufa! E essa é a minha amiga Cora!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Hello! I'm Cora!",
+          "mostra": "aceno"
+        },
+        {
+          "voz": "animal",
+          "texto": "Hoje a gente vai visitar um reino encantado e aprender as palavras em inglês. Presta atenção e faz comigo, tá bom?"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🏰",
+      "quantidade": 1,
+      "en": "castle",
+      "pt": "castelo",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "É grandão e tem torres bem altas!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Castle!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: castle!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🤴",
+      "quantidade": 1,
+      "en": "prince",
+      "pt": "príncipe",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é o filho do rei!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Prince!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: prince!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "👸",
+      "quantidade": 1,
+      "en": "princess",
+      "pt": "princesa",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é a filha da rainha!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Princess!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: princess!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "👑",
+      "quantidade": 1,
+      "en": "crown",
+      "pt": "coroa",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ela é dourada e brilha na cabeça!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Crown!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: crown!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "imagem": "🐉",
+      "quantidade": 1,
+      "en": "dragon",
+      "pt": "dragão",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Ele é grandão, mas neste reino ele é amigo!",
+          "mostra": "objeto"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Dragon!",
+          "mostra": "palavra"
+        },
+        {
+          "voz": "animal",
+          "texto": "Muito bem! Agora fala comigo, bem alto: dragon!"
+        },
+        {
+          "pausa": 2.2,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "revisao": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Agora tudo junto! Bem alto! Escuta só:"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Castle, prince, princess, crown and dragon!",
+          "mostra": "todos"
+        },
+        {
+          "voz": "animal",
+          "texto": "Sua vez! Fala junto comigo!"
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "desafio": true,
+      "imagem": "🐉",
+      "en": "dragon",
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Desafio! Como se diz dragão em inglês? Pensa bem!",
+          "mostra": "quiz"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "contagem"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Dragon!",
+          "mostra": "resposta"
+        },
+        {
+          "voz": "animal",
+          "texto": "Isso! Dragão é dragon! Parabéns!"
+        }
+      ]
+    },
+    {
+      "tipo": "kids",
+      "cenario": "quarto",
+      "encerramento": true,
+      "falas": [
+        {
+          "voz": "animal",
+          "texto": "Tchau, criançada! Papai e mamãe, contem nos comentários qual palavra seu filho mais gostou. Até a próxima! Beijo!"
+        },
+        {
+          "voz": "crianca",
+          "texto": "Bye-bye!",
+          "mostra": "aceno"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "d076-born",
+  "episodio": 276,
+  "formato": "dica",
+  "titulo": "I was born",
+  "tema": "I born in 1995?",
+  "post": {
+    "titulo": "I born in 1995? Say “I was born”",
+    "descricao": "Born needs was or were. Say: I was born.\n❌ I born in 1995. ✅ I was born in 1995.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "erro",
+      "grande": "I born\nin 1995.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "I born in 1995. Is this right? Think first.",
+          "mostra": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "BORN needs\nWAS or WERE",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Born needs was or were.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "I was born. We were born.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I was born · We were born"
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "I was born\nin 1995.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Say it like this:"
+        },
+        {
+          "voz": "en",
+          "texto": "I was born in 1995.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "was born + year"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nWhere were you born?",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say where you were born.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "I was born in a small town.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "I was born in a small town."
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "The birth was\nin the past.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: the birth was long ago, so use was.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "My sister was born in June.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "was born = past"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "We ___ born in May.\nWe are twins.",
+      "opcoes": [
+        "was",
+        "were"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

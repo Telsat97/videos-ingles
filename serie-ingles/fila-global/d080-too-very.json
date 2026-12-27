@@ -1,0 +1,145 @@
+{
+  "slug": "d080-too-very",
+  "episodio": 280,
+  "formato": "dica",
+  "formato_teste": "quiz-primeiro",
+  "titulo": "Very or too?",
+  "tema": "Thank you too much?",
+  "post": {
+    "titulo": "THANK YOU very much or too much?",
+    "descricao": "Very means a lot. Too means more than you want.\n❌ Thank you too much! ✅ Thank you very much!",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Thank you ___ much!",
+      "opcoes": [
+        "very",
+        "too"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quick test. You want to say a big thank you. A or B? Three seconds.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Thank you\nvery much!",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A!"
+        },
+        {
+          "voz": "en",
+          "texto": "Thank you very much!",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "very = a lot"
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "VERY = a lot\nTOO = more than OK",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Very means a lot.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "Too means more than you want.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "too hot = I can't drink it"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nThe tea is so hot.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. The tea is so hot that you cannot drink it. Say it.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "This tea is too hot!",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "too hot"
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "Me too!\nToo = also",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: too can also mean also.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "I like pizza too.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "too = also"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "It's ___ cold to swim.\nWe stay out.",
+      "opcoes": [
+        "too",
+        "very"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}

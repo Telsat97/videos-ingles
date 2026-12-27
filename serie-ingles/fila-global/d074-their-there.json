@@ -1,0 +1,145 @@
+{
+  "slug": "d074-their-there",
+  "episodio": 274,
+  "formato": "dica",
+  "formato_teste": "quiz-primeiro",
+  "titulo": "Their or there?",
+  "tema": "Their or there?",
+  "post": {
+    "titulo": "THEIR or THERE? Pick the right one",
+    "descricao": "Their means it belongs to them. There means a place.\n❌ There car is red. ✅ Their car is red.",
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#commonmistakes",
+      "#esl"
+    ]
+  },
+  "vozes": {
+    "narr": {
+      "voz": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%"
+    },
+    "en": {
+      "voz": "en-US-AvaNeural",
+      "rate": "-8%"
+    }
+  },
+  "cenas": [
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "___ car is red.\nThey own the car.",
+      "opcoes": [
+        "Their",
+        "There"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Quick test. They own the car. Which word starts the sentence? A or B? Three seconds.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 3.0,
+          "mostra": "opcoes"
+        }
+      ]
+    },
+    {
+      "tipo": "tela",
+      "visual": "certo",
+      "grande": "Their car\nis red.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "It's A!"
+        },
+        {
+          "voz": "en",
+          "texto": "Their car is red.",
+          "mostra": "grande"
+        }
+      ],
+      "pequeno": "their = belongs to them"
+    },
+    {
+      "tipo": "tela",
+      "visual": "regra",
+      "grande": "THEIR = belongs to them\nTHERE = a place",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Their means it belongs to them.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "narr",
+          "texto": "There means in that place.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "same sound, different job"
+    },
+    {
+      "tipo": "tela",
+      "visual": "vez",
+      "grande": "Your turn!\nThey love ___ dog.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Your turn. Say the sentence with the right word.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 2.6,
+          "mostra": "suavez"
+        },
+        {
+          "voz": "en",
+          "texto": "They love their dog.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "They love their dog."
+    },
+    {
+      "tipo": "tela",
+      "visual": "bonus",
+      "grande": "I live here.\nShe lives there.",
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Bonus: there is also the place word. Here is close, there is far.",
+          "mostra": "grande"
+        },
+        {
+          "voz": "en",
+          "texto": "I live here. She lives there.",
+          "mostra": "pequeno"
+        }
+      ],
+      "pequeno": "here · there"
+    },
+    {
+      "tipo": "tela",
+      "visual": "quiz",
+      "grande": "Let's go ___.\nIt is a place.",
+      "opcoes": [
+        "Their",
+        "There"
+      ],
+      "falas": [
+        {
+          "voz": "narr",
+          "texto": "Last one. Comment A or B! Not sure? Watch the start again.",
+          "mostra": "grande"
+        },
+        {
+          "pausa": 1.2,
+          "mostra": "opcoes"
+        }
+      ]
+    }
+  ]
+}
