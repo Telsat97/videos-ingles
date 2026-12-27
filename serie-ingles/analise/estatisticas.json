@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-21",
+ "gerado": "2026-12-27",
  "videos": [
   {
    "video": "L2w1BIbwklI",
-   "views": 23808,
-   "estimatedMinutesWatched": 7450,
+   "views": 25443,
+   "estimatedMinutesWatched": 7958,
    "averageViewDuration": 43,
-   "averageViewPercentage": 70.81,
-   "subscribersGained": 8,
-   "likes": 74,
+   "averageViewPercentage": 70.7,
+   "subscribersGained": 9,
+   "likes": 81,
    "comments": 2,
-   "shares": 30,
+   "shares": 33,
    "titulo": "Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar",
    "roteiro": ""
   },
@@ -106,6 +106,19 @@
    "roteiro": "d018-my-age"
   },
   {
+   "video": "rC5Qx8fynk0",
+   "views": 868,
+   "estimatedMinutesWatched": 136,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 56.91,
+   "subscribersGained": 1,
+   "likes": 8,
+   "comments": 0,
+   "shares": 1,
+   "titulo": "Already vs yet: say “I haven’t eaten yet”",
+   "roteiro": "d057-already-yet"
+  },
+  {
    "video": "wK7k0wDWQjw",
    "views": 868,
    "estimatedMinutesWatched": 104,
@@ -146,10 +159,10 @@
   },
   {
    "video": "9m2zi8hmQJY",
-   "views": 659,
-   "estimatedMinutesWatched": 84,
+   "views": 663,
+   "estimatedMinutesWatched": 85,
    "averageViewDuration": 17,
-   "averageViewPercentage": 54.96,
+   "averageViewPercentage": 54.949999999999996,
    "subscribersGained": 1,
    "likes": 3,
    "comments": 1,
@@ -159,10 +172,10 @@
   },
   {
    "video": "zmTa4bRw-ZM",
-   "views": 656,
+   "views": 661,
    "estimatedMinutesWatched": 59,
    "averageViewDuration": 12,
-   "averageViewPercentage": 36.75,
+   "averageViewPercentage": 36.67,
    "subscribersGained": 0,
    "likes": 5,
    "comments": 1,
@@ -172,16 +185,55 @@
   },
   {
    "video": "Krf8Jxtjfn0",
-   "views": 610,
+   "views": 611,
    "estimatedMinutesWatched": 77,
    "averageViewDuration": 23,
-   "averageViewPercentage": 62.74999999999999,
+   "averageViewPercentage": 62.39,
    "subscribersGained": 0,
    "likes": 7,
    "comments": 0,
    "shares": 0,
    "titulo": "People is or people are? Quick answer",
    "roteiro": "d016-people-are"
+  },
+  {
+   "video": "LIwmC5Nwx_w",
+   "views": 591,
+   "estimatedMinutesWatched": 123,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 55.88999999999999,
+   "subscribersGained": 0,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Me too or me neither? Quick test",
+   "roteiro": "d064-me-too-neither"
+  },
+  {
+   "video": "qbXy_xex9YM",
+   "views": 581,
+   "estimatedMinutesWatched": 69,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 51.519999999999996,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Maybe vs may be: the easy test",
+   "roteiro": "d061-maybe-may-be"
+  },
+  {
+   "video": "RbrcJCYGQig",
+   "views": 566,
+   "estimatedMinutesWatched": 68,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 37.17,
+   "subscribersGained": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Good vs well: say “speak English well”",
+   "roteiro": "d054-good-well"
   },
   {
    "video": "fr-99zwbj-k",
@@ -198,7 +250,7 @@
   },
   {
    "video": "4AySbzVcUl0",
-   "views": 531,
+   "views": 532,
    "estimatedMinutesWatched": 85,
    "averageViewDuration": 18,
    "averageViewPercentage": 50.36000000000001,
@@ -224,12 +276,12 @@
   },
   {
    "video": "XmzhzBnsa9Q",
-   "views": 476,
-   "estimatedMinutesWatched": 63,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 59.43000000000001,
+   "views": 508,
+   "estimatedMinutesWatched": 67,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 58.37,
    "subscribersGained": 2,
-   "likes": 6,
+   "likes": 8,
    "comments": 1,
    "shares": 2,
    "titulo": "ARRIVE TO or ARRIVE AT? Quick test",
@@ -250,16 +302,29 @@
   },
   {
    "video": "YKeSygHCMFc",
-   "views": 458,
-   "estimatedMinutesWatched": 39,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 50.73,
+   "views": 463,
+   "estimatedMinutesWatched": 41,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 53.7,
    "subscribersGained": 0,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "titulo": "I work HARDLY? Your boss hears something else",
    "roteiro": "d046-hard-hardly"
+  },
+  {
+   "video": "8i6GhmcdqEc",
+   "views": 439,
+   "estimatedMinutesWatched": 80,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 63.74999999999999,
+   "subscribersGained": 0,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Ship vs sheep pronunciation: short or long?",
+   "roteiro": "d059-ship-sheep"
   },
   {
    "video": "EEoah_KjgUE",
@@ -327,6 +392,19 @@
    "roteiro": "d043-rob-steal"
   },
   {
+   "video": "DCA1m4ubI3k",
+   "views": 361,
+   "estimatedMinutesWatched": 64,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 55.25,
+   "subscribersGained": 1,
+   "likes": 6,
+   "comments": 1,
+   "shares": 0,
+   "titulo": "Vegetable pronunciation: say it in 3 parts",
+   "roteiro": "d055-vegetable"
+  },
+  {
    "video": "fNaf7WAxqIw",
    "views": 354,
    "estimatedMinutesWatched": 37,
@@ -341,10 +419,10 @@
   },
   {
    "video": "8vw991eiVgA",
-   "views": 338,
-   "estimatedMinutesWatched": 34,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 54.2,
+   "views": 342,
+   "estimatedMinutesWatched": 35,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 55.09,
    "subscribersGained": 1,
    "likes": 4,
    "comments": 0,
@@ -379,6 +457,19 @@
    "roteiro": "d035-wednesday"
   },
   {
+   "video": "ajJE-hnVbFY",
+   "views": 296,
+   "estimatedMinutesWatched": 27,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 55.11000000000001,
+   "subscribersGained": 0,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "titulo": "Should have or should of? Write it right",
+   "roteiro": "d047-should-have"
+  },
+  {
    "video": "ocFxaELudgk",
    "views": 296,
    "estimatedMinutesWatched": 26,
@@ -405,21 +496,8 @@
    "roteiro": "d042-fewer-less"
   },
   {
-   "video": "ajJE-hnVbFY",
-   "views": 288,
-   "estimatedMinutesWatched": 27,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 55.45,
-   "subscribersGained": 0,
-   "likes": 5,
-   "comments": 1,
-   "shares": 0,
-   "titulo": "Should have or should of? Write it right",
-   "roteiro": "d047-should-have"
-  },
-  {
    "video": "_UujQn4MVe0",
-   "views": 259,
+   "views": 260,
    "estimatedMinutesWatched": 31,
    "averageViewDuration": 16,
    "averageViewPercentage": 44.14,
@@ -432,10 +510,10 @@
   },
   {
    "video": "5ZauS675rNQ",
-   "views": 253,
+   "views": 254,
    "estimatedMinutesWatched": 29,
    "averageViewDuration": 18,
-   "averageViewPercentage": 51.129999999999995,
+   "averageViewPercentage": 50.85999999999999,
    "subscribersGained": 1,
    "likes": 2,
    "comments": 1,
@@ -457,6 +535,19 @@
    "roteiro": "d036-doubt-question"
   },
   {
+   "video": "0rIDp76erY4",
+   "views": 233,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 61.15999999999999,
+   "subscribersGained": 0,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Advice or advices? Say it the right way",
+   "roteiro": "d053-advice-uncountable"
+  },
+  {
    "video": "1cnv5abG4dM",
    "views": 221,
    "estimatedMinutesWatched": 23,
@@ -468,19 +559,6 @@
    "shares": 0,
    "titulo": "Bring vs Take: it depends where you are",
    "roteiro": "d030-bring-take"
-  },
-  {
-   "video": "0rIDp76erY4",
-   "views": 220,
-   "estimatedMinutesWatched": 32,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 61.809999999999995,
-   "subscribersGained": 0,
-   "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Advice or advices? Say it the right way",
-   "roteiro": "d053-advice-uncountable"
   },
   {
    "video": "oJZw0avoXBs",
@@ -548,6 +626,19 @@
    "roteiro": "d023-remember-remind"
   },
   {
+   "video": "TeokYL-Lc68",
+   "views": 177,
+   "estimatedMinutesWatched": 24,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 56.28999999999999,
+   "subscribersGained": 1,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Late or lately? Do not mix them up",
+   "roteiro": "d065-late-lately"
+  },
+  {
    "video": "E4ZajsMKfQI",
    "views": 168,
    "estimatedMinutesWatched": 20,
@@ -559,97 +650,6 @@
    "shares": 0,
    "titulo": "Listen vs Hear: the real difference",
    "roteiro": "d024-listen-hear"
-  },
-  {
-   "video": "o9i0UJ_RHlY",
-   "views": 156,
-   "estimatedMinutesWatched": 15,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 63.24999999999999,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Depend on or depend of? Say it right",
-   "roteiro": "d011-depend-on"
-  },
-  {
-   "video": "uTBY5LLdDB8",
-   "views": 155,
-   "estimatedMinutesWatched": 22,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 60.6,
-   "subscribersGained": 0,
-   "likes": 6,
-   "comments": 1,
-   "shares": 0,
-   "titulo": "Say no politely in English: easy phrases",
-   "roteiro": "d031-say-no-politely"
-  },
-  {
-   "video": "iTogExVhU_A",
-   "views": 149,
-   "estimatedMinutesWatched": 16,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 58.01,
-   "subscribersGained": 1,
-   "likes": 3,
-   "comments": 1,
-   "shares": 0,
-   "titulo": "Used to vs Would: when “would” is wrong",
-   "roteiro": "d008-used-to"
-  },
-  {
-   "video": "FYnWumaFgH0",
-   "views": 136,
-   "estimatedMinutesWatched": 23,
-   "averageViewDuration": 39,
-   "averageViewPercentage": 114.03000000000002,
-   "subscribersGained": 1,
-   "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Everyone is or are? Quick answer",
-   "roteiro": "d034-everyone-is"
-  },
-  {
-   "video": "u3lMHoKrlp8",
-   "views": 129,
-   "estimatedMinutesWatched": 76,
-   "averageViewDuration": 79,
-   "averageViewPercentage": 46.15,
-   "subscribersGained": 0,
-   "likes": 4,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Você fala ERRADO essas 5 palavras em inglês 😬 (comfortable?)",
-   "roteiro": "ep004-pronuncia"
-  },
-  {
-   "video": "PrWpyZMHs4k",
-   "views": 110,
-   "estimatedMinutesWatched": 12,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 46.13,
-   "subscribersGained": 0,
-   "likes": 1,
-   "comments": 1,
-   "shares": 0,
-   "titulo": "Until vs By: say your deadline right",
-   "roteiro": "d006-until-by"
-  },
-  {
-   "video": "cGLB4QY70hE",
-   "views": 110,
-   "estimatedMinutesWatched": 10,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 41.24,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "HUNGRY or ANGRY? Don't drop the H",
-   "roteiro": "d052-hungry-angry"
   }
  ],
  "dias": [
@@ -1117,15 +1117,57 @@
   },
   {
    "day": "2026-12-17",
-   "views": 830,
+   "views": 828,
    "subscribersGained": 2,
-   "estimatedMinutesWatched": 152
+   "estimatedMinutesWatched": 151
   },
   {
    "day": "2026-12-18",
-   "views": 676,
+   "views": 674,
    "subscribersGained": 1,
    "estimatedMinutesWatched": 147
+  },
+  {
+   "day": "2026-12-19",
+   "views": 1248,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 239
+  },
+  {
+   "day": "2026-12-20",
+   "views": 830,
+   "subscribersGained": 2,
+   "estimatedMinutesWatched": 145
+  },
+  {
+   "day": "2026-12-21",
+   "views": 927,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 145
+  },
+  {
+   "day": "2026-12-22",
+   "views": 486,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 176
+  },
+  {
+   "day": "2026-12-23",
+   "views": 883,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 152
+  },
+  {
+   "day": "2026-12-24",
+   "views": 822,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 171
+  },
+  {
+   "day": "2026-12-25",
+   "views": 628,
+   "subscribersGained": 1,
+   "estimatedMinutesWatched": 125
   }
  ]
 }
