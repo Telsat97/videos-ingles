@@ -81,6 +81,23 @@ falso amigo de um só grupo de línguas; abrir com aviso, contexto ou número se
 parecer o mesmo vídeo com outra palavra (mesma abertura, mesma ordem de telas, mesmo estilo, mesmo tipo de frase),
 refaça. Diga na resposta final, para cada roteiro, o que o torna diferente dos vizinhos.
 
+**Vida na tela e voz natural (pedido do dono, 27/dez/2026: "o que mais atrapalha é o conteúdo robotizado e parecido"):**
+- **Personagens em cena:** em diálogo, mini-história e situação real, Mia e Leo FALAM (vozes `mia`/`leo`): o motor os
+  põe na tela, mexendo a boca, piscando e reagindo a cada tela. Use também `"lugar"` (cafe, mercado, rua, casa,
+  trabalho, viagem, estudio): monta balcão e objetos do lugar atrás deles. Shorts seguidos não abrem com a mesma
+  primeira tela no mesmo lugar (o validador barra).
+- **Vozes:** `mia` = `en-US-AvaMultilingualNeural` (rate -2%, pitch +2Hz) · `leo` = `en-US-BrianMultilingualNeural`
+  (rate -3%) · frase modelo `en` alterna Emma e Aria; nunca a mesma voz para dois personagens.
+- **Fala de gente:** interjeições e reações ("Wait... you fell?!", "Oh no!", "Phew! Okay."), frases curtas, pausas
+  com reticências; o narrador comenta, não lê regra. Nada de "Quick test" ou "Test first" toda vez.
+- **Abertura:** as 2 primeiras palavras faladas não repetem as de nenhum dos últimos 10 (o validador barra). Varie a
+  primeira imagem: personagem falando, placa, mensagem, teste, objeto do lugar.
+- **Texto grande:** no máximo ~22 caracteres por linha quando der; o motor aumenta a letra sozinho.
+- **Som:** cada estilo tem sua trilha de fundo e sua transição de entrada (o motor cuida); o fim varia entre quiz,
+  piada da Mia/Leo, pergunta para comentar e "Your turn" sem resposta.
+- **Teste final:** `python tools/grade.py` mostra os 9 últimos Shorts lado a lado. Se parecerem o mesmo vídeo,
+  o próximo é refeito antes de ir ao ar.
+
 ## 4. Fila infantil (formato "kids", desenho 3D, só Drive → TikTok/Facebook)
 Copie a estrutura de serie-ingles/kids/fila/k002-partes-do-corpo.json (ou de kids/publicados/): formato "kids";
 intro → 5 cenas de palavra (emoji em `imagem`, `en`, `pt`, falas com `mostra` objeto/palavra e a pausa `repita`)

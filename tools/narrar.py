@@ -174,6 +174,13 @@ def conferir_sequencia(arquivos: list[Path]) -> list[str]:
             for campo, padrao in (("formato_teste", "dica"), ("estilo", "quente")):
                 if r.get(campo, padrao) == ant.get(campo, padrao):
                     erros.append(f"{a.name}: mesmo {campo} ({r.get(campo, padrao)}) do Short anterior ({seq[i - 1][0].name})")
+        # A primeira frase e a primeira tela decidem se a pessoa passa o Short: não repetir a abertura dos últimos 10.
+        abre = lambda x: " ".join(re.sub(r"[^\w\s]", "", next((f["texto"] for f in x["cenas"][0]["falas"] if f.get("texto")), "")).lower().split()[:2])
+        anteriores = {abre(x): b.name for b, x in seq[max(0, i - 10):i]}
+        if abre(r) and abre(r) in anteriores:
+            erros.append(f"{a.name}: abre com as mesmas palavras ({abre(r)!r}) de {anteriores[abre(r)]}; varie a primeira frase")
+        if ant is not None and ant["cenas"][0].get("visual") == r["cenas"][0].get("visual") and ant.get("lugar") == r.get("lugar"):
+            erros.append(f"{a.name}: primeira tela igual à do Short anterior (mesmo tipo de cena e mesmo lugar); varie")
         linhas = {l.strip() for _, x in seq[max(0, i - 10):i] for l in x["post"]["descricao"].splitlines() if len(l.strip()) > 25}
         rep = [l for l in r["post"]["descricao"].splitlines() if l.strip() in linhas]
         if rep:
@@ -326,7 +333,7 @@ async def main(proj: Path, gravar_registro: bool) -> None:
         **{k: roteiro[k] for k in ("slug", "episodio", "titulo")},
         "formato": roteiro.get("formato", "episodio"),
         "tema": roteiro.get("tema", roteiro["titulo"]),
-        **{k: roteiro[k] for k in ("nivel", "serie", "ep", "capa", "personagens", "estilo") if k in roteiro},
+        **{k: roteiro[k] for k in ("nivel", "serie", "ep", "capa", "personagens", "estilo", "lugar") if k in roteiro},
         "cenario": roteiro.get("cenario", []),
         "duracao": round(t, 3),
         "audio": f"{nome}/audio/narracao.wav",

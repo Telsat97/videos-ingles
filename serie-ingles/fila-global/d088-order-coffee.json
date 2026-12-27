@@ -25,21 +25,29 @@
       "voz": "en-US-AndrewMultilingualNeural",
       "rate": "-4%"
     },
-    "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+    "mia": {
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
+    },
+    "leo": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "erro",
-      "grande": "☕ At the counter:\n\"Give me a coffee.\"",
+      "grande": "Leo: Give me\na coffee. ☕",
       "falas": [
         {
           "voz": "narr",
-          "texto": "You are at a café. You say: give me a coffee. Is that OK?",
-          "mostra": "grande"
+          "texto": "Leo is at the counter."
+        },
+        {
+          "voz": "leo",
+          "texto": "Give me a coffee."
         }
       ]
     },
@@ -50,32 +58,32 @@
       "pequeno": "+ please",
       "falas": [
         {
-          "voz": "narr",
-          "texto": "It is correct, but it can sound a bit rude.",
-          "mostra": "grande"
+          "voz": "mia",
+          "texto": "Oh. Okay..."
         },
         {
           "voz": "narr",
-          "texto": "In a café, start with can I have. It sounds friendly.",
-          "mostra": "pequeno"
+          "texto": "It is correct, but it can sound a bit rude."
+        },
+        {
+          "voz": "narr",
+          "texto": "In a café, start with can I have. It sounds friendly."
         }
       ]
     },
     {
       "tipo": "tela",
       "visual": "certo",
-      "grande": "Can I have a\ncoffee, please?",
+      "grande": "Leo: Can I have a\ncoffee, please?",
       "pequeno": "Could I get a small latte, please?",
       "falas": [
         {
-          "voz": "en",
-          "texto": "Can I have a coffee, please?",
-          "mostra": "grande"
+          "voz": "leo",
+          "texto": "Can I have a coffee, please?"
         },
         {
-          "voz": "en",
-          "texto": "Could I get a small latte, please?",
-          "mostra": "pequeno"
+          "voz": "mia",
+          "texto": "Of course! Anything else?"
         }
       ]
     },
@@ -95,9 +103,8 @@
           "mostra": "suavez"
         },
         {
-          "voz": "en",
-          "texto": "Can I have a tea, please?",
-          "mostra": "pequeno"
+          "voz": "leo",
+          "texto": "Can I have a tea, please?"
         }
       ]
     },
@@ -121,5 +128,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "cafe"
 }

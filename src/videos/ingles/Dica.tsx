@@ -3,6 +3,8 @@ import React from 'react';
 import {AbsoluteFill, Easing, interpolate, Sequence, spring, staticFile, useVideoConfig} from 'remotion';
 import {clamp, Ilustracao, useT} from './comuns';
 import {COR, TEXTO, TITULO} from './tema';
+import {Personagem, type Expressao, type Palavra} from './Personagem';
+import {CENARIO, PERSONAGENS, quem} from './Podcast';
 import {momento, type Cena, type Episodio as Ep, type Fala} from './tipos';
 
 // Micro-Short global ("dica"): uma ideia por tela em tela cheia, corte seco entre telas, cor de fundo
@@ -85,12 +87,12 @@ const SFX: Record<NonNullable<Cena['visual']>, string> = {erro: 'erro', certo: '
 // Tamanho que faz o texto caber em até 3 linhas na largura útil (zona segura: x 64-900).
 const tamanho = (texto: string, max: number) => {
   const maiorLinha = Math.max(...texto.split('\n').map((l) => l.length));
-  const porLargura = 820 / (Math.min(maiorLinha, 18) * 0.56);
+  const porLargura = 860 / (Math.max(maiorLinha, 8) * 0.55);
   const linhas = Math.ceil(texto.length / 18);
   return Math.min(max, porLargura, linhas > 2 ? 104 : max);
 };
 
-const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]}> = ({cena, estilo, falantes}) => {
+const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]; elenco: boolean; lugar?: string}> = ({cena, estilo, falantes, elenco, lugar}) => {
   const {t, frame, fps} = useT();
   const v = cena.visual ?? 'regra';
   const p = cores(estilo, v);
@@ -102,20 +104,30 @@ const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]}> = ({cena
   const mSelo = spring({frame: frame - Math.round(cena.inicio * fps), fps, config: {damping: 11, stiffness: 220}});
   const mP = tPequeno === null ? 0 : spring({frame: frame - Math.round(tPequeno * fps), fps, config: {damping: 14}});
   // Zoom de impacto na entrada da tela + câmera que nunca para (deriva lenta).
-  const punch = interpolate(t, [cena.inicio, cena.inicio + 0.2], [1.12, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  const punch = interpolate(t, [cena.inicio, cena.inicio + 0.2], [estilo && estilo !== 'quente' ? 1 : 1.12, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  // Transição de entrada própria de cada estilo (quente: zoom; caderno: página que desliza; lousa: giz que revela;
+  // noite: surge do escuro; chat: sobe como mensagem nova).
+  const ent = interpolate(t, [cena.inicio, cena.inicio + 0.28], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  const entrada: React.CSSProperties =
+    estilo === 'caderno' ? {transform: `translateX(${(1 - ent) * 1080}px) rotate(${(1 - ent) * 4}deg)`}
+    : estilo === 'lousa' ? {clipPath: `inset(0 ${(1 - ent) * 100}% 0 0)`}
+    : estilo === 'noite' ? {opacity: ent, transform: `scale(${0.92 + 0.08 * ent})`}
+    : estilo === 'chat' ? {transform: `translateY(${(1 - ent) * 500}px)`, opacity: ent}
+    : {};
   const deriva = 1 + 0.035 * interpolate(t, [cena.inicio, cena.fim], [0, 1], clamp);
   // Tremida curta quando o erro aparece.
   const dtErro = t - tGrande;
   const treme = v === 'erro' && dtErro >= 0 && dtErro < 0.35 ? 14 * (1 - dtErro / 0.35) : 0;
   const risco = v === 'erro' ? interpolate(t, [tGrande + 0.35, tGrande + 0.7], [0, 100], clamp) : 0;
   const grande = cena.grande ?? '';
-  const fs = tamanho(grande, v === 'quiz' ? 96 : 132);
+  const fs = tamanho(grande, elenco ? 104 : v === 'quiz' ? 112 : 140);
   const balao = estilo === 'chat' ? /^([A-Z][a-z]+):/.exec(grande)?.[1] : undefined;
 
   return (
     <AbsoluteFill style={{background: p.fundo, overflow: 'hidden'}}>
       {/* fundo de cada estilo (sem blur por quadro: render leve) */}
       <Fundo estilo={estilo} p={p} />
+      {lugar && <Lugar lugar={lugar} elenco={elenco} />}
       <AbsoluteFill
         style={{
           transform: `scale(${punch * deriva}) translate(${treme * Math.sin(frame * 2.3)}px, ${treme * Math.cos(frame * 3.1)}px)`,
@@ -124,12 +136,12 @@ const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]}> = ({cena
       >
         <div
           style={{
-            position: 'absolute', left: 64, right: 180, top: 410, height: 860, display: 'flex', flexDirection: 'column',
-            alignItems: 'center', justifyContent: 'center', gap: 34,
+            position: 'absolute', left: 56, right: 150, top: elenco ? 420 : 410, height: elenco ? 420 : 860, display: 'flex', flexDirection: 'column',
+            alignItems: 'center', justifyContent: 'center', gap: elenco ? 20 : 34, ...entrada,
           }}
         >
           <div style={{transform: `scale(${mSelo}) rotate(${6 * Math.sin(t * 2)}deg)`}}>
-            <Ilustracao emoji={p.selo} tam={210} />
+            <Ilustracao emoji={p.selo} tam={elenco ? 96 : 190} />
           </div>
           {balao ? (
             <div style={{width: '100%', display: 'flex', flexDirection: 'column', opacity: interpolate(mG, [0, 0.3], [0, 1], clamp),
@@ -153,7 +165,7 @@ const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]}> = ({cena
           {cena.pequeno && (
             <div
               style={{
-                fontFamily: TEXTO, fontWeight: 800, fontSize: 58, lineHeight: 1.2, color: p.destaque, textAlign: 'center',
+                fontFamily: TEXTO, fontWeight: 800, fontSize: 66, lineHeight: 1.2, color: p.destaque, textAlign: 'center',
                 whiteSpace: 'pre-line', opacity: mP, transform: `translateY(${(1 - mP) * 40}px)`,
               }}
             >
@@ -209,7 +221,7 @@ const Pausa: React.FC<{cena: Cena}> = ({cena}) => {
 };
 
 // Legenda grande em blocos de até 4 palavras (nunca uma palavra solta), na faixa y 1270-1450.
-const Legenda: React.FC<{falas: Fala[]; claro?: boolean}> = ({falas, claro}) => {
+const Legenda: React.FC<{falas: Fala[]; claro?: boolean; baixo?: boolean}> = ({falas, claro, baixo}) => {
   const {t, frame, fps} = useT();
   const fala = falas.find((f) => f.palavras?.length && t >= f.palavras[0].s - 0.05 && t < f.fim);
   if (!fala?.palavras) return null;
@@ -224,7 +236,7 @@ const Legenda: React.FC<{falas: Fala[]; claro?: boolean}> = ({falas, claro}) => 
   const bloco = [...blocos].reverse().find((b) => b.length && t >= b[0].s - 0.05) ?? blocos[0];
   const modelo = fala.voz === 'en'; // a voz nativa (frase-modelo) ganha cor própria
   return (
-    <div style={{position: 'absolute', left: 64, right: 180, top: 1290, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '8px 18px'}}>
+    <div style={{position: 'absolute', left: 64, right: 180, top: baixo ? 1420 : 1290, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '8px 18px'}}>
       {bloco.map((p) => {
         const dita = t >= p.s;
         const ativa = dita && t <= p.e + 0.08;
@@ -233,7 +245,7 @@ const Legenda: React.FC<{falas: Fala[]; claro?: boolean}> = ({falas, claro}) => 
           <span
             key={p.s}
             style={{
-              fontFamily: TEXTO, fontWeight: 900, fontSize: 80, lineHeight: 1.1, padding: '0 10px', borderRadius: 14,
+              fontFamily: TEXTO, fontWeight: 900, fontSize: 88, lineHeight: 1.1, padding: '0 10px', borderRadius: 14,
               color: ativa || claro ? COR.tinta : '#FFFFFF', background: ativa ? (modelo ? '#38E39A' : COR.amarelo) : 'transparent',
               WebkitTextStroke: ativa || claro ? undefined : '3px rgba(0,0,0,.55)', opacity: dita ? 1 : 0,
               transform: `scale(${dita ? 0.85 + 0.15 * pop : 0.85})`,
@@ -284,6 +296,78 @@ const Progresso: React.FC<{ep: Ep; claro?: boolean}> = ({ep, claro}) => {
   );
 };
 
+// Lugar real da cena (café, mercado, rua, casa, trabalho, viagem): um cenário montado atrás de Mia e Leo,
+// com chão/balcão na cor do lugar e objetos do lugar dos dois lados (não marca-d'água: fazem parte da cena).
+const CHAO: Record<string, string> = {
+  cafe: '#8A5A3B', mercado: '#3F8F6B', rua: '#5B6B7F', casa: '#9C6FA8', trabalho: '#4F7584', viagem: '#3D7FA8', estudio: '#3B4677',
+};
+const Lugar: React.FC<{lugar: string; elenco: boolean}> = ({lugar, elenco}) => {
+  const {t} = useT();
+  const c = CENARIO[lugar];
+  if (!c) return null;
+  const props = [
+    {e: c.emojis[0], x: -10, y: 900, tam: 150}, {e: c.emojis[1], x: 890, y: 860, tam: 150},
+    {e: c.emojis[2], x: 10, y: 1150, tam: 120}, {e: c.emojis[3], x: 900, y: 1140, tam: 120},
+  ];
+  return (
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      {elenco && (
+        <div style={{position: 'absolute', left: -40, right: -40, top: 1250, height: 150, borderRadius: '40px 40px 0 0',
+          background: `linear-gradient(180deg, ${CHAO[lugar] ?? '#555'}, ${CHAO[lugar] ?? '#555'}cc)`,
+          boxShadow: '0 -8px 0 rgba(0,0,0,.18) inset'}} />
+      )}
+      {props.map((q, i) => (
+        <div key={i} style={{position: 'absolute', left: q.x, top: q.y + 8 * Math.sin(t * 1.2 + i), opacity: elenco ? 1 : 0.35,
+          transform: `rotate(${5 * Math.sin(t * 0.8 + i)}deg)`}}>
+          <Ilustracao emoji={q.e} tam={q.tam} />
+        </div>
+      ))}
+    </AbsoluteFill>
+  );
+};
+
+// Mia e Leo em cena (diálogo, mini-história, situação real): mexem a boca com a fala, piscam, respiram e reagem
+// a cada tela (erro → confiante, bônus → surpresa, regra → pensando, certo → feliz, quiz → curioso).
+const REACAO: Record<NonNullable<Cena['visual']>, [Expressao, Expressao]> = {
+  erro: ['feliz', 'neutro'], bonus: ['surpreso', 'surpreso'], regra: ['confuso', 'confuso'], certo: ['feliz', 'feliz'],
+  vez: ['feliz', 'feliz'], quiz: ['confuso', 'feliz'],
+};
+const Elenco: React.FC<{ep: Ep}> = ({ep}) => {
+  const {t} = useT();
+  const ids = ['mia', 'leo'] as const;
+  const dados = React.useMemo(() => {
+    const pal: Record<string, Palavra[]> = {mia: [], leo: []};
+    const exp: Record<string, {t: number; e: Expressao}[]> = {mia: [], leo: []};
+    for (const c of ep.cenas) {
+      const falam = new Set(c.falas.filter((f) => f.voz && f.voz !== 'narr' && f.voz !== 'en').map((f) => quem(f.voz)));
+      for (const id of ids) exp[id].push({t: c.inicio, e: REACAO[c.visual ?? 'regra'][falam.has(id) ? 0 : 1]});
+      for (const f of c.falas) if (f.voz && f.voz !== 'narr' && f.voz !== 'en' && f.palavras) pal[quem(f.voz)].push(...f.palavras);
+    }
+    return {pal, exp};
+  }, [ep]);
+  const fala = ep.cenas.flatMap((c) => c.falas).find((f) => f.palavras?.length && t >= f.inicio && t < f.fim);
+  const ativo = fala && fala.voz !== 'narr' && fala.voz !== 'en' ? quem(fala.voz) : null;
+  return (
+    <>
+      {ids.map((id) => {
+        const p = PERSONAGENS[id];
+        const x = id === 'mia' ? 330 : 700;
+        const foco = ativo === id;
+        return (
+          <React.Fragment key={id}>
+            <Personagem id={id} visual={p.visual} palavras={dados.pal[id]} expressoes={dados.exp[id]}
+              olhar={id === 'mia' ? 1 : -1} x={x} y={1040} escala={foco ? 1.12 : 1.02} />
+            <div style={{position: 'absolute', left: x - 90, top: 1290, width: 180, textAlign: 'center', fontFamily: TITULO,
+              fontWeight: 700, fontSize: 44, color: '#fff', background: p.cor, borderRadius: 999, opacity: foco ? 1 : 0.7}}>
+              {p.nome}
+            </div>
+          </React.Fragment>
+        );
+      })}
+    </>
+  );
+};
+
 // capa=true: quadro para a capa do Short (sem legenda; ver tools/produzir.py).
 export const Dica: React.FC<{ep: Ep; formato?: 'horizontal' | 'vertical'; capa?: boolean}> = ({ep, capa}) => {
   const {fps} = useVideoConfig();
@@ -292,15 +376,18 @@ export const Dica: React.FC<{ep: Ep; formato?: 'horizontal' | 'vertical'; capa?:
   const atual = ep.cenas.findIndex((c, i) => frame >= (i === 0 ? 0 : f(c.inicio)) && (i === ep.cenas.length - 1 || frame < f(c.fim)));
   const cena = ep.cenas[Math.max(0, atual)];
   const claro = !!(ep.estilo && ESTILOS[ep.estilo]?.claro);
+  const elenco = ep.cenas.some((c) => c.falas.some((f) => f.voz === 'mia' || f.voz === 'leo'));
   const falantes = [...new Set(ep.cenas.map((c) => /^([A-Z][a-z]+):/.exec(c.grande ?? '')?.[1]).filter((x): x is string => !!x))];
   return (
     <AbsoluteFill style={{background: '#000'}}>
       {/* A primeira tela "começa" 0,4 s antes do vídeo: no quadro 0 o gancho já está inteiro na tela. */}
-      <Tela cena={atual <= 0 ? {...cena, inicio: -0.4} : cena} estilo={ep.estilo} falantes={falantes} />
+      <Tela cena={atual <= 0 ? {...cena, inicio: -0.4} : cena} estilo={ep.estilo} falantes={falantes} elenco={elenco} lugar={ep.lugar} />
+      {elenco && <Elenco ep={ep} />}
       <Tema texto={ep.tema ?? ep.titulo} dia={Number(/^d(\d+)-/.exec(ep.slug)?.[1]) || null} />
       <Progresso ep={ep} claro={claro} />
-      {!capa && <Legenda falas={cena.falas} claro={claro} />}
+      {!capa && <Legenda falas={cena.falas} claro={claro} baixo={elenco} />}
       <Audio src={staticFile(ep.audio)} />
+      {ep.estilo && <Audio src={staticFile(`_sfx/musica-${ep.estilo}.wav`)} loop volume={0.07} />}
       {ep.cenas.map((c, i) => (
         <Sequence key={`sfx${i}`} from={f(c.visual === 'erro' ? c.inicio : momento(c, 'grande') ?? c.inicio)} durationInFrames={f(1)} layout="none">
           <Audio src={staticFile(`_sfx/${SFX[c.visual ?? 'regra']}.wav`)} volume={c.visual === 'erro' ? 0.5 : 0.32} />

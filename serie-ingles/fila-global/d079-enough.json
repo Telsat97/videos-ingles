@@ -27,8 +27,8 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
@@ -142,5 +142,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "rua"
 }

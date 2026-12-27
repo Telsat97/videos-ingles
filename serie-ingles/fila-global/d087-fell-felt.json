@@ -26,12 +26,13 @@
       "rate": "-4%"
     },
     "mia": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-6%"
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
     },
     "leo": {
-      "voz": "en-US-GuyNeural",
-      "rate": "-6%"
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
     }
   },
   "cenas": [
@@ -54,7 +55,7 @@
       "falas": [
         {
           "voz": "mia",
-          "texto": "You fell? Oh no! Are you hurt?",
+          "texto": "Wait... you fell?! Oh no! Are you hurt?",
           "mostra": "grande"
         }
       ]
@@ -90,7 +91,7 @@
         },
         {
           "voz": "mia",
-          "texto": "Phew! Feel better!",
+          "texto": "Phew! Okay. Feel better!",
           "mostra": "pequeno"
         }
       ]
@@ -137,5 +138,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "casa"
 }

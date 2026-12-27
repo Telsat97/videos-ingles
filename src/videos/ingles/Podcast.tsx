@@ -9,15 +9,15 @@ import type {CardPodcast, Cena, Episodio as Ep, Fala} from './tipos';
 // English Mistake Fix Podcast (16:9, semanal): Mia e Leo conversam num estúdio ilustrado; o painel da direita mostra
 // o card da vez (palavra, erro, frase para repetir, quiz); legenda grande embaixo. Ver serie-ingles/podcast/FORMATO.md.
 
-const PERSONAGENS: Record<'mia' | 'leo', {nome: string; cor: string; visual: Visual; x: number}> = {
+export const PERSONAGENS: Record<'mia' | 'leo', {nome: string; cor: string; visual: Visual; x: number}> = {
   mia: {nome: 'Mia', cor: COR.coral, x: 300,
     visual: {pele: '#F2C6A0', cabelo: '#5B2E1F', roupa: COR.coral, detalhe: '#FFFFFF', contorno: '#2A1B14', cabeloLongo: true}},
   leo: {nome: 'Leo', cor: COR.azul, x: 680,
     visual: {pele: '#C98E64', cabelo: '#1E1E28', roupa: '#2F4B7C', detalhe: COR.amarelo, contorno: '#1A1410'}},
 };
-const quem = (voz?: string) => (voz?.startsWith('leo') ? 'leo' : 'mia');
+export const quem = (voz?: string) => (voz?.startsWith('leo') ? 'leo' : 'mia');
 
-const CENARIO: Record<string, {fundo: [string, string]; emojis: string[]}> = {
+export const CENARIO: Record<string, {fundo: [string, string]; emojis: string[]}> = {
   estudio: {fundo: ['#1D2340', '#2C3566'], emojis: ['🎙️', '🎧', '📚', '💬']},
   cafe: {fundo: ['#3A2418', '#6B4128'], emojis: ['☕', '🥐', '🍰', '🧁']},
   mercado: {fundo: ['#16382C', '#24604A'], emojis: ['🛒', '🍎', '🥖', '🧀']},

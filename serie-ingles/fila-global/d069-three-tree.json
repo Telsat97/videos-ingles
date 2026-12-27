@@ -27,12 +27,13 @@
       "rate": "-4%"
     },
     "leo": {
-      "voz": "en-US-GuyNeural",
-      "rate": "-6%"
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
     },
     "mia": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-6%"
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
     }
   },
   "cenas": [
@@ -138,5 +139,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "mercado"
 }

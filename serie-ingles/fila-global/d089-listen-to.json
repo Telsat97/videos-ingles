@@ -26,15 +26,15 @@
       "rate": "-4%"
     },
     "en": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-8%"
+      "voz": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%"
     }
   },
   "cenas": [
     {
       "tipo": "tela",
       "visual": "quiz",
-      "grande": "I listen ___\nmusic every day. 🎧",
+      "grande": "🎧 Headphones on!\nI listen ___\nmusic every day.",
       "opcoes": [
         "to",
         "(no word)"
@@ -42,7 +42,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Quick test. A or B? Three seconds.",
+          "texto": "Headphones on! One word is missing. A or B?",
           "mostra": "grande"
         },
         {
@@ -128,5 +128,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "casa"
 }

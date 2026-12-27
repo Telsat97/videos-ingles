@@ -27,12 +27,13 @@
       "rate": "-4%"
     },
     "mia": {
-      "voz": "en-US-AvaNeural",
-      "rate": "-6%"
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-2%",
+      "pitch": "+2Hz"
     },
     "leo": {
-      "voz": "en-US-GuyNeural",
-      "rate": "-6%"
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-3%"
     }
   },
   "cenas": [
@@ -150,5 +151,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lugar": "viagem"
 }
