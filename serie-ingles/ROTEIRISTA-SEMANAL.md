@@ -93,6 +93,7 @@ refaça. Diga na resposta final, para cada roteiro, o que o torna diferente dos 
 - **Abertura:** as 2 primeiras palavras faladas não repetem as de nenhum dos últimos 10 (o validador barra). Varie a
   primeira imagem: personagem falando, placa, mensagem, teste, objeto do lugar.
 - **Texto grande:** no máximo ~22 caracteres por linha quando der; o motor aumenta a letra sozinho.
+- **Estilos aprovados pelo dono (27/dez/2026):** quente, caderno, lousa, noite e chat, em rodízio.
 - **Som:** cada estilo tem sua trilha de fundo e sua transição de entrada (o motor cuida); o fim varia entre quiz,
   piada da Mia/Leo, pergunta para comentar e "Your turn" sem resposta.
 - **Teste final:** `python tools/grade.py` mostra os 9 últimos Shorts lado a lado. Se parecerem o mesmo vídeo,

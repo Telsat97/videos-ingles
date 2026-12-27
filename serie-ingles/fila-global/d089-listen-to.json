@@ -46,7 +46,7 @@
           "mostra": "grande"
         },
         {
-          "pausa": 3.0,
+          "pausa": 2.5,
           "mostra": "opcoes"
         }
       ]
@@ -94,11 +94,11 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Your turn. Your friend is talking. Finish the sentence.",
+          "texto": "Your turn. Your friend is talking.",
           "mostra": "grande"
         },
         {
-          "pausa": 2.6,
+          "pausa": 2.2,
           "mostra": "suavez"
         },
         {
@@ -119,7 +119,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Harder one. Comment A or B! Not sure? Watch the rule again.",
+          "texto": "Harder one. Comment A or B!",
           "mostra": "grande"
         },
         {

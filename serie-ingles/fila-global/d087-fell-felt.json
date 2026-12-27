@@ -108,7 +108,7 @@
           "mostra": "grande"
         },
         {
-          "pausa": 2.6,
+          "pausa": 2.2,
           "mostra": "suavez"
         },
         {
@@ -129,7 +129,7 @@
       "falas": [
         {
           "voz": "narr",
-          "texto": "Which word? Comment A or B! Mia gave you the clue.",
+          "texto": "Which word? Comment A or B!",
           "mostra": "grande"
         },
         {
