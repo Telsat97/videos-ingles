@@ -132,7 +132,7 @@ def registrar(roteiro: dict) -> None:
 
 # Shorts globais (dNNN): regras da auditoria de monetização de 27/dez/2026 (conteúdo repetitivo). Ver
 # serie-ingles/ROTEIRISTA-SEMANAL.md, seção 3.
-FORMATOS_GLOBAIS = {"quiz-primeiro", "mini-historia", "dialogo", "situacao-real", "dica"}
+FORMATOS_GLOBAIS = {"quiz-primeiro", "mini-historia", "dialogo", "situacao-real", "dica", "frase-que-melhora"}
 ESTILOS_GLOBAIS = {"quente", "caderno", "lousa", "noite", "chat"}
 
 
