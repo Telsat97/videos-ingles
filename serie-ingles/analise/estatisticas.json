@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-27",
+ "gerado": "2026-12-28",
  "videos": [
   {
    "video": "L2w1BIbwklI",
-   "views": 25443,
-   "estimatedMinutesWatched": 7958,
+   "views": 25657,
+   "estimatedMinutesWatched": 8022,
    "averageViewDuration": 43,
    "averageViewPercentage": 70.7,
    "subscribersGained": 9,
    "likes": 81,
    "comments": 2,
-   "shares": 33,
+   "shares": 34,
    "titulo": "Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar",
    "roteiro": ""
   },
@@ -158,6 +158,19 @@
    "roteiro": "d019-comfortable"
   },
   {
+   "video": "LIwmC5Nwx_w",
+   "views": 679,
+   "estimatedMinutesWatched": 142,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 56.49999999999999,
+   "subscribersGained": 0,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Me too or me neither? Quick test",
+   "roteiro": "d064-me-too-neither"
+  },
+  {
    "video": "9m2zi8hmQJY",
    "views": 663,
    "estimatedMinutesWatched": 85,
@@ -197,24 +210,11 @@
    "roteiro": "d016-people-are"
   },
   {
-   "video": "LIwmC5Nwx_w",
-   "views": 591,
-   "estimatedMinutesWatched": 123,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 55.88999999999999,
-   "subscribersGained": 0,
-   "likes": 5,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Me too or me neither? Quick test",
-   "roteiro": "d064-me-too-neither"
-  },
-  {
    "video": "qbXy_xex9YM",
-   "views": 581,
-   "estimatedMinutesWatched": 69,
+   "views": 585,
+   "estimatedMinutesWatched": 70,
    "averageViewDuration": 17,
-   "averageViewPercentage": 51.519999999999996,
+   "averageViewPercentage": 51.910000000000004,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -393,10 +393,10 @@
   },
   {
    "video": "DCA1m4ubI3k",
-   "views": 361,
-   "estimatedMinutesWatched": 64,
+   "views": 362,
+   "estimatedMinutesWatched": 65,
    "averageViewDuration": 23,
-   "averageViewPercentage": 55.25,
+   "averageViewPercentage": 55.43,
    "subscribersGained": 1,
    "likes": 6,
    "comments": 1,
@@ -419,7 +419,7 @@
   },
   {
    "video": "8vw991eiVgA",
-   "views": 342,
+   "views": 343,
    "estimatedMinutesWatched": 35,
    "averageViewDuration": 18,
    "averageViewPercentage": 55.09,
@@ -494,6 +494,19 @@
    "shares": 2,
    "titulo": "Fewer vs Less: the easy way to choose",
    "roteiro": "d042-fewer-less"
+  },
+  {
+   "video": "TeokYL-Lc68",
+   "views": 281,
+   "estimatedMinutesWatched": 38,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 52.64,
+   "subscribersGained": 1,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Late or lately? Do not mix them up",
+   "roteiro": "d065-late-lately"
   },
   {
    "video": "_UujQn4MVe0",
@@ -613,6 +626,19 @@
    "roteiro": ""
   },
   {
+   "video": "ulUuTAMjm9E",
+   "views": 195,
+   "estimatedMinutesWatched": 40,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 61.59,
+   "subscribersGained": 2,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Everyday or every day? One space matters",
+   "roteiro": "d067-everyday-every-day"
+  },
+  {
    "video": "F-0zvhewmhM",
    "views": 192,
    "estimatedMinutesWatched": 18,
@@ -624,32 +650,6 @@
    "shares": 0,
    "titulo": "Remember vs Remind: don't mix them up",
    "roteiro": "d023-remember-remind"
-  },
-  {
-   "video": "TeokYL-Lc68",
-   "views": 177,
-   "estimatedMinutesWatched": 24,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 56.28999999999999,
-   "subscribersGained": 1,
-   "likes": 5,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Late or lately? Do not mix them up",
-   "roteiro": "d065-late-lately"
-  },
-  {
-   "video": "E4ZajsMKfQI",
-   "views": 168,
-   "estimatedMinutesWatched": 20,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 55.09,
-   "subscribersGained": 0,
-   "likes": 3,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Listen vs Hear: the real difference",
-   "roteiro": "d024-listen-hear"
   }
  ],
  "dias": [
@@ -1159,7 +1159,7 @@
   },
   {
    "day": "2026-12-24",
-   "views": 822,
+   "views": 812,
    "subscribersGained": 0,
    "estimatedMinutesWatched": 171
   },
@@ -1168,6 +1168,12 @@
    "views": 628,
    "subscribersGained": 1,
    "estimatedMinutesWatched": 125
+  },
+  {
+   "day": "2026-12-26",
+   "views": 622,
+   "subscribersGained": 2,
+   "estimatedMinutesWatched": 140
   }
  ]
 }

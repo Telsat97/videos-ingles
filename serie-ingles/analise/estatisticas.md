@@ -1,10 +1,10 @@
-# Raio-X do canal (2026-12-27)
+# Raio-X do canal (2026-12-28)
 
-Desde 2026-10-01: **52,794 views**, **52 inscritos**, **191 h assistidas**. Números do YouTube Analytics (~2 dias de atraso).
+Desde 2026-10-01: **53,406 views**, **54 inscritos**, **193 h assistidas**. Números do YouTube Analytics (~2 dias de atraso).
 
 | Vídeo | Roteiro | Views | % assistido | Duração média | Inscritos | Likes | Coment. | Compart. |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar](https://youtu.be/L2w1BIbwklI) |  | 25,443 | 71% | 43 s | 9 | 81 | 2 | 33 |
+| [Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar](https://youtu.be/L2w1BIbwklI) |  | 25,657 | 71% | 43 s | 9 | 81 | 2 | 34 |
 | [I’m BORED or I’m BORING? Careful!](https://youtu.be/q4fL-4xXYyA) | d002-bored-boring | 1,296 | 43% | 16 s | 0 | 9 | 2 | 0 |
 | [Past tense ED pronunciation in 30 seconds](https://youtu.be/TCKxBjabcxw) | d007-ed-pronunciation | 1,116 | 49% | 16 s | 1 | 10 | 0 | 2 |
 | [Then vs Than: the spelling trap](https://youtu.be/slrv15GiB_I) | d029-then-than | 1,045 | 39% | 13 s | 0 | 4 | 0 | 0 |
@@ -16,11 +16,11 @@ Desde 2026-10-01: **52,794 views**, **52 inscritos**, **191 h assistidas**. Núm
 | [Say vs Tell: the easy rule to remember](https://youtu.be/wK7k0wDWQjw) | d014-say-tell | 868 | 59% | 19 s | 2 | 15 | 0 | 0 |
 | [Stop saying “explain me” in English](https://youtu.be/klChyOVxaKk) | d001-explain-it-to-me | 788 | 43% | 12 s | 0 | 8 | 1 | 1 |
 | [Comfortable pronunciation: stress the first part](https://youtu.be/vkwmEFJaW-A) | d019-comfortable | 787 | 45% | 18 s | 2 | 7 | 0 | 1 |
+| [Me too or me neither? Quick test](https://youtu.be/LIwmC5Nwx_w) | d064-me-too-neither | 679 | 56% | 22 s | 0 | 5 | 0 | 0 |
 | [HOW do you call this? or WHAT? Quick test](https://youtu.be/9m2zi8hmQJY) | d048-what-call | 663 | 55% | 17 s | 1 | 3 | 1 | 0 |
 | [Whose vs Who's: the 2-second test](https://youtu.be/zmTa4bRw-ZM) | d044-whose-whos | 661 | 37% | 12 s | 0 | 5 | 1 | 1 |
 | [People is or people are? Quick answer](https://youtu.be/Krf8Jxtjfn0) | d016-people-are | 611 | 62% | 23 s | 0 | 7 | 0 | 0 |
-| [Me too or me neither? Quick test](https://youtu.be/LIwmC5Nwx_w) | d064-me-too-neither | 591 | 56% | 22 s | 0 | 5 | 0 | 0 |
-| [Maybe vs may be: the easy test](https://youtu.be/qbXy_xex9YM) | d061-maybe-may-be | 581 | 52% | 17 s | 0 | 0 | 0 | 0 |
+| [Maybe vs may be: the easy test](https://youtu.be/qbXy_xex9YM) | d061-maybe-may-be | 585 | 52% | 17 s | 0 | 0 | 0 | 0 |
 | [Good vs well: say “speak English well”](https://youtu.be/RbrcJCYGQig) | d054-good-well | 566 | 37% | 12 s | 0 | 1 | 0 | 0 |
 | [Turn on the light, not “open the light”](https://youtu.be/fr-99zwbj-k) | d041-turn-on-light | 551 | 43% | 15 s | 0 | 5 | 0 | 1 |
 | [Its or it's? The easy test to use](https://youtu.be/4AySbzVcUl0) | d033-its-its | 532 | 50% | 18 s | 1 | 5 | 2 | 0 |
@@ -34,14 +34,15 @@ Desde 2026-10-01: **52,794 views**, **52 inscritos**, **191 h assistidas**. Núm
 | [Instead of very: 5 stronger words to use](https://youtu.be/Wvnv5nJxjPE) | d020-instead-of-very | 386 | 54% | 26 s | 3 | 9 | 0 | 0 |
 | [Married to or married with? Quick fix](https://youtu.be/RbnxpVJjxZw) | d009-married-to | 376 | 51% | 17 s | 1 | 3 | 0 | 2 |
 | [Rob vs Steal: which one takes the thing?](https://youtu.be/e5D0bO4QOMM) | d043-rob-steal | 374 | 52% | 18 s | 2 | 6 | 0 | 1 |
-| [Vegetable pronunciation: say it in 3 parts](https://youtu.be/DCA1m4ubI3k) | d055-vegetable | 361 | 55% | 23 s | 1 | 6 | 1 | 0 |
+| [Vegetable pronunciation: say it in 3 parts](https://youtu.be/DCA1m4ubI3k) | d055-vegetable | 362 | 55% | 23 s | 1 | 6 | 1 | 0 |
 | [Look, See or Watch? Use the right verb](https://youtu.be/fNaf7WAxqIw) | d021-look-see-watch | 354 | 55% | 20 s | 1 | 4 | 1 | 0 |
-| [Two years AGO or BEFORE two years? Quick test](https://youtu.be/8vw991eiVgA) | d045-ago | 342 | 55% | 18 s | 1 | 4 | 0 | 0 |
+| [Two years AGO or BEFORE two years? Quick test](https://youtu.be/8vw991eiVgA) | d045-ago | 343 | 55% | 18 s | 1 | 4 | 0 | 0 |
 | [I am agree or I agree? Quick fix](https://youtu.be/-9fYEq0YBQc) | d025-i-agree | 333 | 63% | 21 s | 1 | 10 | 0 | 0 |
 | [How to pronounce Wednesday: say it like this](https://youtu.be/c8Wf7RVpl3g) | d035-wednesday | 311 | 39% | 14 s | 0 | 2 | 0 | 0 |
 | [Should have or should of? Write it right](https://youtu.be/ajJE-hnVbFY) | d047-should-have | 296 | 55% | 17 s | 0 | 5 | 1 | 0 |
 | [She doesn't or she don't? Quick fix](https://youtu.be/ocFxaELudgk) | d040-she-doesnt | 296 | 45% | 15 s | 2 | 2 | 1 | 0 |
 | [Fewer vs Less: the easy way to choose](https://youtu.be/lqr1AdyKOAQ) | d042-fewer-less | 293 | 49% | 19 s | 0 | 6 | 0 | 2 |
+| [Late or lately? Do not mix them up](https://youtu.be/TeokYL-Lc68) | d065-late-lately | 281 | 53% | 20 s | 1 | 5 | 0 | 0 |
 | [Lose vs Loose: the spelling trap in English](https://youtu.be/_UujQn4MVe0) | d032-lose-loose | 260 | 44% | 16 s | 0 | 1 | 1 | 0 |
 | [I LOST the bus? Your friend hears something else](https://youtu.be/5ZauS675rNQ) | d049-miss-bus | 254 | 51% | 18 s | 1 | 2 | 1 | 0 |
 | [I have a doubt or a question? Say it right](https://youtu.be/lrOBz3XxK7g) | d036-doubt-question | 253 | 65% | 24 s | 1 | 1 | 0 | 0 |
@@ -51,30 +52,28 @@ Desde 2026-10-01: **52,794 views**, **52 inscritos**, **191 h assistidas**. Núm
 | [Make vs Do: the rule in 30 seconds](https://youtu.be/uB4TXWxpVsk) | d012-make-do | 205 | 45% | 14 s | 0 | 2 | 0 | 0 |
 | [Few vs A few: one tiny word, big change](https://youtu.be/NCo_SiOsUxw) | d027-few-a-few | 203 | 56% | 20 s | 0 | 4 | 0 | 0 |
 | [Everyday English Conversation Practice | A2 English Podcast | Ep. 1 — Mia's Busy Day](https://youtu.be/TJXaTda3ya8) |  | 196 | 16% | 213 s | 2 | 0 | 0 | 1 |
+| [Everyday or every day? One space matters](https://youtu.be/ulUuTAMjm9E) | d067-everyday-every-day | 195 | 62% | 24 s | 2 | 6 | 0 | 0 |
 | [Remember vs Remind: don't mix them up](https://youtu.be/F-0zvhewmhM) | d023-remember-remind | 192 | 44% | 16 s | 0 | 3 | 1 | 0 |
-| [Late or lately? Do not mix them up](https://youtu.be/TeokYL-Lc68) | d065-late-lately | 177 | 56% | 21 s | 1 | 5 | 0 | 0 |
-| [Listen vs Hear: the real difference](https://youtu.be/E4ZajsMKfQI) | d024-listen-hear | 168 | 55% | 21 s | 0 | 3 | 0 | 0 |
 
 ## Origem das views dos últimos Shorts
 
 | Roteiro | Formato | Estilo | Views | De onde vieram |
 |---|---|---|---:|---|
+| [d069-three-tree](https://youtu.be/RAJpQyQa6vY) | mini-historia | lousa | 0 | nenhuma view ainda |
 | [d068-job-work](https://youtu.be/pc01KSKEonY) | quiz-primeiro | quente | 0 | nenhuma view ainda |
-| [d067-everyday-every-day](https://youtu.be/ulUuTAMjm9E) | dica | quente | 0 | nenhuma view ainda |
+| [d067-everyday-every-day](https://youtu.be/ulUuTAMjm9E) | dica | quente | 195 | SHORTS 188, YT_SEARCH 7, NO_LINK_OTHER 0 |
 | [d066-meet-know](https://youtu.be/P68aVZmNBVI) | mini-historia | quente | 0 | nenhuma view ainda |
-| [d065-late-lately](https://youtu.be/TeokYL-Lc68) | dica | quente | 177 | SHORTS 167, YT_SEARCH 8, YT_OTHER_PAGE 2, NO_LINK_OTHER 0 |
-| [d064-me-too-neither](https://youtu.be/LIwmC5Nwx_w) | quiz-primeiro | quente | 591 | SHORTS 581, YT_SEARCH 10, NO_LINK_OTHER 0 |
-| [d063-take-a-photo](https://youtu.be/n8QclUvVaNk) | dica | quente | 164 | SHORTS 160, YT_SEARCH 4, NO_LINK_OTHER 0 |
-| [d062-dessert-desert](https://youtu.be/_GmRptBm5-4) | mini-historia | quente | 153 | SHORTS 139, YT_SEARCH 14, NO_LINK_OTHER 0 |
-| [d061-maybe-may-be](https://youtu.be/qbXy_xex9YM) | dica | quente | 583 | SHORTS 565, YT_SEARCH 14, YT_OTHER_PAGE 4, NO_LINK_OTHER 0 |
-| [d060-quiet-quite](https://youtu.be/7jBgSTfpRmM) | dica | quente | 7 | SHORTS 5, YT_SEARCH 2 |
-| [d059-ship-sheep](https://youtu.be/8i6GhmcdqEc) | dica | quente | 439 | SHORTS 423, YT_SEARCH 14, YT_OTHER_PAGE 2, NO_LINK_OTHER 0 |
+| [d065-late-lately](https://youtu.be/TeokYL-Lc68) | dica | quente | 281 | SHORTS 258, YT_SEARCH 20, YT_OTHER_PAGE 3, NO_LINK_OTHER 0 |
+| [d064-me-too-neither](https://youtu.be/LIwmC5Nwx_w) | quiz-primeiro | quente | 671 | SHORTS 656, YT_SEARCH 15, NO_LINK_OTHER 0 |
+| [d063-take-a-photo](https://youtu.be/n8QclUvVaNk) | dica | quente | 171 | SHORTS 167, YT_SEARCH 4, NO_LINK_OTHER 0 |
+| [d062-dessert-desert](https://youtu.be/_GmRptBm5-4) | mini-historia | quente | 153 | SHORTS 141, YT_SEARCH 12, NO_LINK_OTHER 0 |
+| [d061-maybe-may-be](https://youtu.be/qbXy_xex9YM) | dica | quente | 585 | SHORTS 565, YT_SEARCH 16, YT_OTHER_PAGE 4, NO_LINK_OTHER 0 |
+| [d060-quiet-quite](https://youtu.be/7jBgSTfpRmM) | dica | quente | 12 | YT_SEARCH 6, SHORTS 6 |
 
 ## Por dia
 
 | Dia | Views | Inscritos |
 |---|---:|---:|
-| 2026-12-12 | 512 | 2 |
 | 2026-12-13 | 1,166 | 1 |
 | 2026-12-14 | 807 | 1 |
 | 2026-12-15 | 602 | 0 |
@@ -86,5 +85,6 @@ Desde 2026-10-01: **52,794 views**, **52 inscritos**, **191 h assistidas**. Núm
 | 2026-12-21 | 927 | 1 |
 | 2026-12-22 | 486 | 0 |
 | 2026-12-23 | 883 | 0 |
-| 2026-12-24 | 822 | 0 |
+| 2026-12-24 | 812 | 0 |
 | 2026-12-25 | 628 | 1 |
+| 2026-12-26 | 622 | 2 |
