@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-28",
+ "gerado": "2026-12-30",
  "videos": [
   {
    "video": "L2w1BIbwklI",
-   "views": 25657,
-   "estimatedMinutesWatched": 8022,
+   "views": 26121,
+   "estimatedMinutesWatched": 8169,
    "averageViewDuration": 43,
    "averageViewPercentage": 70.7,
    "subscribersGained": 9,
-   "likes": 81,
+   "likes": 82,
    "comments": 2,
-   "shares": 34,
+   "shares": 36,
    "titulo": "Espelhar a tela do celular na central Multimídia do Fiat Pulse #som #espelhar",
    "roteiro": ""
   },
@@ -68,7 +68,7 @@
   },
   {
    "video": "UWwXOFrePeQ",
-   "views": 1021,
+   "views": 1022,
    "estimatedMinutesWatched": 93,
    "averageViewDuration": 15,
    "averageViewPercentage": 47.81,
@@ -107,10 +107,10 @@
   },
   {
    "video": "rC5Qx8fynk0",
-   "views": 868,
+   "views": 872,
    "estimatedMinutesWatched": 136,
    "averageViewDuration": 19,
-   "averageViewPercentage": 56.91,
+   "averageViewPercentage": 56.82000000000001,
    "subscribersGained": 1,
    "likes": 8,
    "comments": 0,
@@ -146,7 +146,7 @@
   },
   {
    "video": "vkwmEFJaW-A",
-   "views": 787,
+   "views": 788,
    "estimatedMinutesWatched": 100,
    "averageViewDuration": 18,
    "averageViewPercentage": 45.17,
@@ -159,12 +159,12 @@
   },
   {
    "video": "LIwmC5Nwx_w",
-   "views": 679,
-   "estimatedMinutesWatched": 142,
+   "views": 684,
+   "estimatedMinutesWatched": 145,
    "averageViewDuration": 22,
-   "averageViewPercentage": 56.49999999999999,
+   "averageViewPercentage": 56.769999999999996,
    "subscribersGained": 0,
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
    "shares": 0,
    "titulo": "Me too or me neither? Quick test",
@@ -211,16 +211,29 @@
   },
   {
    "video": "qbXy_xex9YM",
-   "views": 585,
-   "estimatedMinutesWatched": 70,
+   "views": 587,
+   "estimatedMinutesWatched": 71,
    "averageViewDuration": 17,
-   "averageViewPercentage": 51.910000000000004,
+   "averageViewPercentage": 52.61,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "titulo": "Maybe vs may be: the easy test",
    "roteiro": "d061-maybe-may-be"
+  },
+  {
+   "video": "ulUuTAMjm9E",
+   "views": 568,
+   "estimatedMinutesWatched": 110,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 51.13999999999999,
+   "subscribersGained": 2,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Everyday or every day? One space matters",
+   "roteiro": "d067-everyday-every-day"
   },
   {
    "video": "RbrcJCYGQig",
@@ -276,7 +289,7 @@
   },
   {
    "video": "XmzhzBnsa9Q",
-   "views": 508,
+   "views": 507,
    "estimatedMinutesWatched": 67,
    "averageViewDuration": 19,
    "averageViewPercentage": 58.37,
@@ -286,6 +299,19 @@
    "shares": 2,
    "titulo": "ARRIVE TO or ARRIVE AT? Quick test",
    "roteiro": "d051-arrive-at"
+  },
+  {
+   "video": "RAJpQyQa6vY",
+   "views": 503,
+   "estimatedMinutesWatched": 89,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 52.459999999999994,
+   "subscribersGained": 0,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "THREE or TREE? The apple stall mix-up",
+   "roteiro": "d069-three-tree"
   },
   {
    "video": "2CaX1HXNXIY",
@@ -457,6 +483,19 @@
    "roteiro": "d035-wednesday"
   },
   {
+   "video": "TeokYL-Lc68",
+   "views": 297,
+   "estimatedMinutesWatched": 40,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 52.83,
+   "subscribersGained": 1,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "titulo": "Late or lately? Do not mix them up",
+   "roteiro": "d065-late-lately"
+  },
+  {
    "video": "ajJE-hnVbFY",
    "views": 296,
    "estimatedMinutesWatched": 27,
@@ -496,27 +535,14 @@
    "roteiro": "d042-fewer-less"
   },
   {
-   "video": "TeokYL-Lc68",
-   "views": 281,
-   "estimatedMinutesWatched": 38,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 52.64,
-   "subscribersGained": 1,
-   "likes": 5,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Late or lately? Do not mix them up",
-   "roteiro": "d065-late-lately"
-  },
-  {
    "video": "_UujQn4MVe0",
-   "views": 260,
+   "views": 261,
    "estimatedMinutesWatched": 31,
    "averageViewDuration": 16,
    "averageViewPercentage": 44.14,
    "subscribersGained": 0,
    "likes": 1,
-   "comments": 1,
+   "comments": 2,
    "shares": 0,
    "titulo": "Lose vs Loose: the spelling trap in English",
    "roteiro": "d032-lose-loose"
@@ -614,7 +640,7 @@
   },
   {
    "video": "TJXaTda3ya8",
-   "views": 196,
+   "views": 197,
    "estimatedMinutesWatched": 206,
    "averageViewDuration": 213,
    "averageViewPercentage": 15.93,
@@ -624,32 +650,6 @@
    "shares": 1,
    "titulo": "Everyday English Conversation Practice | A2 English Podcast | Ep. 1 — Mia's Busy Day",
    "roteiro": ""
-  },
-  {
-   "video": "ulUuTAMjm9E",
-   "views": 195,
-   "estimatedMinutesWatched": 40,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 61.59,
-   "subscribersGained": 2,
-   "likes": 6,
-   "comments": 0,
-   "shares": 0,
-   "titulo": "Everyday or every day? One space matters",
-   "roteiro": "d067-everyday-every-day"
-  },
-  {
-   "video": "F-0zvhewmhM",
-   "views": 192,
-   "estimatedMinutesWatched": 18,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 44.25,
-   "subscribersGained": 0,
-   "likes": 3,
-   "comments": 1,
-   "shares": 0,
-   "titulo": "Remember vs Remind: don't mix them up",
-   "roteiro": "d023-remember-remind"
   }
  ],
  "dias": [
@@ -1165,15 +1165,27 @@
   },
   {
    "day": "2026-12-25",
-   "views": 628,
+   "views": 624,
    "subscribersGained": 1,
    "estimatedMinutesWatched": 125
   },
   {
    "day": "2026-12-26",
-   "views": 622,
+   "views": 619,
    "subscribersGained": 2,
    "estimatedMinutesWatched": 140
+  },
+  {
+   "day": "2026-12-27",
+   "views": 581,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 155
+  },
+  {
+   "day": "2026-12-28",
+   "views": 821,
+   "subscribersGained": 0,
+   "estimatedMinutesWatched": 174
   }
  ]
 }
