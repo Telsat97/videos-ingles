@@ -40,6 +40,11 @@ mas não é molde único. Rodízio sugerido: quiz-primeiro → dialogo → quiz-
 - `dialogo`: conversa de Mia e Leo do começo ao fim (vozes mia/leo + narr curta), use com estilo "chat".
 - `situacao-real`: um lugar de verdade (café, aeroporto, trabalho, mensagem para o chefe): o que dizer ali.
 - `dica`: o formato antigo (erro → regra → certo), só de vez em quando.
+- `frase-que-melhora` (**próximo formato a testar**, aprovado pelo dono em 28/dez/2026; técnica do reel das
+  12 palavras, `serie-ingles/REFERENCIAS.md`): a mesma frase sobe de nível em 3–4 telas, cada uma muda UMA coisa
+  ("I want coffee" → "I want a coffee" → "Can I have a coffee?" → "Could I get a small coffee, please?"); a 1ª frase
+  derruba a solução óbvia; problema novo no meio ("Correct... but still a bit rude"); fecho antes/depois.
+  **Na próxima rodada semanal, escreva 1 roteiro neste formato** (no meio da fila, respeitando o rodízio) e diga ao dono.
 
 **Visual (`estilo`), nunca o mesmo em dois Shorts seguidos:** quente (laranja), caderno (folha pautada clara),
 lousa (quadro verde com moldura), noite (azul escuro neon), chat (balões de mensagem: o `grande` começa com
