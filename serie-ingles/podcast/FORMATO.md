@@ -32,7 +32,8 @@ Estudo que embasa: `serie-ingles/analise/PODCASTS.md`. Vídeo longo 16:9, 1 por 
 - `cenario`: `estudio` (padrão) · `cafe` · `mercado` · `rua` · `casa` · `trabalho` · `viagem`.
 - `card` (opcional, aparece no painel da direita a partir dessa fala até o próximo card ou o fim do bloco):
   `palavra` {termo, significado, exemplo} · `erro` {errado, certo} · `frase` {en} · `quiz` {pergunta}
-  · `resposta` {texto} · `lista` {titulo, itens[]} (máx. 8 itens curtos).
+  · `resposta` {texto} · `lista` {titulo, itens[]} (máx. 8 itens curtos)
+  · `texto` {titulo, texto, meta}: parágrafo que cresce; conectores entre [colchetes] ficam destacados e a barra conta as palavras até a meta (padrão 100).
 - Pausa para repetir: `{"pausa": segundos, "mostra": "repita"}` (anel de contagem na tela). Regra: ~0,5 s por palavra + 1,5 s.
 - "Ouvir de novo em velocidade natural": usar as vozes `mia_normal` / `leo_normal`.
 - Todo texto falado é inglês (sem português). Nível A2: frases curtas, vocabulário do dia a dia, presente/passado simples.

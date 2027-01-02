@@ -1,0 +1,770 @@
+{
+  "slug": "p004-longer-sentences",
+  "episodio": 304,
+  "formato": "podcast",
+  "nivel": "A2-B1",
+  "serie": "Lesson",
+  "ep": 4,
+  "titulo": "How to Write Longer Sentences",
+  "capa": "FROM 38 TO\n100+ WORDS",
+  "vozes": {
+    "mia": {
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-8%"
+    },
+    "leo": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-8%"
+    },
+    "mia_normal": {
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "+0%"
+    },
+    "leo_normal": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "+0%"
+    }
+  },
+  "post": {
+    "titulo": "How to Write Longer Sentences in English | Connectors & the Hamburger Paragraph | A2-B1",
+    "descricao": "Your English sentences are short and choppy? In this A2–B1 writing lesson, Mia and Leo take ONE text and make it better, step by step, the way many writing teachers in the US and Canada teach it: by combining sentences, not by memorizing lists.\n\nBefore: 38 words that sound like a robot. After: a 119-word paragraph with a main idea, details, examples and connectors.\n\nThe 5 tools:\n1. FANBOYS (for, and, nor, but, or, yet, so): a comma before the word when it joins two full sentences. 38 → 45 words\n2. because, when, although, before, after: a comma when this part comes first. 45 → 67 words\n3. Transition words by job: first, then, also, for example, however, as a result. 67 → 74 words\n4. The hamburger paragraph: topic sentence, 3 details, concluding sentence. 74 → 89 words\n5. Read it again: plan, draft, revise. 89 → 119 words\n\nPlus the 3 mistakes writing teachers mark most: the comma splice, the run-on sentence and the sentence fragment.\n\nHomework: write your own 100-word paragraph about your first day at a job or school, use 3 connectors, and post it in the comments. We read them!\n\nMia and Leo are fictional characters.\nMade with AI-assisted tools and a synthetic (AI) voice.\nIllustrations: Twemoji (CC-BY 4.0)",
+    "hashtags": [
+      "#englishwriting",
+      "#learnenglish",
+      "#eslwriting",
+      "#englishgrammar",
+      "#englishconnectors"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "bloco",
+      "titulo": "It sounds like a robot",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Leo, I wrote a text about my first day at my new job. Listen.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "YOUR TEXT — start",
+            "texto": "I started a new job. I was nervous. I woke up early. I missed the bus. I ran to the office. My boss smiled. She showed me my desk. I met my team. It was a good day.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "I started a new job. I was nervous. I woke up early. I missed the bus. I ran to the office. My boss smiled. She showed me my desk. I met my team. It was a good day."
+        },
+        {
+          "voz": "leo",
+          "texto": "Hmm. It sounds like a robot."
+        },
+        {
+          "voz": "leo",
+          "texto": "Your feelings are fine. Your sentences are short. Short, short, short. Stop, stop, stop."
+        },
+        {
+          "voz": "mia",
+          "texto": "So what do I do?"
+        },
+        {
+          "voz": "leo",
+          "texto": "Look at the counter. Thirty-eight words. In ten minutes, this becomes a one-hundred-word paragraph. Same story. Better English."
+        },
+        {
+          "voz": "mia",
+          "texto": "One hundred words? Me? Okay. Let's go."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Five tools, one paragraph",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Hi, everyone. This is English Mistake Fix. I'm Leo."
+        },
+        {
+          "voz": "mia",
+          "texto": "And I'm Mia. Today, I'm the student with the robot text."
+        },
+        {
+          "voz": "leo",
+          "texto": "Today's lesson is for levels A2 to B1. No long lists to memorize. Like many writing teachers in the US and Canada, we combine sentences, step by step."
+        },
+        {
+          "voz": "leo",
+          "texto": "We have five tools. Each tool makes Mia's text a little better.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "5 writing tools",
+            "itens": [
+              "1. and, but, so (FANBOYS)",
+              "2. because, when, although",
+              "3. first, then, however",
+              "4. the hamburger paragraph",
+              "5. read it again"
+            ]
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "And in the middle, I make mistakes. Classic mistakes."
+        },
+        {
+          "voz": "leo",
+          "texto": "Write with us. Take a piece of paper, or open your notes app."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Tool 1: FANBOYS",
+      "cenario": "trabalho",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Tool number one. FANBOYS.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "FANBOYS",
+            "itens": [
+              "for",
+              "and",
+              "nor",
+              "but",
+              "or",
+              "yet",
+              "so"
+            ]
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Fanboys? Like people who love a movie too much?"
+        },
+        {
+          "voz": "leo",
+          "texto": "It's a way to remember seven small words. For, and, nor, but, or, yet, so. They join two full sentences."
+        },
+        {
+          "voz": "leo",
+          "texto": "The three you will use most are and, but, and so. And adds an idea. But shows a surprise or a problem. So shows a result."
+        },
+        {
+          "voz": "leo",
+          "texto": "Two short sentences. I was tired. I went to bed. Now, join them with so.",
+          "card": {
+            "tipo": "frase",
+            "en": "I was tired, so I went to bed."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "I was tired, so I went to bed. Look at the comma. It goes before the FANBOYS word, when both parts are full sentences."
+        },
+        {
+          "voz": "mia",
+          "texto": "A full sentence means it has a person and an action?"
+        },
+        {
+          "voz": "leo",
+          "texto": "Yes. A subject and a verb. I was. I went. Both parts can stand alone."
+        },
+        {
+          "voz": "leo",
+          "texto": "Your turn. I like coffee. I don't like tea. Join them with but."
+        },
+        {
+          "pausa": 5.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "mia",
+          "texto": "I like coffee, but I don't like tea.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "I like coffee, but I don't like tea."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Perfect. Now, fix your text."
+        },
+        {
+          "voz": "mia",
+          "texto": "Okay. I started a new job, and I was nervous. I woke up early, but I missed the bus. I missed the bus, I ran to the office."
+        },
+        {
+          "voz": "leo",
+          "texto": "Stop right there."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Problem: the comma splice",
+      "cenario": "trabalho",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Read the last one again, slowly.",
+          "card": {
+            "tipo": "erro",
+            "errado": "I missed the bus, I ran to the office.",
+            "certo": "I missed the bus, so I ran to the office."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "I missed the bus, comma, I ran to the office. It looks fine!"
+        },
+        {
+          "voz": "leo",
+          "texto": "It's a comma splice. Two full sentences, and only a comma between them. A comma is too weak. It can't hold two sentences."
+        },
+        {
+          "voz": "mia",
+          "texto": "So the comma needs a friend."
+        },
+        {
+          "voz": "leo",
+          "texto": "Exactly. Give it a FANBOYS word. I missed the bus, so I ran to the office. Or use a period. Two sentences. That's fine too."
+        },
+        {
+          "voz": "leo",
+          "texto": "There's a cousin of this mistake. The run-on sentence. I was late I ran to the office. No comma, no word, nothing.",
+          "card": {
+            "tipo": "erro",
+            "errado": "I was late I ran to the office.",
+            "certo": "I was late, so I ran to the office."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "That one sounds like I can't breathe."
+        },
+        {
+          "voz": "leo",
+          "texto": "Your reader can't either. Fix it the same way."
+        },
+        {
+          "voz": "mia",
+          "texto": "I was late, so I ran to the office."
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Here is your text now.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "YOUR TEXT — step 1",
+            "texto": "I started a new job, [and] I was nervous. I woke up early, [but] I missed the bus. I was late, [so] I ran to the office. My boss smiled, [and] she showed me my desk. I met my team. It was a good day.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Forty-five words! I'm almost halfway!"
+        },
+        {
+          "voz": "leo",
+          "texto": "Almost. Less robot."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Tool 2: because, when",
+      "cenario": "casa",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Tool number two. Words like because, when, although, before, after, if, and while.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "Tool 2: join with meaning",
+            "itens": [
+              "because = the reason",
+              "when = the time",
+              "before / after = the order",
+              "although = a surprise",
+              "if = a condition",
+              "while = at the same time"
+            ]
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "These words start a half sentence. It gives more information, but it can't stand alone. It needs a main sentence."
+        },
+        {
+          "voz": "leo",
+          "texto": "You can put it at the end. I stayed home because it was cold. Or at the start. Because it was cold, I stayed home.",
+          "card": {
+            "tipo": "frase",
+            "en": "Because it was cold, I stayed home."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Wait. The second one has a comma. The first one doesn't."
+        },
+        {
+          "voz": "leo",
+          "texto": "Good eyes. When the half sentence comes first, put a comma after it. When it comes at the end, you usually don't need a comma."
+        },
+        {
+          "voz": "leo",
+          "texto": "Your turn. It rained. I took the bus. Start with because."
+        },
+        {
+          "pausa": 5.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "mia",
+          "texto": "Because it rained, I took the bus.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Because it rained, I took the bus."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Excellent. Now, use these words in your text."
+        },
+        {
+          "voz": "mia",
+          "texto": "Okay. I started a new job on Monday, and I was nervous. Period. Because I didn't know anyone. Period."
+        },
+        {
+          "voz": "leo",
+          "texto": "Hmm."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Problem: the fragment",
+      "cenario": "casa",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Because I didn't know anyone. Period. What's wrong?",
+          "card": {
+            "tipo": "erro",
+            "errado": "I was nervous. Because I didn't know anyone.",
+            "certo": "I was nervous because I didn't know anyone."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "It's true. I didn't know anyone."
+        },
+        {
+          "voz": "leo",
+          "texto": "It's true, but it's not a sentence. It's a fragment. A piece of a sentence. Because what? It waits for a main idea."
+        },
+        {
+          "voz": "mia",
+          "texto": "So I remove the period?"
+        },
+        {
+          "voz": "leo",
+          "texto": "Yes. Join it to the sentence before. I was nervous because I didn't know anyone."
+        },
+        {
+          "voz": "mia",
+          "texto": "I was nervous because I didn't know anyone."
+        },
+        {
+          "pausa": 4.5,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Let's see the text with tool number two.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "YOUR TEXT — step 2",
+            "texto": "I started a new job on Monday, [and] I was nervous [because] I didn't know anyone. I woke up early, [but] I missed the bus. I was late, [so] I ran to the office. [When] I arrived, my boss smiled. She showed me my desk [before] the first meeting started. [After] we had coffee, I met my team. [Although] I was nervous, it was a good day.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Sixty-seven words! And look. When I arrived, comma. I'm a genius."
+        },
+        {
+          "voz": "leo",
+          "texto": "A genius with a comma. Good."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Tool 3: transition words",
+      "cenario": "cafe",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Tool number three. Transition words. They connect one sentence to the next sentence. Choose them by their job.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "Transition words by job",
+            "itens": [
+              "order: first, then, after that, finally",
+              "add: also, in addition",
+              "example: for example",
+              "contrast: however",
+              "result: as a result"
+            ]
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Job? Words have jobs?"
+        },
+        {
+          "voz": "leo",
+          "texto": "Yes. First and then show the order. Also adds an idea. However shows a contrast. As a result shows a result."
+        },
+        {
+          "voz": "leo",
+          "texto": "Usually, a transition word starts the sentence, and a comma comes after it. However, comma. For example, comma."
+        },
+        {
+          "voz": "mia",
+          "texto": "Okay, I'm ready. First, I woke up early. Second, I missed the bus. Then I was late. Then I ran. Then my boss smiled. Then, then, then."
+        },
+        {
+          "voz": "leo",
+          "texto": "Now it's longer, but it's messy."
+        },
+        {
+          "voz": "mia",
+          "texto": "But I used so many connectors!"
+        },
+        {
+          "voz": "leo",
+          "texto": "That's the problem. A connector is like salt. A little is great. Too much, and nobody wants to eat it. Use one when the idea changes."
+        },
+        {
+          "voz": "mia",
+          "texto": "So, first for the start, and then for the next step."
+        },
+        {
+          "voz": "leo",
+          "texto": "Exactly. Your turn. I missed the bus. I was on time. Join them with however."
+        },
+        {
+          "pausa": 5.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "mia",
+          "texto": "I missed the bus. However, I was on time.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "I missed the bus. However, I was on time."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Good. A period before however, and a comma after it. Now, your text with a few transitions.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "YOUR TEXT — step 3",
+            "texto": "I started a new job on Monday, [and] I was nervous [because] I didn't know anyone. [First], I woke up early, [but] I missed the bus. I was late, [so] I ran to the office in the rain. [When] I arrived, my boss smiled. [Then] she showed me my desk [before] the first meeting started. [After that], we had coffee, [and] I met my team. [Although] I was nervous, it was a good day.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Seventy-four words. And it reads like a story now!"
+        },
+        {
+          "voz": "leo",
+          "texto": "It does. But it's not a paragraph yet. It's a list of nice sentences."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Tool 4: the hamburger",
+      "cenario": "cafe",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Tool number four. The hamburger paragraph.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "The hamburger paragraph",
+            "itens": [
+              "top bun: topic sentence (main idea)",
+              "filling 1: detail + example",
+              "filling 2: detail + example",
+              "filling 3: detail + example",
+              "bottom bun: concluding sentence"
+            ]
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Finally, a tool I understand. Food."
+        },
+        {
+          "voz": "leo",
+          "texto": "Many teachers in North America draw a hamburger to teach a paragraph. The top bun is the topic sentence. It tells the main idea."
+        },
+        {
+          "voz": "leo",
+          "texto": "The fillings are the details. Three details, with examples. The bottom bun is the concluding sentence. It says the main idea again, with new words."
+        },
+        {
+          "voz": "mia",
+          "texto": "So my first sentence, I started a new job on Monday, is not a top bun?"
+        },
+        {
+          "voz": "leo",
+          "texto": "It's a fact. A top bun tells the reader what the whole paragraph is about. Try this. My first day at a new job was scary, but it ended well.",
+          "card": {
+            "tipo": "frase",
+            "en": "My first day at a new job was scary, but it ended well."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Ooh. Now I want to know why it was scary."
+        },
+        {
+          "voz": "leo",
+          "texto": "That's the job of a topic sentence."
+        },
+        {
+          "voz": "leo",
+          "texto": "Now, three fillings. One, the trip to the office. Two, the people. Three, a problem."
+        },
+        {
+          "voz": "mia",
+          "texto": "A problem? I had a problem. I called my boss by the wrong name."
+        },
+        {
+          "voz": "leo",
+          "texto": "Perfect filling. And the bottom bun?"
+        },
+        {
+          "voz": "mia",
+          "texto": "Although the day started badly, it was a great first step."
+        },
+        {
+          "voz": "leo",
+          "texto": "Here is your hamburger.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "YOUR TEXT — step 4",
+            "texto": "My first day at a new job was scary, [but] it ended well. [First], I woke up early, [but] I missed the bus. I was late, [so] I ran to the office in the rain. [When] I arrived, my boss smiled [and] gave me a towel. [Then] she showed me my desk [before] the first meeting started. [Also], my new team was very kind. [However], I made one big mistake. I called my boss by the wrong name! [Although] the day started badly, it was a great first step.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Eighty-nine words. So close!"
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Tool 5: read it again",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Tool number five. Good writers don't write one time. They plan, they write a first draft, and then they read it again and make it better.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "Read it again: check",
+            "itens": [
+              "Plan: topic + 3 details",
+              "Draft: write it fast",
+              "Revise: read it out loud",
+              "Every sentence has a subject + verb?",
+              "A comma before and, but, so?",
+              "Add an example to each detail",
+              "3 or more connectors?"
+            ]
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Read it out loud. Your ears find problems your eyes miss."
+        },
+        {
+          "voz": "mia",
+          "texto": "Okay. Filling two says my new team was very kind. That's it."
+        },
+        {
+          "voz": "leo",
+          "texto": "How were they kind? Give me an example."
+        },
+        {
+          "voz": "mia",
+          "texto": "For example, a man named Sam shared his lunch with me because I forgot mine."
+        },
+        {
+          "voz": "leo",
+          "texto": "Great. And after the name mistake? What happened?"
+        },
+        {
+          "voz": "mia",
+          "texto": "After that, we both laughed, and I felt much calmer."
+        },
+        {
+          "voz": "leo",
+          "texto": "Nice. And let's change also to in addition. Here is the final paragraph.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "YOUR TEXT — final",
+            "texto": "My first day at a new job was scary, [but] it ended well. [First], I woke up early, [but] I missed the bus. I was late, [so] I ran to the office in the rain. [When] I arrived, my boss smiled [and] gave me a towel. [Then] she showed me my desk [before] the first meeting started. [In addition], my new team was very kind. [For example], a man named Sam shared his lunch with me [because] I forgot mine. [However], I made one big mistake. I called my boss by the wrong name! [After that], we both laughed, [and] I felt much calmer. [Although] the day started badly, it was a great first step at my new job.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "One hundred nineteen words! The bar is green!"
+        },
+        {
+          "voz": "leo",
+          "texto": "Green means you did it. From thirty-eight words to one hundred nineteen."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Before and after",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Let's see before and after.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "BEFORE — 38 words",
+            "texto": "I started a new job. I was nervous. I woke up early. I missed the bus. I ran to the office. My boss smiled. She showed me my desk. I met my team. It was a good day.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Thirty-eight words. Short, short, short."
+        },
+        {
+          "voz": "leo",
+          "texto": "Robot."
+        },
+        {
+          "voz": "leo",
+          "texto": "And now, after. Listen at natural speed.",
+          "card": {
+            "tipo": "texto",
+            "titulo": "AFTER — 119 words",
+            "texto": "My first day at a new job was scary, [but] it ended well. [First], I woke up early, [but] I missed the bus. I was late, [so] I ran to the office in the rain. [When] I arrived, my boss smiled [and] gave me a towel. [Then] she showed me my desk [before] the first meeting started. [In addition], my new team was very kind. [For example], a man named Sam shared his lunch with me [because] I forgot mine. [However], I made one big mistake. I called my boss by the wrong name! [After that], we both laughed, [and] I felt much calmer. [Although] the day started badly, it was a great first step at my new job.",
+            "meta": 100
+          }
+        },
+        {
+          "voz": "mia_normal",
+          "texto": "My first day at a new job was scary, but it ended well. First, I woke up early, but I missed the bus. I was late, so I ran to the office in the rain. When I arrived, my boss smiled and gave me a towel. Then she showed me my desk before the first meeting started. In addition, my new team was very kind. For example, a man named Sam shared his lunch with me because I forgot mine. However, I made one big mistake. I called my boss by the wrong name! After that, we both laughed, and I felt much calmer. Although the day started badly, it was a great first step at my new job."
+        },
+        {
+          "voz": "leo",
+          "texto": "Same story. But now it has a main idea, details, examples, and connectors. It sounds like a person."
+        },
+        {
+          "voz": "leo",
+          "texto": "Say the topic sentence with me.",
+          "card": {
+            "tipo": "frase",
+            "en": "My first day at a new job was scary, but it ended well."
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "My first day at a new job was scary, but it ended well."
+        },
+        {
+          "pausa": 5.0,
+          "mostra": "repita"
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Your turn: 100 words",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Let's review the five tools.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "Today's 5 tools",
+            "itens": [
+              "1. and, but, so: comma before",
+              "2. because, when, although",
+              "3. first, then, however",
+              "4. the hamburger paragraph",
+              "5. read it again",
+              "fix: comma splice, run-on, fragment"
+            ]
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "And, but, so. Because, when, although. First, then, however. The hamburger. And read it again."
+        },
+        {
+          "voz": "leo",
+          "texto": "Now, your homework.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "YOUR TURN",
+            "itens": [
+              "Write 100+ words",
+              "Topic: your first day at a job or school",
+              "Use 3 connectors",
+              "Post it in the comments"
+            ]
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Write your own paragraph about your first day at a job or at a school. One hundred words or more. Use three connectors. Put it in the comments."
+        },
+        {
+          "voz": "mia",
+          "texto": "And we read the comments. I promise. I will count your words!"
+        },
+        {
+          "voz": "leo",
+          "texto": "Start with a top bun. End with a bottom bun. And please, no robots."
+        },
+        {
+          "voz": "mia",
+          "texto": "Thank you for writing with us! Bye, everyone!"
+        },
+        {
+          "voz": "leo",
+          "texto": "See you next time. And give your commas a friend."
+        }
+      ]
+    }
+  ]
+}
