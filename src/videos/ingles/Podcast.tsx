@@ -141,6 +141,30 @@ const CardView: React.FC<{card: CardPodcast}> = ({card}) => {
       return <>{titulo('🤔 QUIZ (answer at the end)', COR.amarelo)}{grande(card.pergunta, '#fff', 58)}</>;
     case 'resposta':
       return <>{titulo('✅ QUIZ ANSWER', '#7CF0B8')}{grande(card.texto, '#fff', 56)}</>;
+    case 'texto': {
+      // O parágrafo que a pessoa está construindo: conectores destacados + contador de palavras até a meta.
+      const limpo = card.texto.replace(/[[\]]/g, '');
+      const n = limpo.split(/\s+/).filter(Boolean).length;
+      const meta = card.meta ?? 100;
+      const fs = Math.max(26, Math.min(44, Math.sqrt(125000 / Math.max(n, 1))));
+      const partes = card.texto.split(/(\[[^\]]+\])/);
+      return (
+        <>
+          {titulo(`✍️ ${card.titulo ?? 'YOUR TEXT'}`, COR.amarelo)}
+          <div style={{fontFamily: TEXTO, fontWeight: 600, fontSize: fs, lineHeight: 1.3, color: '#E8ECF8', whiteSpace: 'pre-line'}}>
+            {partes.map((x, i) => x.startsWith('[')
+              ? <span key={i} style={{background: COR.amarelo, color: COR.tinta, borderRadius: 8, padding: '0 6px', fontWeight: 800}}>{x.slice(1, -1)}</span>
+              : <span key={i}>{x}</span>)}
+          </div>
+          <div style={{display: 'flex', alignItems: 'center', gap: 16, marginTop: 6}}>
+            <div style={{flex: 1, height: 16, borderRadius: 8, background: 'rgba(255,255,255,.18)', overflow: 'hidden'}}>
+              <div style={{width: `${Math.min(1, n / meta) * 100}%`, height: '100%', background: n >= meta ? '#7CF0B8' : COR.amarelo}} />
+            </div>
+            <div style={{fontFamily: TITULO, fontWeight: 700, fontSize: 32, color: n >= meta ? '#7CF0B8' : '#fff'}}>{n} / {meta} words</div>
+          </div>
+        </>
+      );
+    }
     case 'lista':
       return (
         <>
@@ -162,8 +186,10 @@ const Painel: React.FC<{ep: Ep; ci: number}> = ({ep, ci}) => {
   const repita = cena.falas.find((x) => x.mostra === 'repita' && t >= x.inicio && t < x.fim);
   if (!f?.card && !repita) return <Cena ep={ep} ci={ci} />;
   const m = f ? spring({frame: frame - Math.round(f.inicio * fps), fps, config: {damping: 15}}) : 1;
+  // Texto longo (card "texto"): painel mais alto para a letra continuar legível com 100+ palavras.
+  const alto = f?.card?.tipo === 'texto';
   return (
-    <div style={{position: 'absolute', left: 1010, top: 190, width: 850, height: 560, borderRadius: 36,
+    <div style={{position: 'absolute', left: 1000, top: alto ? 150 : 190, width: alto ? 880 : 850, height: alto ? 700 : 560, borderRadius: 36,
       background: 'rgba(10,14,30,.72)', border: '3px solid rgba(255,255,255,.18)', padding: '40px 46px',
       display: 'flex', flexDirection: 'column', gap: 22, justifyContent: 'center', opacity: m, transform: `scale(${0.94 + 0.06 * m})`}}>
       {f?.card && <CardView card={f.card} />}

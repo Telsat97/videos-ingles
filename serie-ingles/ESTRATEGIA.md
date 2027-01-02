@@ -75,6 +75,14 @@ O formato atual dos episódios. Continua no YouTube só enquanto não houver mic
 | Aula completa do tema da semana (os Shorts da semana viram capítulos, com mais exemplos e explicação) | 10–15 min | inscritos e valor |
 | "Pratique comigo": 50–100 frases do dia a dia, nativa + tradução + pausa para repetir | 30–60 min | **horas assistidas** (é o formato que mais acumula horas no nicho) |
 
+**Foco dos longos (decisão do dono, 02/jan/2027):** ensinar a escrever e falar **frases longas com conectores**,
+para a pessoa montar textos de mais de 4 linhas / mais de 100 palavras, **do jeito que se ensina nas escolas e nos
+cursos de inglês dos EUA e do Canadá** (juntar frases: simples → FANBOYS → because/when/although; palavras de
+transição por função; parágrafo "hamburger"; corrigir fragmento, run-on e comma splice; planejar → escrever →
+revisar), nunca do jeito brasileiro de lista decorada com tradução. Técnica do vídeo: **o mesmo texto melhora passo
+a passo** com contador de palavras até 100 (card `texto`). Primeiro: `p004-longer-sentences`. O longo de pronúncia
+(`p003-sound-pairs`) fica pronto na fila para depois.
+
 Funil: cada Short aponta para o longo da semana ("aula completa no vídeo relacionado"); cada longo
 termina indicando o próximo. Playlists por tema e por público.
 

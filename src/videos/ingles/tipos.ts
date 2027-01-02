@@ -7,7 +7,9 @@ export type CardPodcast =
   | {tipo: 'frase'; en: string}
   | {tipo: 'quiz'; pergunta: string}
   | {tipo: 'resposta'; texto: string}
-  | {tipo: 'lista'; titulo?: string; itens: string[]};
+  | {tipo: 'lista'; titulo?: string; itens: string[]}
+  // texto que cresce: conectores entre [colchetes] ficam destacados; meta = palavras para a barra (padrão 100)
+  | {tipo: 'texto'; titulo?: string; texto: string; meta?: number};
 
 export type Fala = {
   card?: CardPodcast; // podcast: aparece no painel a partir desta fala
