@@ -69,17 +69,33 @@ const Fundo: React.FC<{estilo?: string; p: Cor}> = ({estilo, p}) => {
 };
 
 // No estilo "chat", uma fala de personagem ("Leo: ...") vira balão de mensagem: quem fala primeiro fica à esquerda.
-const Balao: React.FC<{texto: string; direita: boolean; fs: number; p: Cor}> = ({texto, direita, fs, p}) => {
+const Balao: React.FC<{texto: string; direita: boolean; fs: number; p: Cor; k?: number}> = ({texto, direita, fs, p, k = 1}) => {
   const [nome, ...resto] = texto.split(':');
   return (
     <div style={{alignSelf: direita ? 'flex-end' : 'flex-start', maxWidth: '92%', background: direita ? '#D9FDD3' : '#FFFFFF',
-      borderRadius: direita ? '44px 44px 8px 44px' : '44px 44px 44px 8px', padding: '26px 38px', boxShadow: '0 10px 30px rgba(0,0,0,.15)'}}>
-      <div style={{fontFamily: TEXTO, fontWeight: 900, fontSize: 44, color: p.destaque}}>{nome.trim()}</div>
-      <div style={{fontFamily: TITULO, fontWeight: 700, fontSize: Math.min(fs, 96), lineHeight: 1.1, color: p.texto, whiteSpace: 'pre-line'}}>
+      borderRadius: direita ? '44px 44px 8px 44px' : '44px 44px 44px 8px', padding: `${26 * k}px 38px`, boxShadow: '0 10px 30px rgba(0,0,0,.15)'}}>
+      <div style={{fontFamily: TEXTO, fontWeight: 900, fontSize: 44 * k, color: p.destaque}}>{nome.trim()}</div>
+      <div style={{fontFamily: TITULO, fontWeight: 700, fontSize: Math.min(fs, 96 * k), lineHeight: 1.1, color: p.texto, whiteSpace: 'pre-line'}}>
         {resto.join(':').trim()}
       </div>
     </div>
   );
+};
+
+// Zonas fixas da tela com elenco (nada encosta em nada): topo/tema até y 400 · texto 410-850 · Mia e Leo 860-1280 ·
+// balcão 1250-1400 · legenda 1420+. A altura do texto é estimada e, se não couber, tudo encolhe junto (k < 1).
+const ZONA_TEXTO = {top: 410, altura: 420, largura: 874};
+const linhasDe = (texto: string, fs: number) =>
+  texto.split('\n').reduce((n, l) => n + Math.max(1, Math.ceil((l.length * fs * 0.55) / ZONA_TEXTO.largura)), 0);
+const alturaTexto = (cena: Cena, fs: number, balao: boolean, selo: number) => {
+  const g = cena.grande ?? '';
+  let h = selo ? selo + 16 : 0;
+  const nBaloes = balao ? g.split(/\n(?=[A-Z][a-z]+:)/).length : 0;
+  h += balao ? nBaloes * (44 * 1.2 + 52 + 14) + linhasDe(g.replace(/^[A-Z][a-z]+: ?/gm, ''), Math.min(fs, 96)) * Math.min(fs, 96) * 1.1 : linhasDe(g, fs) * fs * 1.05;
+  if (cena.pequeno) h += 16 + linhasDe(cena.pequeno, 66) * 66 * 1.2;
+  if (cena.visual === 'quiz' && cena.opcoes) h += 16 + cena.opcoes.length * 118;
+  if (cena.visual === 'vez') h += 16 + 200;
+  return h;
 };
 
 const SFX: Record<NonNullable<Cena['visual']>, string> = {erro: 'erro', certo: 'ding', regra: 'pop', vez: 'pop', bonus: 'whoosh', quiz: 'tick'};
@@ -120,33 +136,47 @@ const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]; elenco: b
   const treme = v === 'erro' && dtErro >= 0 && dtErro < 0.35 ? 14 * (1 - dtErro / 0.35) : 0;
   const risco = v === 'erro' ? interpolate(t, [tGrande + 0.35, tGrande + 0.7], [0, 100], clamp) : 0;
   const grande = cena.grande ?? '';
-  const fs = tamanho(grande, elenco ? 104 : v === 'quiz' ? 112 : 140);
   const balao = estilo === 'chat' ? /^([A-Z][a-z]+):/.exec(grande)?.[1] : undefined;
+  // Com elenco, o selo só fica no erro e no certo (o rosto de Mia e Leo já mostra a reação) e nunca junto do balão.
+  const seloTam = !elenco ? 190 : !balao && (v === 'erro' || v === 'certo') ? 84 : 0;
+  const fs0 = tamanho(grande, elenco ? 104 : v === 'quiz' ? 112 : 140);
+  const k = elenco ? Math.min(1, ZONA_TEXTO.altura / alturaTexto(cena, fs0, !!balao, seloTam)) : 1;
+  const fs = fs0 * k;
 
   return (
     <AbsoluteFill style={{background: p.fundo, overflow: 'hidden'}}>
       {/* fundo de cada estilo (sem blur por quadro: render leve) */}
       <Fundo estilo={estilo} p={p} />
-      {lugar && <Lugar lugar={lugar} elenco={elenco} />}
+      {lugar && elenco && <Lugar lugar={lugar} elenco={elenco} />}
       <AbsoluteFill
         style={{
-          transform: `scale(${punch * deriva}) translate(${treme * Math.sin(frame * 2.3)}px, ${treme * Math.cos(frame * 3.1)}px)`,
+          transform: `scale(${elenco ? 1 : punch * deriva}) translate(${treme * Math.sin(frame * 2.3)}px, ${treme * Math.cos(frame * 3.1)}px)`,
           transformOrigin: '50% 45%',
         }}
       >
         <div
           style={{
-            position: 'absolute', left: 56, right: 150, top: elenco ? 420 : 410, height: elenco ? 420 : 860, display: 'flex', flexDirection: 'column',
-            alignItems: 'center', justifyContent: 'center', gap: elenco ? 20 : 34, ...entrada,
+            position: 'absolute', left: 56, right: 150, top: elenco ? ZONA_TEXTO.top : 410, height: elenco ? ZONA_TEXTO.altura : 860, display: 'flex', flexDirection: 'column',
+            alignItems: 'center', justifyContent: 'center', gap: elenco ? 16 * k : 34, ...entrada,
           }}
         >
-          <div style={{transform: `scale(${mSelo}) rotate(${6 * Math.sin(t * 2)}deg)`}}>
-            <Ilustracao emoji={p.selo} tam={elenco ? 96 : 190} />
-          </div>
+          {seloTam > 0 && (
+            <div style={{transform: `scale(${mSelo}) rotate(${6 * Math.sin(t * 2)}deg)`}}>
+              <Ilustracao emoji={p.selo} tam={seloTam * (elenco ? k : 1)} />
+            </div>
+          )}
           {balao ? (
             <div style={{width: '100%', display: 'flex', flexDirection: 'column', opacity: interpolate(mG, [0, 0.3], [0, 1], clamp),
               transform: `translateY(${(1 - mG) * 60}px)`}}>
-              <Balao texto={grande} direita={falantes.indexOf(balao) % 2 === 1} fs={fs} p={p} />
+              {/* uma fala por balão: "Mia: ...\nLeo: ..." vira dois balões, cada um do seu lado */}
+              {grande.split(/\n(?=[A-Z][a-z]+:)/).map((trecho, i) => {
+                const quem = /^([A-Z][a-z]+):/.exec(trecho)?.[1] ?? balao;
+                return (
+                  <div key={i} style={{display: 'flex', flexDirection: 'column', marginTop: i ? 14 * k : 0}}>
+                    <Balao texto={trecho} direita={falantes.indexOf(quem) % 2 === 1} fs={fs} p={p} k={k} />
+                  </div>
+                );
+              })}
             </div>
           ) : (
           <div
@@ -165,35 +195,35 @@ const Tela: React.FC<{cena: Cena; estilo?: string; falantes: string[]; elenco: b
           {cena.pequeno && (
             <div
               style={{
-                fontFamily: TEXTO, fontWeight: 800, fontSize: 66, lineHeight: 1.2, color: p.destaque, textAlign: 'center',
+                fontFamily: TEXTO, fontWeight: 800, fontSize: 66 * k, lineHeight: 1.2, color: p.destaque, textAlign: 'center',
                 whiteSpace: 'pre-line', opacity: mP, transform: `translateY(${(1 - mP) * 40}px)`,
               }}
             >
               {cena.pequeno}
             </div>
           )}
-          {v === 'quiz' && cena.opcoes && <Opcoes cena={cena} />}
-          {v === 'vez' && <Pausa cena={cena} />}
+          {v === 'quiz' && cena.opcoes && <Opcoes cena={cena} k={k} />}
+          {v === 'vez' && <Pausa cena={cena} tam={200 * k} />}
         </div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
 };
 
-const Opcoes: React.FC<{cena: Cena}> = ({cena}) => {
+const Opcoes: React.FC<{cena: Cena; k?: number}> = ({cena, k = 1}) => {
   const {frame, fps} = useT();
   // As opções entram logo depois da pergunta (a fala 'opcoes' do roteiro é só a pausa final).
   const tO = (momento(cena, 'grande') ?? cena.inicio) + 0.6;
   return (
-    <div style={{display: 'flex', flexDirection: 'column', gap: 26, width: '100%'}}>
+    <div style={{display: 'flex', flexDirection: 'column', gap: 26 * k, width: '100%'}}>
       {cena.opcoes!.map((o, i) => {
         const m = spring({frame: frame - Math.round((tO + i * 0.25) * fps), fps, config: {damping: 13}});
         return (
           <div
             key={o}
             style={{
-              display: 'flex', alignItems: 'center', gap: 24, background: '#FFFFFF', borderRadius: 30, padding: '22px 30px',
-              fontFamily: TEXTO, fontWeight: 900, fontSize: 56, color: COR.tinta, opacity: m, transform: `translateX(${(1 - m) * 120}px)`,
+              display: 'flex', alignItems: 'center', gap: 24, background: '#FFFFFF', borderRadius: 30, padding: `${22 * k}px 30px`,
+              fontFamily: TEXTO, fontWeight: 900, fontSize: 56 * k, color: COR.tinta, opacity: m, transform: `translateX(${(1 - m) * 120}px)`,
             }}
           >
             <span style={{background: COR.coral, color: '#fff', borderRadius: 18, padding: '2px 22px', fontFamily: TITULO}}>{'AB'[i]}</span>
@@ -206,13 +236,13 @@ const Opcoes: React.FC<{cena: Cena}> = ({cena}) => {
 };
 
 // Pausa "sua vez": anel que esvazia enquanto a pessoa repete.
-const Pausa: React.FC<{cena: Cena}> = ({cena}) => {
+const Pausa: React.FC<{cena: Cena; tam?: number}> = ({cena, tam = 200}) => {
   const {t} = useT();
   const f = cena.falas.find((x) => x.mostra === 'suavez');
   if (!f || t < f.inicio) return null;
   const p = interpolate(t, [f.inicio, f.fim], [1, 0], clamp);
   return (
-    <svg width={200} height={200} viewBox="0 0 100 100">
+    <svg width={tam} height={tam} viewBox="0 0 100 100">
       <circle cx={50} cy={50} r={42} fill="none" stroke="rgba(255,255,255,.25)" strokeWidth={10} />
       <circle cx={50} cy={50} r={42} fill="none" stroke="#fff" strokeWidth={10} strokeDasharray={`${264 * p} 264`}
         transform="rotate(-90 50 50)" strokeLinecap="round" />
@@ -376,8 +406,11 @@ export const Dica: React.FC<{ep: Ep; formato?: 'horizontal' | 'vertical'; capa?:
   const atual = ep.cenas.findIndex((c, i) => frame >= (i === 0 ? 0 : f(c.inicio)) && (i === ep.cenas.length - 1 || frame < f(c.fim)));
   const cena = ep.cenas[Math.max(0, atual)];
   const claro = !!(ep.estilo && ESTILOS[ep.estilo]?.claro);
-  const elenco = ep.cenas.some((c) => c.falas.some((f) => f.voz === 'mia' || f.voz === 'leo'));
-  const falantes = [...new Set(ep.cenas.map((c) => /^([A-Z][a-z]+):/.exec(c.grande ?? '')?.[1]).filter((x): x is string => !!x))];
+  // Mia e Leo aparecem em todo Short com lugar (dez/2026: os Shorts com personagens tiveram 2-5x mais views),
+  // mesmo quando só o narrador fala: eles ouvem e reagem.
+  const elenco = !!ep.lugar || ep.cenas.some((c) => c.falas.some((f) => f.voz === 'mia' || f.voz === 'leo'));
+  // Balões do lado de quem fala: Mia à esquerda e Leo à direita (como os bonecos); outros nomes na ordem em que aparecem.
+  const falantes = ['Mia', 'Leo', ...new Set(ep.cenas.flatMap((c) => [...(c.grande ?? '').matchAll(/^([A-Z][a-z]+):/gm)].map((m) => m[1])))].filter((x, i, a) => a.indexOf(x) === i);
   return (
     <AbsoluteFill style={{background: '#000'}}>
       {/* A primeira tela "começa" 0,4 s antes do vídeo: no quadro 0 o gancho já está inteiro na tela. */}
