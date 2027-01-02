@@ -971,6 +971,51 @@
       "ensina": [
         "She got a new job\nat the bank."
       ]
+    },
+    {
+      "slug": "d069-three-tree",
+      "episodio": 269,
+      "titulo": "Three or tree?",
+      "temas": [],
+      "ensina": [
+        "Leo: Three apples,\nplease."
+      ]
+    },
+    {
+      "slug": "d070-wait-for",
+      "episodio": 270,
+      "titulo": "Wait for you",
+      "temas": [],
+      "ensina": [
+        "I'm waiting for\nyou outside! 🎬"
+      ]
+    },
+    {
+      "slug": "d071-wake-up-get-up",
+      "episodio": 271,
+      "titulo": "Wake up or get up?",
+      "temas": [],
+      "ensina": [
+        "I woke up\nat six. 👀"
+      ]
+    },
+    {
+      "slug": "d072-bed-bad",
+      "episodio": 272,
+      "titulo": "Bed or bad?",
+      "temas": [],
+      "ensina": [
+        "Leo: Bed! I mean,\nI'm going to bed. 😴"
+      ]
+    },
+    {
+      "slug": "d073-close-closed",
+      "episodio": 273,
+      "titulo": "Close or closed?",
+      "temas": [],
+      "ensina": [
+        "The shop is\nclosed now. 🔒"
+      ]
     }
   ]
 }
