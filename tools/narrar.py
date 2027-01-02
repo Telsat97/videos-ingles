@@ -37,7 +37,7 @@ FORMATOS = {
     # Versão global (narrada em inglês simples): uma ideia por tela, cortes secos (ver serie-ingles/PLANO-DO-TIME.md)
     "dica": {"palavras": (40, 120, "60-100 para dar 25-45 s"), "limite": 58.0},
     # Podcast semanal 16:9 (ver serie-ingles/podcast/FORMATO.md): diálogo Mia + Leo em blocos/capítulos
-    "podcast": {"palavras": (1800, 4500, "2.300-3.200 para dar 22-28 min"), "limite": None},
+    "podcast": {"palavras": (900, 4500, "1.100-1.500 para uma aula de 8-12 min; 2.300-3.200 para 22-28 min"), "limite": None},
     # Desenho 3D para crianças (TikTok/Facebook, ver serie-ingles/kids/): Louro (pt) + Lili (en)
     "kids": {"palavras": (40, 600, "100-450 para dar 1-3 min"), "limite": 178.5},
 }

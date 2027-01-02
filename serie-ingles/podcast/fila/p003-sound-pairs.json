@@ -1,0 +1,899 @@
+{
+  "slug": "p003-sound-pairs",
+  "episodio": 303,
+  "formato": "podcast",
+  "nivel": "A2-B1",
+  "serie": "Lesson",
+  "ep": 3,
+  "titulo": "7 English Sound Pairs",
+  "capa": "7 SOUND\nPAIRS",
+  "vozes": {
+    "mia": {
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "-8%"
+    },
+    "leo": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "-8%"
+    },
+    "mia_normal": {
+      "voz": "en-US-AvaMultilingualNeural",
+      "rate": "+0%"
+    },
+    "leo_normal": {
+      "voz": "en-US-BrianMultilingualNeural",
+      "rate": "+0%"
+    }
+  },
+  "post": {
+    "titulo": "7 English Sound Pairs That Change Your Meaning | Pronunciation Practice A2-B1 | Mia & Leo",
+    "descricao": "Say \"tree\" when you mean \"three\", and your meeting moves to a park. In this A2–B1 pronunciation lesson, Mia and Leo fix 7 English sound pairs in real places: the office, a port, a new bedroom, the supermarket, a bus stop, the studio and a cafe.\n\nThe 7 sound pairs:\n1. three /θriː/ vs tree /triː/\n2. ship /ʃɪp/ vs sheep /ʃiːp/\n3. bed /bed/ vs bad /bæd/\n4. full /fʊl/ vs fool /fuːl/\n5. live /lɪv/ vs leave /liːv/\n6. sing /sɪŋ/ vs sink /sɪŋk/\n7. felt /felt/ vs fell /fel/\n\nFor each pair: a funny misunderstanding, a simple mouth trick, a new example to repeat out loud, and a listening drill. At the end: a 5-question quiz and the answer to the quiz from the first 30 seconds.\n\nWhich pair is hardest for you? Tell us in the comments.\nEvery pair also has its own Short on our channel.\n\nMia and Leo are fictional characters.\nMade with AI-assisted tools and a synthetic (AI) voice.\nIllustrations: Twemoji (CC-BY 4.0)",
+    "hashtags": [
+      "#englishpronunciation",
+      "#learnenglish",
+      "#minimalpairs",
+      "#speakenglish",
+      "#eslpractice"
+    ]
+  },
+  "cenas": [
+    {
+      "tipo": "bloco",
+      "titulo": "One sentence, two mistakes",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Leo! Big news. My sister wants to leave in a house with tree bedrooms."
+        },
+        {
+          "voz": "leo",
+          "texto": "Hmm. She wants to go away from a house? With trees in the bedrooms?"
+        },
+        {
+          "voz": "mia",
+          "texto": "What? No! That's not what I said."
+        },
+        {
+          "voz": "leo",
+          "texto": "It's what I heard.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "What did Mia really say?"
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "What did Mia really say? Two words changed. The answer is at the end."
+        },
+        {
+          "voz": "mia",
+          "texto": "Two? Oh no."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Seven sound pairs",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Hi, everyone. This is English Mistake Fix. I'm Leo."
+        },
+        {
+          "voz": "mia",
+          "texto": "And I'm Mia. Today, my mouth is the problem."
+        },
+        {
+          "voz": "leo",
+          "texto": "Today, a pronunciation lesson. Level A2 to B1. Seven pairs of words. They sound similar, but the meaning changes.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "7 sound pairs",
+            "itens": [
+              "three / tree",
+              "ship / sheep",
+              "bed / bad",
+              "full / fool",
+              "live / leave",
+              "sing / sink",
+              "felt / fell"
+            ]
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "For each pair, I make a mistake. Leo laughs."
+        },
+        {
+          "voz": "leo",
+          "texto": "I smile inside. Then we fix it, and you say it out loud."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "1. Three or tree?",
+      "cenario": "trabalho",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Leo, quick. Our team meeting is at tree today. Don't be late."
+        },
+        {
+          "voz": "leo",
+          "texto": "At the tree? Which tree? The one in the parking lot?"
+        },
+        {
+          "voz": "mia",
+          "texto": "No! In the office. At three o'clock."
+        },
+        {
+          "voz": "leo",
+          "texto": "Ah. Three. Good.",
+          "card": {
+            "tipo": "erro",
+            "errado": "The meeting is at \"tree\".",
+            "certo": "The meeting is at three."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "For three, put your tongue tip between your teeth and blow air. For tree, your tongue stays behind your top teeth."
+        },
+        {
+          "voz": "leo",
+          "texto": "Many languages don't have the T H sound. So people often use a T instead."
+        },
+        {
+          "voz": "mia",
+          "texto": "Three. Tree. Three. My tongue is outside. Strange!"
+        },
+        {
+          "voz": "leo",
+          "texto": "Strange is good. A new example.",
+          "card": {
+            "tipo": "frase",
+            "en": "I see three trees from my window."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "I see three trees from my window."
+        },
+        {
+          "pausa": 5.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Listening drill. Is it three, or tree? Listen.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Three or tree?"
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "Three."
+        },
+        {
+          "pausa": 2.0
+        },
+        {
+          "voz": "leo",
+          "texto": "It was three.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Three"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "2. Ship or sheep?",
+      "cenario": "viagem",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "I'm so excited. Tomorrow we go to the island on a big sheep."
+        },
+        {
+          "voz": "leo",
+          "texto": "A big sheep? Do you sit on its back?"
+        },
+        {
+          "voz": "mia",
+          "texto": "Very funny. A boat. A big boat."
+        },
+        {
+          "voz": "leo",
+          "texto": "A ship.",
+          "card": {
+            "tipo": "erro",
+            "errado": "We go on a big \"sheep\".",
+            "certo": "We go on a big ship."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Ship is short and relaxed. Sheep is long. Smile a little and hold the sound. Sheeep."
+        },
+        {
+          "voz": "leo",
+          "texto": "Many languages have only one I sound. English has a short one and a long one. So learners often mix them."
+        },
+        {
+          "voz": "mia",
+          "texto": "Ship. Short. Sheep. Long, with a smile. Ship. Sheep."
+        },
+        {
+          "voz": "leo",
+          "texto": "Nice. A new example.",
+          "card": {
+            "tipo": "frase",
+            "en": "There are sheep on the hill near the ship."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "There are sheep on the hill near the ship."
+        },
+        {
+          "pausa": 6.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Listening drill. Is it ship, or sheep? Listen.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Ship or sheep?"
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "Sheep."
+        },
+        {
+          "pausa": 2.0
+        },
+        {
+          "voz": "leo",
+          "texto": "It was sheep.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Sheep"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "3. Bed or bad?",
+      "cenario": "casa",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Come in, Leo! I bought a new bad for my room."
+        },
+        {
+          "voz": "leo",
+          "texto": "Oh no. What's wrong with it? Is it broken?"
+        },
+        {
+          "voz": "mia",
+          "texto": "Nothing is wrong! It's soft. I sleep on it."
+        },
+        {
+          "voz": "leo",
+          "texto": "Ah. You bought a new bed.",
+          "card": {
+            "tipo": "erro",
+            "errado": "I bought a new \"bad\".",
+            "certo": "I bought a new bed."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "For bed, open your mouth just a little. For bad, open it wide. Your jaw goes down."
+        },
+        {
+          "voz": "leo",
+          "texto": "Many languages don't have the A sound in bad. So bad and bed sound the same to them."
+        },
+        {
+          "voz": "mia",
+          "texto": "Bed. Small mouth. Bad. Big mouth. Bed. Bad."
+        },
+        {
+          "voz": "leo",
+          "texto": "Perfect. A new example.",
+          "card": {
+            "tipo": "frase",
+            "en": "This bed is not bad at all."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "This bed is not bad at all."
+        },
+        {
+          "pausa": 5.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Listening drill. Is it bed, or bad? Listen.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Bed or bad?"
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "Bad."
+        },
+        {
+          "pausa": 2.0
+        },
+        {
+          "voz": "leo",
+          "texto": "It was bad.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Bad"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "4. Full or fool?",
+      "cenario": "mercado",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Leo, no more milk. Look at my cart. It's so fool!"
+        },
+        {
+          "voz": "leo",
+          "texto": "Your cart is a fool? Did it say something silly?"
+        },
+        {
+          "voz": "mia",
+          "texto": "It can't talk, Leo. There's no space in it."
+        },
+        {
+          "voz": "leo",
+          "texto": "Then it's full.",
+          "card": {
+            "tipo": "erro",
+            "errado": "My cart is so \"fool\".",
+            "certo": "My cart is so full."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Full is short. Your lips are relaxed, a little round. Fool is long. Make your lips small and round, and hold it."
+        },
+        {
+          "voz": "leo",
+          "texto": "Many languages have only one U sound. English has a short one and a long one."
+        },
+        {
+          "voz": "mia",
+          "texto": "Full. Short. Fool. Long, like a kiss. Full. Fool."
+        },
+        {
+          "voz": "leo",
+          "texto": "Good. A new example.",
+          "card": {
+            "tipo": "frase",
+            "en": "Don't be a fool. The bus is full."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Don't be a fool. The bus is full."
+        },
+        {
+          "pausa": 5.5,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Listening drill. Is it full, or fool? Listen.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Full or fool?"
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "Full."
+        },
+        {
+          "pausa": 2.0
+        },
+        {
+          "voz": "leo",
+          "texto": "It was full.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Full"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "5. Live or leave?",
+      "cenario": "rua",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Excuse me, Leo. This tourist needs help. Sir, the bus lives at eight."
+        },
+        {
+          "voz": "leo",
+          "texto": "The bus lives here? Does it have a bedroom?"
+        },
+        {
+          "voz": "mia",
+          "texto": "Leo! The bus goes away. At eight o'clock."
+        },
+        {
+          "voz": "leo",
+          "texto": "The bus leaves at eight.",
+          "card": {
+            "tipo": "erro",
+            "errado": "The bus \"lives\" at eight.",
+            "certo": "The bus leaves at eight."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Live is short. Your mouth is relaxed. Leave is long. Smile a little, and make it longer."
+        },
+        {
+          "voz": "leo",
+          "texto": "It's the same short and long sound as ship and sheep."
+        },
+        {
+          "voz": "mia",
+          "texto": "Live. Short. Leave. Long. The bus leaves at eight."
+        },
+        {
+          "voz": "leo",
+          "texto": "Exactly. A new example.",
+          "card": {
+            "tipo": "frase",
+            "en": "I live near here, and I leave at seven."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "I live near here, and I leave at seven."
+        },
+        {
+          "pausa": 6.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Listening drill. Is it live, or leave? Listen.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Live or leave?"
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "Leave."
+        },
+        {
+          "pausa": 2.0
+        },
+        {
+          "voz": "leo",
+          "texto": "It was leave.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Leave"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "6. Sing or sink?",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Mia, your voice is very warm today. Did you practice?"
+        },
+        {
+          "voz": "mia",
+          "texto": "Yes! Every morning, I sink in the shower."
+        },
+        {
+          "voz": "leo",
+          "texto": "You sink in the shower? Do you need a boat?"
+        },
+        {
+          "voz": "mia",
+          "texto": "Ha! No. I sing. La la la."
+        },
+        {
+          "voz": "leo",
+          "texto": "Ah. You sing.",
+          "card": {
+            "tipo": "erro",
+            "errado": "I \"sink\" in the shower.",
+            "certo": "I sing in the shower."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Sing ends softly. The back of your tongue goes up, and the sound comes out of your nose. Sink adds a hard K at the end."
+        },
+        {
+          "voz": "leo",
+          "texto": "In many languages, words don't end with this N G sound. So people add a K or a G."
+        },
+        {
+          "voz": "mia",
+          "texto": "Sing. Nnng. Through my nose. Sink. Hard K. Sing. Sink."
+        },
+        {
+          "voz": "leo",
+          "texto": "Good. A new example.",
+          "card": {
+            "tipo": "frase",
+            "en": "I sing while I wash the dishes in the sink."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "I sing while I wash the dishes in the sink."
+        },
+        {
+          "pausa": 6.5,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Listening drill. Is it sing, or sink? Listen.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Sing or sink?"
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "Sink."
+        },
+        {
+          "pausa": 2.0
+        },
+        {
+          "voz": "leo",
+          "texto": "It was sink.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Sink"
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Sink. Hard K. Now can I sing the outro?"
+        },
+        {
+          "voz": "leo",
+          "texto": "Please don't."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "7. Felt or fell?",
+      "cenario": "cafe",
+      "falas": [
+        {
+          "voz": "mia",
+          "texto": "Leo, this cafe is so expensive. I saw the price of the cake, and I felt off my chair!"
+        },
+        {
+          "voz": "leo",
+          "texto": "You felt off? What does that mean? Were you sick?"
+        },
+        {
+          "voz": "mia",
+          "texto": "No. I went down. Boom. On the floor."
+        },
+        {
+          "voz": "leo",
+          "texto": "Ah. You fell off your chair.",
+          "card": {
+            "tipo": "erro",
+            "errado": "I \"felt\" off my chair.",
+            "certo": "I fell off my chair."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Fell is the past of fall. Felt is the past of feel. The only difference is the T at the end."
+        },
+        {
+          "voz": "leo",
+          "texto": "For felt, touch the top of your mouth with your tongue tip, and stop the air. A short, quiet T. Felt."
+        },
+        {
+          "voz": "leo",
+          "texto": "Many languages don't end words with two sounds like L and T. So the T gets lost."
+        },
+        {
+          "voz": "mia",
+          "texto": "Fell. Felt. So, I fell off my chair, and I felt silly."
+        },
+        {
+          "voz": "leo",
+          "texto": "Very good. A new example.",
+          "card": {
+            "tipo": "frase",
+            "en": "She fell on the ice, but she felt okay."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "She fell on the ice, but she felt okay."
+        },
+        {
+          "pausa": 6.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Listening drill. Is it felt, or fell? Listen.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Felt or fell?"
+          }
+        },
+        {
+          "voz": "leo_normal",
+          "texto": "Felt."
+        },
+        {
+          "pausa": 2.0
+        },
+        {
+          "voz": "leo",
+          "texto": "It was felt.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Felt"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Quick quiz: 5 questions",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Quiz time! Five quick questions. Choose the right word. You have three seconds."
+        },
+        {
+          "voz": "mia",
+          "texto": "Three seconds. Not tree seconds. I'm ready."
+        },
+        {
+          "voz": "leo",
+          "texto": "Number one.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Choose: \"I can't eat more. I'm ___.\" (full / fool)"
+          }
+        },
+        {
+          "pausa": 3.0
+        },
+        {
+          "voz": "mia",
+          "texto": "Full! Short sound."
+        },
+        {
+          "voz": "leo",
+          "texto": "Correct. I'm full.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "I can't eat more. I'm full."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Number two.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Choose: \"A bird is in the ___.\" (three / tree)"
+          }
+        },
+        {
+          "pausa": 3.0
+        },
+        {
+          "voz": "mia",
+          "texto": "Tree! Tongue behind my teeth."
+        },
+        {
+          "voz": "leo",
+          "texto": "Yes. A bird is in the tree.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "A bird is in the tree."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Number three.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Choose: \"A ___ gives us wool.\" (ship / sheep)"
+          }
+        },
+        {
+          "pausa": 3.0
+        },
+        {
+          "voz": "mia",
+          "texto": "Sheep! The long one."
+        },
+        {
+          "voz": "leo",
+          "texto": "Right. A ship gives us a trip.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "A sheep gives us wool."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Number four.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Choose: \"Sorry, the pizza was ___.\" (bed / bad)"
+          }
+        },
+        {
+          "pausa": 3.0
+        },
+        {
+          "voz": "mia",
+          "texto": "Bad! Big mouth."
+        },
+        {
+          "voz": "leo",
+          "texto": "Correct. The pizza was bad.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "Sorry, the pizza was bad."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Number five.",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Choose: \"He ___ down the stairs.\" (felt / fell)"
+          }
+        },
+        {
+          "pausa": 3.0
+        },
+        {
+          "voz": "mia",
+          "texto": "Fell! No T."
+        },
+        {
+          "voz": "leo",
+          "texto": "Yes. He fell down the stairs.",
+          "card": {
+            "tipo": "resposta",
+            "texto": "He fell down the stairs."
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "Five out of five. My mouth is a professional now."
+        }
+      ]
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Quiz answer and recap",
+      "cenario": "estudio",
+      "falas": [
+        {
+          "voz": "leo",
+          "texto": "Now, the first quiz. Mia said, my sister wants to leave in a house with tree bedrooms. What did she mean?"
+        },
+        {
+          "voz": "mia",
+          "texto": "My sister wants to live in a house with three bedrooms!",
+          "card": {
+            "tipo": "resposta",
+            "texto": "My sister wants to live in a house with three bedrooms."
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Correct. Live, for a home. And three, tongue out."
+        },
+        {
+          "voz": "mia",
+          "texto": "My sister wants to live in a house with three bedrooms."
+        },
+        {
+          "pausa": 7.0,
+          "mostra": "repita"
+        },
+        {
+          "voz": "leo",
+          "texto": "Let's review the seven pairs.",
+          "card": {
+            "tipo": "lista",
+            "titulo": "Today's 7 pairs",
+            "itens": [
+              "three / tree",
+              "ship / sheep",
+              "bed / bad",
+              "full / fool",
+              "live / leave",
+              "sing / sink",
+              "felt / fell"
+            ]
+          }
+        },
+        {
+          "voz": "leo",
+          "texto": "Three, tree. Ship, sheep. Bed, bad. Full, fool. Live, leave. Sing, sink. Felt, fell."
+        },
+        {
+          "voz": "mia",
+          "texto": "Three, tree. Ship, sheep. Bed, bad. Full, fool. Live, leave. Sing, sink. Felt, fell."
+        },
+        {
+          "voz": "leo",
+          "texto": "Now, tell us in the comments. Which pair is hardest for you?",
+          "card": {
+            "tipo": "quiz",
+            "pergunta": "Which pair is hardest for you?"
+          }
+        },
+        {
+          "voz": "mia",
+          "texto": "For me, full and fool. My cart is still angry."
+        },
+        {
+          "voz": "leo",
+          "texto": "Every pair also has a short video on our channel. Watch them, and practice one pair a day."
+        },
+        {
+          "voz": "mia",
+          "texto": "Thank you for practicing with us! Bye, everyone!"
+        },
+        {
+          "voz": "leo",
+          "texto": "See you next time. And keep your tongue out for three."
+        }
+      ]
+    }
+  ]
+}
